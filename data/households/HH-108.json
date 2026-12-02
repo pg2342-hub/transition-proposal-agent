@@ -1,0 +1,156 @@
+{
+  "id": "HH-108",
+  "client": "Michael Jensen",
+  "account_type": "Revocable Trust",
+  "taxable": true,
+  "statement_date": "2026-11-30",
+  "account_number": "3579-3803",
+  "positions": [
+    {
+      "symbol": "XOM",
+      "description": "Exxon Mobil Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 113.8,
+      "quantity": 1281,
+      "market_value": 145777.8,
+      "lots": [
+        {
+          "acquired": "2018-11-28",
+          "quantity": 283,
+          "cost_basis": 16790.7
+        },
+        {
+          "acquired": "2018-06-26",
+          "quantity": 998,
+          "cost_basis": 63348.82
+        }
+      ]
+    },
+    {
+      "symbol": "HD",
+      "description": "Home Depot Inc",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 402.75,
+      "quantity": 159,
+      "market_value": 64037.25,
+      "lots": [
+        {
+          "acquired": "2015-10-16",
+          "quantity": 96,
+          "cost_basis": 41592.51
+        },
+        {
+          "acquired": "2026-07-14",
+          "quantity": 28,
+          "cost_basis": 13236.95
+        },
+        {
+          "acquired": "2026-10-23",
+          "quantity": 35,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "description": "NVIDIA Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 182.6,
+      "quantity": 181,
+      "market_value": 33050.6,
+      "lots": [
+        {
+          "acquired": "2026-09-15",
+          "quantity": 181,
+          "cost_basis": 32735.7
+        }
+      ]
+    },
+    {
+      "symbol": "JPM",
+      "description": "JPMorgan Chase & Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 251.3,
+      "quantity": 277,
+      "market_value": 69610.1,
+      "lots": [
+        {
+          "acquired": "2019-10-04",
+          "quantity": 277,
+          "cost_basis": 34446.24
+        }
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "description": "SPDR S&P 500 ETF Trust",
+      "kind": "etf",
+      "sleeve": "us_equity",
+      "price": 668.2,
+      "quantity": 58,
+      "market_value": 38755.6,
+      "lots": [
+        {
+          "acquired": "2025-09-10",
+          "quantity": 58,
+          "cost_basis": 35748.21
+        }
+      ]
+    },
+    {
+      "symbol": "MCBCX",
+      "description": "Meridian Core Bond Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "fixed_income",
+      "price": 9.84,
+      "quantity": 4713,
+      "market_value": 46375.92,
+      "lots": [
+        {
+          "acquired": "2019-06-14",
+          "quantity": 4713,
+          "cost_basis": 58014.6
+        }
+      ]
+    },
+    {
+      "symbol": "MIVCX",
+      "description": "Meridian International Value Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "intl_equity",
+      "price": 18.62,
+      "quantity": 3842,
+      "market_value": 71538.04,
+      "lots": [
+        {
+          "acquired": "2022-02-02",
+          "quantity": 3556,
+          "cost_basis": 45560.99
+        },
+        {
+          "acquired": "2026-02-09",
+          "quantity": 286,
+          "cost_basis": 5786.02,
+          "cdsc_until": "2027-02-09"
+        }
+      ]
+    }
+  ],
+  "cash": 10108.69,
+  "accrued_interest": 0.0,
+  "total_value": 479254.0,
+  "note": "Prospect: Michael Jensen. Account moving from another custodian. Questionnaire scored moderate. Keep the Home Depot; client worked there for 22 years and it's sentimental. Asked about JPMorgan but is fine selling it if it doesn't fit the model. Needs 25k in cash by February for a roof replacement.",
+  "constraints": {
+    "model": "moderate",
+    "gain_budget": null,
+    "holds": [
+      "HD"
+    ],
+    "cash_need": 25000
+  },
+  "concentrated": "XOM"
+}

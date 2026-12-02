@@ -1,0 +1,209 @@
+{
+  "id": "HH-130",
+  "client": "Thomas Dunn",
+  "account_type": "Joint Tenants WROS",
+  "taxable": true,
+  "statement_date": "2026-11-30",
+  "account_number": "2448-6148",
+  "positions": [
+    {
+      "symbol": "JNJ",
+      "description": "Johnson & Johnson",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 161.2,
+      "quantity": 307,
+      "market_value": 49488.4,
+      "lots": [
+        {
+          "acquired": "2020-02-05",
+          "quantity": 307,
+          "cost_basis": 30897.1
+        }
+      ]
+    },
+    {
+      "symbol": "T",
+      "description": "AT&T Inc",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 27.4,
+      "quantity": 2861,
+      "market_value": 78391.4,
+      "lots": [
+        {
+          "acquired": "2021-05-31",
+          "quantity": 2861,
+          "cost_basis": 48463.23
+        }
+      ]
+    },
+    {
+      "symbol": "MSFT",
+      "description": "Microsoft Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 468.4,
+      "quantity": 114,
+      "market_value": 53397.6,
+      "lots": [
+        {
+          "acquired": "2020-08-09",
+          "quantity": 43,
+          "cost_basis": 8182.97
+        },
+        {
+          "acquired": "2015-06-10",
+          "quantity": 71,
+          "cost_basis": 14066.42
+        }
+      ]
+    },
+    {
+      "symbol": "NVO",
+      "description": "Novo Nordisk A/S ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 72.3,
+      "quantity": 783,
+      "market_value": 56610.9,
+      "lots": [
+        {
+          "acquired": "2021-01-03",
+          "quantity": 449,
+          "cost_basis": 21986.5
+        },
+        {
+          "acquired": "2023-02-11",
+          "quantity": 334,
+          "cost_basis": 13378.51
+        }
+      ]
+    },
+    {
+      "symbol": "HD",
+      "description": "Home Depot Inc",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 402.75,
+      "quantity": 112,
+      "market_value": 45108.0,
+      "lots": [
+        {
+          "acquired": "2019-08-25",
+          "quantity": 112,
+          "cost_basis": 26212.37
+        }
+      ]
+    },
+    {
+      "symbol": "QQQ",
+      "description": "Invesco QQQ Trust Series 1",
+      "kind": "etf",
+      "sleeve": "us_equity",
+      "price": 590.1,
+      "quantity": 102,
+      "market_value": 60190.2,
+      "lots": [
+        {
+          "acquired": "2026-01-26",
+          "quantity": 30,
+          "cost_basis": 15305.8
+        },
+        {
+          "acquired": "2026-05-31",
+          "quantity": 72,
+          "cost_basis": 38897.67
+        }
+      ]
+    },
+    {
+      "symbol": "AGG",
+      "description": "iShares Core US Aggregate Bond ETF",
+      "kind": "etf",
+      "sleeve": "fixed_income",
+      "price": 99.8,
+      "quantity": 582,
+      "market_value": 58083.6,
+      "lots": [
+        {
+          "acquired": "2024-08-17",
+          "quantity": 290,
+          "cost_basis": 32423.04
+        },
+        {
+          "acquired": "2025-08-18",
+          "quantity": 292,
+          "cost_basis": 23171.31
+        }
+      ]
+    },
+    {
+      "symbol": "BND",
+      "description": "Vanguard Total Bond Market ETF",
+      "kind": "etf",
+      "sleeve": "fixed_income",
+      "price": 73.95,
+      "quantity": 1006,
+      "market_value": 74393.7,
+      "lots": [
+        {
+          "acquired": "2022-07-20",
+          "quantity": 1006,
+          "cost_basis": 46299.32
+        }
+      ]
+    },
+    {
+      "symbol": "ATFAX",
+      "description": "Atlas Tax-Free Income Fund Class A",
+      "kind": "fund",
+      "sleeve": "fixed_income",
+      "price": 10.92,
+      "quantity": 6428,
+      "market_value": 70193.76,
+      "lots": [
+        {
+          "acquired": "2023-08-04",
+          "quantity": 3951,
+          "cost_basis": 24252.41
+        },
+        {
+          "acquired": "2023-11-06",
+          "quantity": 2477,
+          "cost_basis": 29145.79
+        }
+      ]
+    },
+    {
+      "symbol": "HVGCX",
+      "description": "Harborview Growth Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "us_equity",
+      "price": 41.27,
+      "quantity": 1349,
+      "market_value": 55673.23,
+      "lots": [
+        {
+          "acquired": "2026-07-16",
+          "quantity": 1349,
+          "cost_basis": 53770.69,
+          "cdsc_until": "2027-07-16"
+        }
+      ]
+    }
+  ],
+  "cash": 17709.15,
+  "accrued_interest": 0.0,
+  "total_value": 619239.94,
+  "note": "Prospect: Thomas Dunn. Account moving from another custodian. Moderate risk tolerance. Keep the Home Depot; client worked there for 22 years and it's sentimental. Open to trimming Microsoft. Willing to realize about 25,000 dollars of capital gains to get into the model. Daughter's tuition is due in January, set aside 25,000 dollars.",
+  "constraints": {
+    "model": "moderate",
+    "gain_budget": 25000,
+    "holds": [
+      "HD"
+    ],
+    "cash_need": 25000
+  },
+  "concentrated": null
+}

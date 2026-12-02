@@ -1,0 +1,183 @@
+{
+  "id": "HH-123",
+  "client": "Linda Okafor",
+  "account_type": "Revocable Trust",
+  "taxable": true,
+  "statement_date": "2026-11-30",
+  "account_number": "4178-1538",
+  "positions": [
+    {
+      "symbol": "MSFT",
+      "description": "Microsoft Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 468.4,
+      "quantity": 339,
+      "market_value": 158787.6,
+      "lots": [
+        {
+          "acquired": "2014-02-01",
+          "quantity": 23,
+          "cost_basis": 4558.16
+        },
+        {
+          "acquired": "2025-12-25",
+          "quantity": 84,
+          "cost_basis": 37106.15
+        },
+        {
+          "acquired": "2016-02-18",
+          "quantity": 232,
+          "cost_basis": 66009.59
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "description": "Taiwan Semiconductor Mfg Co Ltd Sponsored ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 198.5,
+      "quantity": 588,
+      "market_value": 116718.0,
+      "lots": [
+        {
+          "acquired": "2023-05-17",
+          "quantity": 588,
+          "cost_basis": 145489.88
+        }
+      ]
+    },
+    {
+      "symbol": "KO",
+      "description": "Coca-Cola Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 70.15,
+      "quantity": 1192,
+      "market_value": 83618.8,
+      "lots": [
+        {
+          "acquired": "2022-06-08",
+          "quantity": 1126,
+          "cost_basis": 45394.06
+        },
+        {
+          "acquired": "2015-10-03",
+          "quantity": 66,
+          "cost_basis": 2531.17
+        }
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "description": "SPDR S&P 500 ETF Trust",
+      "kind": "etf",
+      "sleeve": "us_equity",
+      "price": 668.2,
+      "quantity": 108,
+      "market_value": 72165.6,
+      "lots": [
+        {
+          "acquired": "2026-03-10",
+          "quantity": 36,
+          "cost_basis": null
+        },
+        {
+          "acquired": "2022-12-15",
+          "quantity": 72,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "VTI",
+      "description": "Vanguard Total Stock Market ETF",
+      "kind": "etf",
+      "sleeve": "us_equity",
+      "price": 328.4,
+      "quantity": 368,
+      "market_value": 120851.2,
+      "lots": [
+        {
+          "acquired": "2017-06-11",
+          "quantity": 47,
+          "cost_basis": 5795.65
+        },
+        {
+          "acquired": "2024-09-12",
+          "quantity": 95,
+          "cost_basis": 24723.35
+        },
+        {
+          "acquired": "2021-10-20",
+          "quantity": 226,
+          "cost_basis": 48118.58
+        }
+      ]
+    },
+    {
+      "symbol": "AGG",
+      "description": "iShares Core US Aggregate Bond ETF",
+      "kind": "etf",
+      "sleeve": "fixed_income",
+      "price": 99.8,
+      "quantity": 1122,
+      "market_value": 111975.6,
+      "lots": [
+        {
+          "acquired": "2026-08-13",
+          "quantity": 1122,
+          "cost_basis": 109192.51
+        }
+      ]
+    },
+    {
+      "symbol": "MIVCX",
+      "description": "Meridian International Value Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "intl_equity",
+      "price": 18.62,
+      "quantity": 6363,
+      "market_value": 118479.06,
+      "lots": [
+        {
+          "acquired": "2026-06-19",
+          "quantity": 6363,
+          "cost_basis": 114553.62,
+          "cdsc_until": "2027-06-19"
+        }
+      ]
+    },
+    {
+      "symbol": "64990QAB3",
+      "description": "NEW YORK ST DORM AUTH REV 5.000% 07/01/2032",
+      "kind": "bond",
+      "sleeve": "fixed_income",
+      "price": 108.15,
+      "quantity": 100000,
+      "market_value": 108150.0,
+      "lots": [
+        {
+          "acquired": "2017-02-17",
+          "quantity": 100000,
+          "cost_basis": 107873.0
+        }
+      ],
+      "accrued_interest": 2069.44
+    }
+  ],
+  "cash": 7159.6,
+  "accrued_interest": 2069.44,
+  "total_value": 899974.9,
+  "note": "Prospect: Linda Okafor. Account moving from another custodian. Balanced/moderate model fits. Keep the Taiwan Semiconductor; client worked there for 22 years and it's sentimental. Willing to realize about $40,000 of capital gains to get into the model. Needs sixty thousand dollars in cash by February for a roof replacement.",
+  "constraints": {
+    "model": "moderate",
+    "gain_budget": 40000,
+    "holds": [
+      "TSM"
+    ],
+    "cash_need": 60000
+  },
+  "concentrated": null
+}

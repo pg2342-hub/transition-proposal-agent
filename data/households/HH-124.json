@@ -1,0 +1,192 @@
+{
+  "id": "HH-124",
+  "client": "Robert Brennan",
+  "account_type": "Traditional IRA",
+  "taxable": false,
+  "statement_date": "2026-11-30",
+  "account_number": "8287-6306",
+  "positions": [
+    {
+      "symbol": "NVDA",
+      "description": "NVIDIA Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 182.6,
+      "quantity": 1032,
+      "market_value": 188443.2,
+      "lots": [
+        {
+          "acquired": "2018-05-16",
+          "quantity": 670,
+          "cost_basis": 47862.87
+        },
+        {
+          "acquired": "2017-10-25",
+          "quantity": 362,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "description": "Intel Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 22.15,
+      "quantity": 2853,
+      "market_value": 63193.95,
+      "lots": [
+        {
+          "acquired": "2017-12-30",
+          "quantity": 2853,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "description": "Taiwan Semiconductor Mfg Co Ltd Sponsored ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 198.5,
+      "quantity": 144,
+      "market_value": 28584.0,
+      "lots": [
+        {
+          "acquired": "2023-04-26",
+          "quantity": 82,
+          "cost_basis": 13127.8
+        },
+        {
+          "acquired": "2026-04-23",
+          "quantity": 62,
+          "cost_basis": 11133.72
+        }
+      ]
+    },
+    {
+      "symbol": "JPM",
+      "description": "JPMorgan Chase & Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 251.3,
+      "quantity": 201,
+      "market_value": 50511.3,
+      "lots": [
+        {
+          "acquired": "2017-06-28",
+          "quantity": 57,
+          "cost_basis": 10200.54
+        },
+        {
+          "acquired": "2019-01-22",
+          "quantity": 144,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "KO",
+      "description": "Coca-Cola Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 70.15,
+      "quantity": 511,
+      "market_value": 35846.65,
+      "lots": [
+        {
+          "acquired": "2022-07-16",
+          "quantity": 511,
+          "cost_basis": 26605.59
+        }
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "description": "SPDR S&P 500 ETF Trust",
+      "kind": "etf",
+      "sleeve": "us_equity",
+      "price": 668.2,
+      "quantity": 103,
+      "market_value": 68824.6,
+      "lots": [
+        {
+          "acquired": "2026-05-10",
+          "quantity": 103,
+          "cost_basis": 63571.82
+        }
+      ]
+    },
+    {
+      "symbol": "VTI",
+      "description": "Vanguard Total Stock Market ETF",
+      "kind": "etf",
+      "sleeve": "us_equity",
+      "price": 328.4,
+      "quantity": 181,
+      "market_value": 59440.4,
+      "lots": [
+        {
+          "acquired": "2014-02-23",
+          "quantity": 64,
+          "cost_basis": 25277.58
+        },
+        {
+          "acquired": "2021-02-27",
+          "quantity": 117,
+          "cost_basis": 54133.0
+        }
+      ]
+    },
+    {
+      "symbol": "QQQ",
+      "description": "Invesco QQQ Trust Series 1",
+      "kind": "etf",
+      "sleeve": "us_equity",
+      "price": 590.1,
+      "quantity": 126,
+      "market_value": 74352.6,
+      "lots": [
+        {
+          "acquired": "2016-11-29",
+          "quantity": 21,
+          "cost_basis": 3924.65
+        },
+        {
+          "acquired": "2021-10-03",
+          "quantity": 105,
+          "cost_basis": 49295.08
+        }
+      ]
+    },
+    {
+      "symbol": "MCBCX",
+      "description": "Meridian Core Bond Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "fixed_income",
+      "price": 9.84,
+      "quantity": 3778,
+      "market_value": 37175.52,
+      "lots": [
+        {
+          "acquired": "2014-10-28",
+          "quantity": 3778,
+          "cost_basis": 14648.66
+        }
+      ]
+    }
+  ],
+  "cash": 12483.74,
+  "accrued_interest": 0.0,
+  "total_value": 618855.96,
+  "note": "Prospect: Robert Brennan. Account moving from another custodian. Long horizon, growth model. Robert will not sell the Taiwan Semiconductor shares under any circumstances. They were inherited from a parent. Open to trimming Coca-Cola. Gain budget: $30K for 2026. Wants 15,000 dollars available for a home purchase down payment.",
+  "constraints": {
+    "model": "growth",
+    "gain_budget": 30000,
+    "holds": [
+      "TSM"
+    ],
+    "cash_need": 15000
+  },
+  "concentrated": "NVDA"
+}

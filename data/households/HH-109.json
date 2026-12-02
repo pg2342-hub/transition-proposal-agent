@@ -1,0 +1,138 @@
+{
+  "id": "HH-109",
+  "client": "Patricia Quinlan",
+  "account_type": "Traditional IRA",
+  "taxable": false,
+  "statement_date": "2026-11-30",
+  "account_number": "2775-3054",
+  "positions": [
+    {
+      "symbol": "NVO",
+      "description": "Novo Nordisk A/S ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 72.3,
+      "quantity": 2052,
+      "market_value": 148359.6,
+      "lots": [
+        {
+          "acquired": "2019-04-07",
+          "quantity": 2052,
+          "cost_basis": 59495.85
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "description": "Taiwan Semiconductor Mfg Co Ltd Sponsored ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 198.5,
+      "quantity": 447,
+      "market_value": 88729.5,
+      "lots": [
+        {
+          "acquired": "2023-10-27",
+          "quantity": 146,
+          "cost_basis": 24649.36
+        },
+        {
+          "acquired": "2025-12-16",
+          "quantity": 82,
+          "cost_basis": 13930.16
+        },
+        {
+          "acquired": "2026-04-19",
+          "quantity": 219,
+          "cost_basis": 65002.1
+        }
+      ]
+    },
+    {
+      "symbol": "JNJ",
+      "description": "Johnson & Johnson",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 161.2,
+      "quantity": 388,
+      "market_value": 62545.6,
+      "lots": [
+        {
+          "acquired": "2023-04-10",
+          "quantity": 388,
+          "cost_basis": 88331.18
+        }
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "description": "SPDR S&P 500 ETF Trust",
+      "kind": "etf",
+      "sleeve": "us_equity",
+      "price": 668.2,
+      "quantity": 204,
+      "market_value": 136312.8,
+      "lots": [
+        {
+          "acquired": "2025-02-10",
+          "quantity": 37,
+          "cost_basis": 21130.04
+        },
+        {
+          "acquired": "2026-10-07",
+          "quantity": 167,
+          "cost_basis": 110774.22
+        }
+      ]
+    },
+    {
+      "symbol": "MUB",
+      "description": "iShares National Muni Bond ETF",
+      "kind": "etf",
+      "sleeve": "fixed_income",
+      "price": 107.1,
+      "quantity": 889,
+      "market_value": 95211.9,
+      "lots": [
+        {
+          "acquired": "2020-10-27",
+          "quantity": 698,
+          "cost_basis": 47606.23
+        },
+        {
+          "acquired": "2016-09-12",
+          "quantity": 191,
+          "cost_basis": 13735.58
+        }
+      ]
+    },
+    {
+      "symbol": "MCBCX",
+      "description": "Meridian Core Bond Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "fixed_income",
+      "price": 9.84,
+      "quantity": 6599,
+      "market_value": 64934.16,
+      "lots": [
+        {
+          "acquired": "2026-02-06",
+          "quantity": 6599,
+          "cost_basis": 58766.31,
+          "cdsc_until": "2027-02-06"
+        }
+      ]
+    }
+  ],
+  "cash": 22960.11,
+  "accrued_interest": 0.0,
+  "total_value": 619053.67,
+  "note": "Prospect: Patricia Quinlan. Account moving from another custodian. Moderate risk tolerance. Mentioned a sibling made money in Johnson & Johnson; no attachment to it though.",
+  "constraints": {
+    "model": "moderate",
+    "gain_budget": null,
+    "holds": [],
+    "cash_need": 0
+  },
+  "concentrated": null
+}

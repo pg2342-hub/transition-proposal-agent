@@ -1,0 +1,178 @@
+{
+  "id": "HH-104",
+  "client": "Robert Brennan",
+  "account_type": "Traditional IRA",
+  "taxable": false,
+  "statement_date": "2026-11-30",
+  "account_number": "5386-6164",
+  "positions": [
+    {
+      "symbol": "AAPL",
+      "description": "Apple Inc",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 232.1,
+      "quantity": 259,
+      "market_value": 60113.9,
+      "lots": [
+        {
+          "acquired": "2018-01-06",
+          "quantity": 259,
+          "cost_basis": 22247.84
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "description": "Taiwan Semiconductor Mfg Co Ltd Sponsored ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 198.5,
+      "quantity": 402,
+      "market_value": 79797.0,
+      "lots": [
+        {
+          "acquired": "2019-05-17",
+          "quantity": 149,
+          "cost_basis": 23561.29
+        },
+        {
+          "acquired": "2015-11-03",
+          "quantity": 174,
+          "cost_basis": 42537.67
+        },
+        {
+          "acquired": "2019-07-28",
+          "quantity": 79,
+          "cost_basis": 11443.85
+        }
+      ]
+    },
+    {
+      "symbol": "XOM",
+      "description": "Exxon Mobil Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 113.8,
+      "quantity": 645,
+      "market_value": 73401.0,
+      "lots": [
+        {
+          "acquired": "2024-10-03",
+          "quantity": 408,
+          "cost_basis": 33925.85
+        },
+        {
+          "acquired": "2021-09-28",
+          "quantity": 237,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "KO",
+      "description": "Coca-Cola Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 70.15,
+      "quantity": 1345,
+      "market_value": 94351.75,
+      "lots": [
+        {
+          "acquired": "2026-07-19",
+          "quantity": 1345,
+          "cost_basis": 91273.72
+        }
+      ]
+    },
+    {
+      "symbol": "VTI",
+      "description": "Vanguard Total Stock Market ETF",
+      "kind": "etf",
+      "sleeve": "us_equity",
+      "price": 328.4,
+      "quantity": 153,
+      "market_value": 50245.2,
+      "lots": [
+        {
+          "acquired": "2019-07-29",
+          "quantity": 29,
+          "cost_basis": null
+        },
+        {
+          "acquired": "2017-10-07",
+          "quantity": 124,
+          "cost_basis": 17833.68
+        }
+      ]
+    },
+    {
+      "symbol": "MCBCX",
+      "description": "Meridian Core Bond Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "fixed_income",
+      "price": 9.84,
+      "quantity": 11964,
+      "market_value": 117725.76,
+      "lots": [
+        {
+          "acquired": "2026-05-27",
+          "quantity": 11964,
+          "cost_basis": 147116.96,
+          "cdsc_until": "2027-05-27"
+        }
+      ]
+    },
+    {
+      "symbol": "HVGCX",
+      "description": "Harborview Growth Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "us_equity",
+      "price": 41.27,
+      "quantity": 1788,
+      "market_value": 73790.76,
+      "lots": [
+        {
+          "acquired": "2026-05-15",
+          "quantity": 738,
+          "cost_basis": 28753.99,
+          "cdsc_until": "2027-05-15"
+        },
+        {
+          "acquired": "2026-06-26",
+          "quantity": 1050,
+          "cost_basis": 49260.37,
+          "cdsc_until": "2027-06-26"
+        }
+      ]
+    },
+    {
+      "symbol": "64990QAB3",
+      "description": "NEW YORK ST DORM AUTH REV 5.000% 07/01/2032",
+      "kind": "bond",
+      "sleeve": "fixed_income",
+      "price": 108.15,
+      "quantity": 50000,
+      "market_value": 54075.0,
+      "lots": [
+        {
+          "acquired": "2026-09-04",
+          "quantity": 50000,
+          "cost_basis": 53895.23
+        }
+      ],
+      "accrued_interest": 1034.72
+    }
+  ],
+  "cash": 15575.8,
+  "accrued_interest": 1034.72,
+  "total_value": 620110.89,
+  "note": "Prospect: Robert Brennan. Account moving from another custodian. Questionnaire scored moderate. Mentioned a sibling made money in Apple; no attachment to it though. Gain budget: 20k for 2026.",
+  "constraints": {
+    "model": "moderate",
+    "gain_budget": 20000,
+    "holds": [],
+    "cash_need": 0
+  },
+  "concentrated": null
+}

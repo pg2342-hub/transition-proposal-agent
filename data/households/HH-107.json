@@ -1,0 +1,260 @@
+{
+  "id": "HH-107",
+  "client": "Karen Castillo",
+  "account_type": "Joint Tenants WROS",
+  "taxable": true,
+  "statement_date": "2026-11-30",
+  "account_number": "8963-5964",
+  "positions": [
+    {
+      "symbol": "HD",
+      "description": "Home Depot Inc",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 402.75,
+      "quantity": 168,
+      "market_value": 67662.0,
+      "lots": [
+        {
+          "acquired": "2023-01-22",
+          "quantity": 4,
+          "cost_basis": 1794.83
+        },
+        {
+          "acquired": "2020-05-03",
+          "quantity": 164,
+          "cost_basis": 44182.9
+        }
+      ]
+    },
+    {
+      "symbol": "PG",
+      "description": "Procter & Gamble Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 168.9,
+      "quantity": 506,
+      "market_value": 85463.4,
+      "lots": [
+        {
+          "acquired": "2026-03-24",
+          "quantity": 500,
+          "cost_basis": 101403.37
+        },
+        {
+          "acquired": "2021-01-24",
+          "quantity": 6,
+          "cost_basis": 764.74
+        }
+      ]
+    },
+    {
+      "symbol": "NVO",
+      "description": "Novo Nordisk A/S ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 72.3,
+      "quantity": 631,
+      "market_value": 45621.3,
+      "lots": [
+        {
+          "acquired": "2026-04-13",
+          "quantity": 104,
+          "cost_basis": 7182.15
+        },
+        {
+          "acquired": "2016-07-01",
+          "quantity": 447,
+          "cost_basis": 15497.43
+        },
+        {
+          "acquired": "2026-07-20",
+          "quantity": 80,
+          "cost_basis": 5529.1
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "description": "NVIDIA Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 182.6,
+      "quantity": 330,
+      "market_value": 60258.0,
+      "lots": [
+        {
+          "acquired": "2019-01-19",
+          "quantity": 14,
+          "cost_basis": 3816.86
+        },
+        {
+          "acquired": "2017-09-23",
+          "quantity": 316,
+          "cost_basis": 29065.78
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "description": "Taiwan Semiconductor Mfg Co Ltd Sponsored ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 198.5,
+      "quantity": 491,
+      "market_value": 97463.5,
+      "lots": [
+        {
+          "acquired": "2021-12-13",
+          "quantity": 166,
+          "cost_basis": 49419.09
+        },
+        {
+          "acquired": "2013-10-19",
+          "quantity": 325,
+          "cost_basis": 17851.48
+        }
+      ]
+    },
+    {
+      "symbol": "BND",
+      "description": "Vanguard Total Bond Market ETF",
+      "kind": "etf",
+      "sleeve": "fixed_income",
+      "price": 73.95,
+      "quantity": 1472,
+      "market_value": 108854.4,
+      "lots": [
+        {
+          "acquired": "2020-06-28",
+          "quantity": 695,
+          "cost_basis": 67022.99
+        },
+        {
+          "acquired": "2017-12-18",
+          "quantity": 731,
+          "cost_basis": 65622.02
+        },
+        {
+          "acquired": "2015-05-19",
+          "quantity": 46,
+          "cost_basis": 1542.16
+        }
+      ]
+    },
+    {
+      "symbol": "MUB",
+      "description": "iShares National Muni Bond ETF",
+      "kind": "etf",
+      "sleeve": "fixed_income",
+      "price": 107.1,
+      "quantity": 843,
+      "market_value": 90285.3,
+      "lots": [
+        {
+          "acquired": "2014-03-30",
+          "quantity": 792,
+          "cost_basis": 32765.29
+        },
+        {
+          "acquired": "2026-10-05",
+          "quantity": 51,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "VTI",
+      "description": "Vanguard Total Stock Market ETF",
+      "kind": "etf",
+      "sleeve": "us_equity",
+      "price": 328.4,
+      "quantity": 318,
+      "market_value": 104431.2,
+      "lots": [
+        {
+          "acquired": "2016-03-16",
+          "quantity": 133,
+          "cost_basis": 29553.54
+        },
+        {
+          "acquired": "2025-08-20",
+          "quantity": 185,
+          "cost_basis": 51398.36
+        }
+      ]
+    },
+    {
+      "symbol": "MIVCX",
+      "description": "Meridian International Value Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "intl_equity",
+      "price": 18.62,
+      "quantity": 2548,
+      "market_value": 47443.76,
+      "lots": [
+        {
+          "acquired": "2026-06-11",
+          "quantity": 1830,
+          "cost_basis": 31992.91,
+          "cdsc_until": "2027-06-11"
+        },
+        {
+          "acquired": "2026-06-13",
+          "quantity": 718,
+          "cost_basis": 12777.78,
+          "cdsc_until": "2027-06-13"
+        }
+      ]
+    },
+    {
+      "symbol": "HVGCX",
+      "description": "Harborview Growth Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "us_equity",
+      "price": 41.27,
+      "quantity": 2090,
+      "market_value": 86254.3,
+      "lots": [
+        {
+          "acquired": "2025-05-23",
+          "quantity": 2085,
+          "cost_basis": 66663.38
+        },
+        {
+          "acquired": "2022-03-19",
+          "quantity": 5,
+          "cost_basis": 156.59
+        }
+      ]
+    },
+    {
+      "symbol": "91282CQK0",
+      "description": "US TREASURY NOTE 4.250% 11/15/2034",
+      "kind": "bond",
+      "sleeve": "fixed_income",
+      "price": 99.42,
+      "quantity": 95000,
+      "market_value": 94449.0,
+      "lots": [
+        {
+          "acquired": "2016-05-04",
+          "quantity": 95000,
+          "cost_basis": 93038.34
+        }
+      ],
+      "accrued_interest": 168.23
+    }
+  ],
+  "cash": 7404.68,
+  "accrued_interest": 168.23,
+  "total_value": 895759.07,
+  "note": "Prospect: Karen Castillo. Account moving from another custodian. Risk profile came back conservative. Willing to realize about thirty thousand dollars of capital gains to get into the model. Wants $25K available for a home purchase down payment.",
+  "constraints": {
+    "model": "conservative",
+    "gain_budget": 30000,
+    "holds": [],
+    "cash_need": 25000
+  },
+  "concentrated": null
+}

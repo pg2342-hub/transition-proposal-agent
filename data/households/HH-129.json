@@ -1,0 +1,254 @@
+{
+  "id": "HH-129",
+  "client": "Patricia Quinlan",
+  "account_type": "Traditional IRA",
+  "taxable": false,
+  "statement_date": "2026-11-30",
+  "account_number": "4501-1667",
+  "positions": [
+    {
+      "symbol": "TSM",
+      "description": "Taiwan Semiconductor Mfg Co Ltd Sponsored ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 198.5,
+      "quantity": 172,
+      "market_value": 34142.0,
+      "lots": [
+        {
+          "acquired": "2019-11-22",
+          "quantity": 94,
+          "cost_basis": 11560.0
+        },
+        {
+          "acquired": "2018-11-30",
+          "quantity": 78,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "JPM",
+      "description": "JPMorgan Chase & Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 251.3,
+      "quantity": 174,
+      "market_value": 43726.2,
+      "lots": [
+        {
+          "acquired": "2015-12-07",
+          "quantity": 80,
+          "cost_basis": 8945.43
+        },
+        {
+          "acquired": "2023-01-11",
+          "quantity": 52,
+          "cost_basis": 8678.39
+        },
+        {
+          "acquired": "2020-07-26",
+          "quantity": 42,
+          "cost_basis": 6839.62
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "description": "Intel Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 22.15,
+      "quantity": 2459,
+      "market_value": 54466.85,
+      "lots": [
+        {
+          "acquired": "2021-05-14",
+          "quantity": 136,
+          "cost_basis": 1518.34
+        },
+        {
+          "acquired": "2018-02-02",
+          "quantity": 1551,
+          "cost_basis": 48588.62
+        },
+        {
+          "acquired": "2020-03-09",
+          "quantity": 772,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "NVO",
+      "description": "Novo Nordisk A/S ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 72.3,
+      "quantity": 512,
+      "market_value": 37017.6,
+      "lots": [
+        {
+          "acquired": "2025-06-10",
+          "quantity": 512,
+          "cost_basis": 27802.58
+        }
+      ]
+    },
+    {
+      "symbol": "PG",
+      "description": "Procter & Gamble Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 168.9,
+      "quantity": 133,
+      "market_value": 22463.7,
+      "lots": [
+        {
+          "acquired": "2026-10-03",
+          "quantity": 133,
+          "cost_basis": 21892.86
+        }
+      ]
+    },
+    {
+      "symbol": "T",
+      "description": "AT&T Inc",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 27.4,
+      "quantity": 2111,
+      "market_value": 57841.4,
+      "lots": [
+        {
+          "acquired": "2016-03-07",
+          "quantity": 881,
+          "cost_basis": 6049.32
+        },
+        {
+          "acquired": "2020-11-10",
+          "quantity": 1230,
+          "cost_basis": 41505.2
+        }
+      ]
+    },
+    {
+      "symbol": "VXUS",
+      "description": "Vanguard Total International Stock ETF",
+      "kind": "etf",
+      "sleeve": "intl_equity",
+      "price": 70.85,
+      "quantity": 355,
+      "market_value": 25151.75,
+      "lots": [
+        {
+          "acquired": "2023-06-20",
+          "quantity": 161,
+          "cost_basis": 14106.63
+        },
+        {
+          "acquired": "2026-05-23",
+          "quantity": 48,
+          "cost_basis": 3096.05
+        },
+        {
+          "acquired": "2019-03-07",
+          "quantity": 146,
+          "cost_basis": 4879.0
+        }
+      ]
+    },
+    {
+      "symbol": "AGG",
+      "description": "iShares Core US Aggregate Bond ETF",
+      "kind": "etf",
+      "sleeve": "fixed_income",
+      "price": 99.8,
+      "quantity": 411,
+      "market_value": 41017.8,
+      "lots": [
+        {
+          "acquired": "2016-02-03",
+          "quantity": 25,
+          "cost_basis": 2863.64
+        },
+        {
+          "acquired": "2013-12-22",
+          "quantity": 352,
+          "cost_basis": null
+        },
+        {
+          "acquired": "2013-12-02",
+          "quantity": 34,
+          "cost_basis": 1589.45
+        }
+      ]
+    },
+    {
+      "symbol": "ATFAX",
+      "description": "Atlas Tax-Free Income Fund Class A",
+      "kind": "fund",
+      "sleeve": "fixed_income",
+      "price": 10.92,
+      "quantity": 3569,
+      "market_value": 38973.48,
+      "lots": [
+        {
+          "acquired": "2022-10-16",
+          "quantity": 1622,
+          "cost_basis": 12763.29
+        },
+        {
+          "acquired": "2016-09-17",
+          "quantity": 1947,
+          "cost_basis": 7551.76
+        }
+      ]
+    },
+    {
+      "symbol": "MCBCX",
+      "description": "Meridian Core Bond Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "fixed_income",
+      "price": 9.84,
+      "quantity": 5878,
+      "market_value": 57839.52,
+      "lots": [
+        {
+          "acquired": "2026-03-28",
+          "quantity": 5878,
+          "cost_basis": 56797.18,
+          "cdsc_until": "2027-03-28"
+        }
+      ]
+    },
+    {
+      "symbol": "64990QAB3",
+      "description": "NEW YORK ST DORM AUTH REV 5.000% 07/01/2032",
+      "kind": "bond",
+      "sleeve": "fixed_income",
+      "price": 108.15,
+      "quantity": 50000,
+      "market_value": 54075.0,
+      "lots": [
+        {
+          "acquired": "2024-07-08",
+          "quantity": 50000,
+          "cost_basis": 57009.21
+        }
+      ],
+      "accrued_interest": 1034.72
+    }
+  ],
+  "cash": 7389.75,
+  "accrued_interest": 1034.72,
+  "total_value": 475139.77,
+  "note": "Prospect: Patricia Quinlan. Account moving from another custodian. Retiring next year; put them in the conservative model. Mentioned a sibling made money in Intel; no attachment to it though.",
+  "constraints": {
+    "model": "conservative",
+    "gain_budget": null,
+    "holds": [],
+    "cash_need": 0
+  },
+  "concentrated": null
+}

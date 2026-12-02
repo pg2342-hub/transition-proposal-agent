@@ -1,0 +1,179 @@
+{
+  "id": "HH-121",
+  "client": "Maria Alvarez",
+  "account_type": "Individual",
+  "taxable": true,
+  "statement_date": "2026-11-30",
+  "account_number": "4963-6045",
+  "positions": [
+    {
+      "symbol": "INTC",
+      "description": "Intel Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 22.15,
+      "quantity": 3929,
+      "market_value": 87027.35,
+      "lots": [
+        {
+          "acquired": "2026-05-14",
+          "quantity": 3929,
+          "cost_basis": 98855.76
+        }
+      ]
+    },
+    {
+      "symbol": "NVO",
+      "description": "Novo Nordisk A/S ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 72.3,
+      "quantity": 705,
+      "market_value": 50971.5,
+      "lots": [
+        {
+          "acquired": "2026-04-12",
+          "quantity": 705,
+          "cost_basis": 47963.42
+        }
+      ]
+    },
+    {
+      "symbol": "XOM",
+      "description": "Exxon Mobil Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 113.8,
+      "quantity": 624,
+      "market_value": 71011.2,
+      "lots": [
+        {
+          "acquired": "2020-07-16",
+          "quantity": 77,
+          "cost_basis": 5659.47
+        },
+        {
+          "acquired": "2022-10-20",
+          "quantity": 181,
+          "cost_basis": 15894.1
+        },
+        {
+          "acquired": "2021-05-06",
+          "quantity": 366,
+          "cost_basis": 30703.44
+        }
+      ]
+    },
+    {
+      "symbol": "VXUS",
+      "description": "Vanguard Total International Stock ETF",
+      "kind": "etf",
+      "sleeve": "intl_equity",
+      "price": 70.85,
+      "quantity": 984,
+      "market_value": 69716.4,
+      "lots": [
+        {
+          "acquired": "2018-07-09",
+          "quantity": 798,
+          "cost_basis": 34693.64
+        },
+        {
+          "acquired": "2022-12-11",
+          "quantity": 186,
+          "cost_basis": 10972.26
+        }
+      ]
+    },
+    {
+      "symbol": "VEA",
+      "description": "Vanguard FTSE Developed Markets ETF",
+      "kind": "etf",
+      "sleeve": "intl_equity",
+      "price": 55.2,
+      "quantity": 738,
+      "market_value": 40737.6,
+      "lots": [
+        {
+          "acquired": "2015-07-22",
+          "quantity": 738,
+          "cost_basis": 16879.68
+        }
+      ]
+    },
+    {
+      "symbol": "VTI",
+      "description": "Vanguard Total Stock Market ETF",
+      "kind": "etf",
+      "sleeve": "us_equity",
+      "price": 328.4,
+      "quantity": 133,
+      "market_value": 43677.2,
+      "lots": [
+        {
+          "acquired": "2024-09-25",
+          "quantity": 66,
+          "cost_basis": 17419.37
+        },
+        {
+          "acquired": "2025-05-24",
+          "quantity": 61,
+          "cost_basis": 17476.2
+        },
+        {
+          "acquired": "2015-12-30",
+          "quantity": 6,
+          "cost_basis": 2321.88
+        }
+      ]
+    },
+    {
+      "symbol": "ATFAX",
+      "description": "Atlas Tax-Free Income Fund Class A",
+      "kind": "fund",
+      "sleeve": "fixed_income",
+      "price": 10.92,
+      "quantity": 6542,
+      "market_value": 71438.64,
+      "lots": [
+        {
+          "acquired": "2017-11-04",
+          "quantity": 2394,
+          "cost_basis": 11385.04
+        },
+        {
+          "acquired": "2024-04-04",
+          "quantity": 4148,
+          "cost_basis": 38352.09
+        }
+      ]
+    },
+    {
+      "symbol": "HVGCX",
+      "description": "Harborview Growth Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "us_equity",
+      "price": 41.27,
+      "quantity": 899,
+      "market_value": 37101.73,
+      "lots": [
+        {
+          "acquired": "2025-04-01",
+          "quantity": 899,
+          "cost_basis": 31355.03
+        }
+      ]
+    }
+  ],
+  "cash": 8087.27,
+  "accrued_interest": 0.0,
+  "total_value": 479768.89,
+  "note": "Prospect: Maria Alvarez. Account moving from another custodian. Retiring next year; put them in the conservative model. Mentioned a sibling made money in Exxon; no attachment to it though. On the first call they said twelve thousand dollars of gains max, but after talking to their CPA they're comfortable with up to $25,000 in realized gains this year.",
+  "constraints": {
+    "model": "conservative",
+    "gain_budget": 25000,
+    "holds": [],
+    "cash_need": 0
+  },
+  "concentrated": null
+}

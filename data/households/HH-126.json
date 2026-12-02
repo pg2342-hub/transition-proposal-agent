@@ -1,0 +1,213 @@
+{
+  "id": "HH-126",
+  "client": "David Pruitt",
+  "account_type": "Revocable Trust",
+  "taxable": true,
+  "statement_date": "2026-11-30",
+  "account_number": "7185-7573",
+  "positions": [
+    {
+      "symbol": "KO",
+      "description": "Coca-Cola Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 70.15,
+      "quantity": 2101,
+      "market_value": 147385.15,
+      "lots": [
+        {
+          "acquired": "2022-01-28",
+          "quantity": 321,
+          "cost_basis": 19249.31
+        },
+        {
+          "acquired": "2018-07-30",
+          "quantity": 976,
+          "cost_basis": 47884.03
+        },
+        {
+          "acquired": "2024-10-03",
+          "quantity": 804,
+          "cost_basis": 46064.56
+        }
+      ]
+    },
+    {
+      "symbol": "PG",
+      "description": "Procter & Gamble Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 168.9,
+      "quantity": 366,
+      "market_value": 61817.4,
+      "lots": [
+        {
+          "acquired": "2015-05-03",
+          "quantity": 5,
+          "cost_basis": null
+        },
+        {
+          "acquired": "2026-10-09",
+          "quantity": 361,
+          "cost_basis": 67927.39
+        }
+      ]
+    },
+    {
+      "symbol": "HD",
+      "description": "Home Depot Inc",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 402.75,
+      "quantity": 78,
+      "market_value": 31414.5,
+      "lots": [
+        {
+          "acquired": "2026-03-23",
+          "quantity": 78,
+          "cost_basis": 29520.14
+        }
+      ]
+    },
+    {
+      "symbol": "XOM",
+      "description": "Exxon Mobil Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 113.8,
+      "quantity": 581,
+      "market_value": 66117.8,
+      "lots": [
+        {
+          "acquired": "2026-09-02",
+          "quantity": 521,
+          "cost_basis": null
+        },
+        {
+          "acquired": "2024-06-11",
+          "quantity": 60,
+          "cost_basis": 5884.04
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "description": "Taiwan Semiconductor Mfg Co Ltd Sponsored ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 198.5,
+      "quantity": 190,
+      "market_value": 37715.0,
+      "lots": [
+        {
+          "acquired": "2026-01-17",
+          "quantity": 190,
+          "cost_basis": 34070.77
+        }
+      ]
+    },
+    {
+      "symbol": "BND",
+      "description": "Vanguard Total Bond Market ETF",
+      "kind": "etf",
+      "sleeve": "fixed_income",
+      "price": 73.95,
+      "quantity": 363,
+      "market_value": 26843.85,
+      "lots": [
+        {
+          "acquired": "2020-10-23",
+          "quantity": 269,
+          "cost_basis": 7825.62
+        },
+        {
+          "acquired": "2015-09-16",
+          "quantity": 19,
+          "cost_basis": 1904.94
+        },
+        {
+          "acquired": "2026-05-20",
+          "quantity": 75,
+          "cost_basis": 5250.5
+        }
+      ]
+    },
+    {
+      "symbol": "VEA",
+      "description": "Vanguard FTSE Developed Markets ETF",
+      "kind": "etf",
+      "sleeve": "intl_equity",
+      "price": 55.2,
+      "quantity": 650,
+      "market_value": 35880.0,
+      "lots": [
+        {
+          "acquired": "2019-08-27",
+          "quantity": 584,
+          "cost_basis": 37210.25
+        },
+        {
+          "acquired": "2026-01-12",
+          "quantity": 66,
+          "cost_basis": 3242.65
+        }
+      ]
+    },
+    {
+      "symbol": "VTI",
+      "description": "Vanguard Total Stock Market ETF",
+      "kind": "etf",
+      "sleeve": "us_equity",
+      "price": 328.4,
+      "quantity": 93,
+      "market_value": 30541.2,
+      "lots": [
+        {
+          "acquired": "2026-03-25",
+          "quantity": 8,
+          "cost_basis": 2400.89
+        },
+        {
+          "acquired": "2025-12-23",
+          "quantity": 58,
+          "cost_basis": 17127.38
+        },
+        {
+          "acquired": "2026-05-17",
+          "quantity": 27,
+          "cost_basis": 8416.01
+        }
+      ]
+    },
+    {
+      "symbol": "HVGCX",
+      "description": "Harborview Growth Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "us_equity",
+      "price": 41.27,
+      "quantity": 881,
+      "market_value": 36358.87,
+      "lots": [
+        {
+          "acquired": "2026-07-04",
+          "quantity": 881,
+          "cost_basis": 34613.72,
+          "cdsc_until": "2027-07-04"
+        }
+      ]
+    }
+  ],
+  "cash": 5090.47,
+  "accrued_interest": 0.0,
+  "total_value": 479164.24,
+  "note": "Prospect: David Pruitt. Account moving from another custodian. Questionnaire scored moderate. Keep the Taiwan Semiconductor; client worked there for 22 years and it's sentimental. Mentioned a sibling made money in Exxon; no attachment to it though.",
+  "constraints": {
+    "model": "moderate",
+    "gain_budget": null,
+    "holds": [
+      "TSM"
+    ],
+    "cash_need": 0
+  },
+  "concentrated": "KO"
+}

@@ -1,0 +1,187 @@
+{
+  "id": "HH-114",
+  "client": "Paul Lindqvist",
+  "account_type": "Traditional IRA",
+  "taxable": false,
+  "statement_date": "2026-11-30",
+  "account_number": "1155-1842",
+  "positions": [
+    {
+      "symbol": "JPM",
+      "description": "JPMorgan Chase & Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 251.3,
+      "quantity": 381,
+      "market_value": 95745.3,
+      "lots": [
+        {
+          "acquired": "2022-05-29",
+          "quantity": 381,
+          "cost_basis": 106716.13
+        }
+      ]
+    },
+    {
+      "symbol": "HD",
+      "description": "Home Depot Inc",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 402.75,
+      "quantity": 306,
+      "market_value": 123241.5,
+      "lots": [
+        {
+          "acquired": "2023-06-04",
+          "quantity": 268,
+          "cost_basis": 134135.39
+        },
+        {
+          "acquired": "2022-07-29",
+          "quantity": 38,
+          "cost_basis": 21107.38
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "description": "NVIDIA Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 182.6,
+      "quantity": 669,
+      "market_value": 122159.4,
+      "lots": [
+        {
+          "acquired": "2013-10-13",
+          "quantity": 543,
+          "cost_basis": 62835.7
+        },
+        {
+          "acquired": "2018-08-27",
+          "quantity": 22,
+          "cost_basis": 2782.14
+        },
+        {
+          "acquired": "2016-04-23",
+          "quantity": 104,
+          "cost_basis": 12039.17
+        }
+      ]
+    },
+    {
+      "symbol": "KO",
+      "description": "Coca-Cola Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 70.15,
+      "quantity": 650,
+      "market_value": 45597.5,
+      "lots": [
+        {
+          "acquired": "2019-02-16",
+          "quantity": 34,
+          "cost_basis": 2998.03
+        },
+        {
+          "acquired": "2022-01-08",
+          "quantity": 209,
+          "cost_basis": 18312.4
+        },
+        {
+          "acquired": "2024-04-18",
+          "quantity": 407,
+          "cost_basis": 35695.56
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "description": "Intel Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 22.15,
+      "quantity": 4345,
+      "market_value": 96241.75,
+      "lots": [
+        {
+          "acquired": "2026-04-04",
+          "quantity": 1323,
+          "cost_basis": 36689.72
+        },
+        {
+          "acquired": "2025-06-04",
+          "quantity": 3022,
+          "cost_basis": 83651.25
+        }
+      ]
+    },
+    {
+      "symbol": "MUB",
+      "description": "iShares National Muni Bond ETF",
+      "kind": "etf",
+      "sleeve": "fixed_income",
+      "price": 107.1,
+      "quantity": 469,
+      "market_value": 50229.9,
+      "lots": [
+        {
+          "acquired": "2016-11-03",
+          "quantity": 103,
+          "cost_basis": 4028.0
+        },
+        {
+          "acquired": "2026-03-09",
+          "quantity": 366,
+          "cost_basis": 35870.95
+        }
+      ]
+    },
+    {
+      "symbol": "HVGCX",
+      "description": "Harborview Growth Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "us_equity",
+      "price": 41.27,
+      "quantity": 3020,
+      "market_value": 124635.4,
+      "lots": [
+        {
+          "acquired": "2026-02-23",
+          "quantity": 3020,
+          "cost_basis": 107905.89,
+          "cdsc_until": "2027-02-23"
+        }
+      ]
+    },
+    {
+      "symbol": "ATFAX",
+      "description": "Atlas Tax-Free Income Fund Class A",
+      "kind": "fund",
+      "sleeve": "fixed_income",
+      "price": 10.92,
+      "quantity": 6983,
+      "market_value": 76254.36,
+      "lots": [
+        {
+          "acquired": "2018-07-13",
+          "quantity": 6983,
+          "cost_basis": 42313.48
+        }
+      ]
+    }
+  ],
+  "cash": 15301.15,
+  "accrued_interest": 0.0,
+  "total_value": 749406.26,
+  "note": "Prospect: Paul Lindqvist. Account moving from another custodian. Questionnaire says growth. Paul will not sell the Home Depot shares under any circumstances. They were inherited from a parent.",
+  "constraints": {
+    "model": "growth",
+    "gain_budget": null,
+    "holds": [
+      "HD"
+    ],
+    "cash_need": 0
+  },
+  "concentrated": null
+}

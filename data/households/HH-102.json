@@ -1,0 +1,153 @@
+{
+  "id": "HH-102",
+  "client": "James Hale",
+  "account_type": "Individual",
+  "taxable": true,
+  "statement_date": "2026-11-30",
+  "account_number": "4926-4590",
+  "positions": [
+    {
+      "symbol": "AAPL",
+      "description": "Apple Inc",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 232.1,
+      "quantity": 232,
+      "market_value": 53847.2,
+      "lots": [
+        {
+          "acquired": "2014-08-18",
+          "quantity": 80,
+          "cost_basis": 12983.15
+        },
+        {
+          "acquired": "2017-02-18",
+          "quantity": 63,
+          "cost_basis": 9205.95
+        },
+        {
+          "acquired": "2026-08-07",
+          "quantity": 89,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "HD",
+      "description": "Home Depot Inc",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 402.75,
+      "quantity": 201,
+      "market_value": 80952.75,
+      "lots": [
+        {
+          "acquired": "2025-05-10",
+          "quantity": 201,
+          "cost_basis": 74057.06
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "description": "Intel Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 22.15,
+      "quantity": 3502,
+      "market_value": 77569.3,
+      "lots": [
+        {
+          "acquired": "2018-03-31",
+          "quantity": 1562,
+          "cost_basis": 15839.14
+        },
+        {
+          "acquired": "2026-06-05",
+          "quantity": 1940,
+          "cost_basis": 40191.6
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "description": "NVIDIA Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 182.6,
+      "quantity": 309,
+      "market_value": 56423.4,
+      "lots": [
+        {
+          "acquired": "2026-10-27",
+          "quantity": 309,
+          "cost_basis": 55882.53
+        }
+      ]
+    },
+    {
+      "symbol": "BND",
+      "description": "Vanguard Total Bond Market ETF",
+      "kind": "etf",
+      "sleeve": "fixed_income",
+      "price": 73.95,
+      "quantity": 809,
+      "market_value": 59825.55,
+      "lots": [
+        {
+          "acquired": "2021-03-04",
+          "quantity": 809,
+          "cost_basis": 46589.99
+        }
+      ]
+    },
+    {
+      "symbol": "ATFAX",
+      "description": "Atlas Tax-Free Income Fund Class A",
+      "kind": "fund",
+      "sleeve": "fixed_income",
+      "price": 10.92,
+      "quantity": 6596,
+      "market_value": 72028.32,
+      "lots": [
+        {
+          "acquired": "2026-07-10",
+          "quantity": 5546,
+          "cost_basis": 58806.49
+        },
+        {
+          "acquired": "2024-08-20",
+          "quantity": 1050,
+          "cost_basis": 12697.25
+        }
+      ]
+    },
+    {
+      "symbol": "MCBCX",
+      "description": "Meridian Core Bond Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "fixed_income",
+      "price": 9.84,
+      "quantity": 7086,
+      "market_value": 69726.24,
+      "lots": [
+        {
+          "acquired": "2015-04-25",
+          "quantity": 7086,
+          "cost_basis": 46232.02
+        }
+      ]
+    }
+  ],
+  "cash": 9128.06,
+  "accrued_interest": 0.0,
+  "total_value": 479500.82,
+  "note": "Prospect: James Hale. Account moving from another custodian. Risk profile came back conservative. Mentioned a sibling made money in Nvidia; no attachment to it though. Gain budget: forty thousand dollars for 2026.",
+  "constraints": {
+    "model": "conservative",
+    "gain_budget": 40000,
+    "holds": [],
+    "cash_need": 0
+  },
+  "concentrated": null
+}

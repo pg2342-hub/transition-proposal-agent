@@ -1,0 +1,177 @@
+{
+  "id": "HH-101",
+  "client": "Maria Alvarez",
+  "account_type": "Individual",
+  "taxable": true,
+  "statement_date": "2026-11-30",
+  "account_number": "9284-8488",
+  "positions": [
+    {
+      "symbol": "KO",
+      "description": "Coca-Cola Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 70.15,
+      "quantity": 2646,
+      "market_value": 185616.9,
+      "lots": [
+        {
+          "acquired": "2023-09-28",
+          "quantity": 2646,
+          "cost_basis": 104373.04
+        }
+      ]
+    },
+    {
+      "symbol": "MSFT",
+      "description": "Microsoft Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 468.4,
+      "quantity": 144,
+      "market_value": 67449.6,
+      "lots": [
+        {
+          "acquired": "2024-04-20",
+          "quantity": 71,
+          "cost_basis": 24426.01
+        },
+        {
+          "acquired": "2023-01-03",
+          "quantity": 9,
+          "cost_basis": 2617.28
+        },
+        {
+          "acquired": "2021-04-10",
+          "quantity": 64,
+          "cost_basis": 20881.51
+        }
+      ]
+    },
+    {
+      "symbol": "HD",
+      "description": "Home Depot Inc",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 402.75,
+      "quantity": 166,
+      "market_value": 66856.5,
+      "lots": [
+        {
+          "acquired": "2020-08-15",
+          "quantity": 166,
+          "cost_basis": 91336.5
+        }
+      ]
+    },
+    {
+      "symbol": "JNJ",
+      "description": "Johnson & Johnson",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 161.2,
+      "quantity": 567,
+      "market_value": 91400.4,
+      "lots": [
+        {
+          "acquired": "2016-10-28",
+          "quantity": 567,
+          "cost_basis": 43625.24
+        }
+      ]
+    },
+    {
+      "symbol": "NVO",
+      "description": "Novo Nordisk A/S ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 72.3,
+      "quantity": 495,
+      "market_value": 35788.5,
+      "lots": [
+        {
+          "acquired": "2021-06-06",
+          "quantity": 237,
+          "cost_basis": 20206.82
+        },
+        {
+          "acquired": "2021-09-17",
+          "quantity": 247,
+          "cost_basis": 24785.7
+        },
+        {
+          "acquired": "2026-06-29",
+          "quantity": 11,
+          "cost_basis": 767.12
+        }
+      ]
+    },
+    {
+      "symbol": "VEA",
+      "description": "Vanguard FTSE Developed Markets ETF",
+      "kind": "etf",
+      "sleeve": "intl_equity",
+      "price": 55.2,
+      "quantity": 1015,
+      "market_value": 56028.0,
+      "lots": [
+        {
+          "acquired": "2020-06-02",
+          "quantity": 1015,
+          "cost_basis": 29792.91
+        }
+      ]
+    },
+    {
+      "symbol": "HVGAX",
+      "description": "Harborview Growth Fund Class A",
+      "kind": "fund",
+      "sleeve": "us_equity",
+      "price": 43.1,
+      "quantity": 1200,
+      "market_value": 51720.0,
+      "lots": [
+        {
+          "acquired": "2017-08-16",
+          "quantity": 933,
+          "cost_basis": 25668.97
+        },
+        {
+          "acquired": "2016-04-16",
+          "quantity": 267,
+          "cost_basis": 5621.56
+        }
+      ]
+    },
+    {
+      "symbol": "64990QAB3",
+      "description": "NEW YORK ST DORM AUTH REV 5.000% 07/01/2032",
+      "kind": "bond",
+      "sleeve": "fixed_income",
+      "price": 108.15,
+      "quantity": 35000,
+      "market_value": 37852.5,
+      "lots": [
+        {
+          "acquired": "2025-09-23",
+          "quantity": 35000,
+          "cost_basis": 37386.42
+        }
+      ],
+      "accrued_interest": 724.31
+    }
+  ],
+  "cash": 21718.42,
+  "accrued_interest": 724.31,
+  "total_value": 615155.13,
+  "note": "Prospect: Maria Alvarez. Account moving from another custodian. Risk profile came back conservative. Client was firm that the Home Depot position stays. Do not touch it. Gain budget: 20k for 2026. Daughter's tuition is due in January, set aside $25,000.",
+  "constraints": {
+    "model": "conservative",
+    "gain_budget": 20000,
+    "holds": [
+      "HD"
+    ],
+    "cash_need": 25000
+  },
+  "concentrated": "KO"
+}

@@ -1,0 +1,208 @@
+{
+  "id": "HH-111",
+  "client": "Nancy Keane",
+  "account_type": "Joint Tenants WROS",
+  "taxable": true,
+  "statement_date": "2026-11-30",
+  "account_number": "2396-6179",
+  "positions": [
+    {
+      "symbol": "JNJ",
+      "description": "Johnson & Johnson",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 161.2,
+      "quantity": 190,
+      "market_value": 30628.0,
+      "lots": [
+        {
+          "acquired": "2018-06-02",
+          "quantity": 190,
+          "cost_basis": 16757.73
+        }
+      ]
+    },
+    {
+      "symbol": "JPM",
+      "description": "JPMorgan Chase & Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 251.3,
+      "quantity": 212,
+      "market_value": 53275.6,
+      "lots": [
+        {
+          "acquired": "2026-05-09",
+          "quantity": 212,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "description": "Taiwan Semiconductor Mfg Co Ltd Sponsored ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 198.5,
+      "quantity": 255,
+      "market_value": 50617.5,
+      "lots": [
+        {
+          "acquired": "2018-05-02",
+          "quantity": 255,
+          "cost_basis": 60278.22
+        }
+      ]
+    },
+    {
+      "symbol": "QQQ",
+      "description": "Invesco QQQ Trust Series 1",
+      "kind": "etf",
+      "sleeve": "us_equity",
+      "price": 590.1,
+      "quantity": 97,
+      "market_value": 57239.7,
+      "lots": [
+        {
+          "acquired": "2026-03-17",
+          "quantity": 45,
+          "cost_basis": 34714.46
+        },
+        {
+          "acquired": "2014-12-11",
+          "quantity": 52,
+          "cost_basis": 14696.52
+        }
+      ]
+    },
+    {
+      "symbol": "VXUS",
+      "description": "Vanguard Total International Stock ETF",
+      "kind": "etf",
+      "sleeve": "intl_equity",
+      "price": 70.85,
+      "quantity": 507,
+      "market_value": 35920.95,
+      "lots": [
+        {
+          "acquired": "2019-06-14",
+          "quantity": 507,
+          "cost_basis": 42684.62
+        }
+      ]
+    },
+    {
+      "symbol": "MUB",
+      "description": "iShares National Muni Bond ETF",
+      "kind": "etf",
+      "sleeve": "fixed_income",
+      "price": 107.1,
+      "quantity": 379,
+      "market_value": 40590.9,
+      "lots": [
+        {
+          "acquired": "2017-09-02",
+          "quantity": 42,
+          "cost_basis": 2255.68
+        },
+        {
+          "acquired": "2025-12-19",
+          "quantity": 27,
+          "cost_basis": 2605.86
+        },
+        {
+          "acquired": "2025-04-07",
+          "quantity": 310,
+          "cost_basis": 27573.8
+        }
+      ]
+    },
+    {
+      "symbol": "HVGCX",
+      "description": "Harborview Growth Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "us_equity",
+      "price": 41.27,
+      "quantity": 723,
+      "market_value": 29838.21,
+      "lots": [
+        {
+          "acquired": "2026-09-28",
+          "quantity": 162,
+          "cost_basis": 6553.34,
+          "cdsc_until": "2027-09-28"
+        },
+        {
+          "acquired": "2026-04-30",
+          "quantity": 142,
+          "cost_basis": 5695.71,
+          "cdsc_until": "2027-04-30"
+        },
+        {
+          "acquired": "2026-04-02",
+          "quantity": 419,
+          "cost_basis": 20046.03,
+          "cdsc_until": "2027-04-02"
+        }
+      ]
+    },
+    {
+      "symbol": "MIVCX",
+      "description": "Meridian International Value Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "intl_equity",
+      "price": 18.62,
+      "quantity": 1326,
+      "market_value": 24690.12,
+      "lots": [
+        {
+          "acquired": "2019-10-16",
+          "quantity": 332,
+          "cost_basis": 4436.48
+        },
+        {
+          "acquired": "2026-07-11",
+          "quantity": 921,
+          "cost_basis": 16468.28,
+          "cdsc_until": "2027-07-11"
+        },
+        {
+          "acquired": "2026-06-17",
+          "quantity": 73,
+          "cost_basis": 1324.89,
+          "cdsc_until": "2027-06-17"
+        }
+      ]
+    },
+    {
+      "symbol": "64990QAB3",
+      "description": "NEW YORK ST DORM AUTH REV 5.000% 07/01/2032",
+      "kind": "bond",
+      "sleeve": "fixed_income",
+      "price": 108.15,
+      "quantity": 20000,
+      "market_value": 21630.0,
+      "lots": [
+        {
+          "acquired": "2023-02-27",
+          "quantity": 20000,
+          "cost_basis": 22285.94
+        }
+      ],
+      "accrued_interest": 413.89
+    }
+  ],
+  "cash": 2591.9,
+  "accrued_interest": 413.89,
+  "total_value": 347436.77,
+  "note": "Prospect: Nancy Keane. Account moving from another custodian. Questionnaire scored moderate. Client was firm that the Johnson & Johnson position stays. Do not touch it. On the first call they said ten thousand dollars of gains max, but after talking to their CPA they're comfortable with up to $20,000 in realized gains this year.",
+  "constraints": {
+    "model": "moderate",
+    "gain_budget": 20000,
+    "holds": [
+      "JNJ"
+    ],
+    "cash_need": 0
+  },
+  "concentrated": null
+}

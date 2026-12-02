@@ -1,0 +1,166 @@
+{
+  "id": "HH-125",
+  "client": "Susan Ibarra",
+  "account_type": "Joint Tenants WROS",
+  "taxable": true,
+  "statement_date": "2026-11-30",
+  "account_number": "3139-3264",
+  "positions": [
+    {
+      "symbol": "HD",
+      "description": "Home Depot Inc",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 402.75,
+      "quantity": 271,
+      "market_value": 109145.25,
+      "lots": [
+        {
+          "acquired": "2024-10-31",
+          "quantity": 271,
+          "cost_basis": 93664.48
+        }
+      ]
+    },
+    {
+      "symbol": "XOM",
+      "description": "Exxon Mobil Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 113.8,
+      "quantity": 942,
+      "market_value": 107199.6,
+      "lots": [
+        {
+          "acquired": "2026-05-22",
+          "quantity": 942,
+          "cost_basis": 98282.5
+        }
+      ]
+    },
+    {
+      "symbol": "PG",
+      "description": "Procter & Gamble Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 168.9,
+      "quantity": 699,
+      "market_value": 118061.1,
+      "lots": [
+        {
+          "acquired": "2019-12-27",
+          "quantity": 699,
+          "cost_basis": 43624.37
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "description": "Intel Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 22.15,
+      "quantity": 3419,
+      "market_value": 75730.85,
+      "lots": [
+        {
+          "acquired": "2020-07-14",
+          "quantity": 1079,
+          "cost_basis": 17294.47
+        },
+        {
+          "acquired": "2019-03-22",
+          "quantity": 2340,
+          "cost_basis": 23463.14
+        }
+      ]
+    },
+    {
+      "symbol": "VTI",
+      "description": "Vanguard Total Stock Market ETF",
+      "kind": "etf",
+      "sleeve": "us_equity",
+      "price": 328.4,
+      "quantity": 181,
+      "market_value": 59440.4,
+      "lots": [
+        {
+          "acquired": "2025-12-05",
+          "quantity": 181,
+          "cost_basis": 53844.11
+        }
+      ]
+    },
+    {
+      "symbol": "BND",
+      "description": "Vanguard Total Bond Market ETF",
+      "kind": "etf",
+      "sleeve": "fixed_income",
+      "price": 73.95,
+      "quantity": 656,
+      "market_value": 48511.2,
+      "lots": [
+        {
+          "acquired": "2017-05-20",
+          "quantity": 656,
+          "cost_basis": 18123.1
+        }
+      ]
+    },
+    {
+      "symbol": "ATFAX",
+      "description": "Atlas Tax-Free Income Fund Class A",
+      "kind": "fund",
+      "sleeve": "fixed_income",
+      "price": 10.92,
+      "quantity": 8780,
+      "market_value": 95877.6,
+      "lots": [
+        {
+          "acquired": "2014-12-03",
+          "quantity": 4768,
+          "cost_basis": 30243.75
+        },
+        {
+          "acquired": "2026-09-08",
+          "quantity": 2378,
+          "cost_basis": 25446.12
+        },
+        {
+          "acquired": "2022-06-30",
+          "quantity": 1634,
+          "cost_basis": 25358.03
+        }
+      ]
+    },
+    {
+      "symbol": "HVGCX",
+      "description": "Harborview Growth Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "us_equity",
+      "price": 41.27,
+      "quantity": 2959,
+      "market_value": 122117.93,
+      "lots": [
+        {
+          "acquired": "2018-06-04",
+          "quantity": 2959,
+          "cost_basis": 81658.88
+        }
+      ]
+    }
+  ],
+  "cash": 13182.78,
+  "accrued_interest": 0.0,
+  "total_value": 749266.71,
+  "note": "Prospect: Susan Ibarra. Account moving from another custodian. Aggressive investor; growth model. Client asked us to leave Home Depot alone for now (wants to revisit next year). Gain budget: $40,000 for 2026. Daughter's tuition is due in January, set aside 15,000 dollars.",
+  "constraints": {
+    "model": "growth",
+    "gain_budget": 40000,
+    "holds": [
+      "HD"
+    ],
+    "cash_need": 15000
+  },
+  "concentrated": null
+}

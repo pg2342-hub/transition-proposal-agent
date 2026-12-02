@@ -1,0 +1,193 @@
+{
+  "id": "HH-103",
+  "client": "Linda Okafor",
+  "account_type": "Individual",
+  "taxable": true,
+  "statement_date": "2026-11-30",
+  "account_number": "1209-8817",
+  "positions": [
+    {
+      "symbol": "AAPL",
+      "description": "Apple Inc",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 232.1,
+      "quantity": 383,
+      "market_value": 88894.3,
+      "lots": [
+        {
+          "acquired": "2015-11-11",
+          "quantity": 88,
+          "cost_basis": 28585.82
+        },
+        {
+          "acquired": "2014-07-27",
+          "quantity": 295,
+          "cost_basis": 18921.53
+        }
+      ]
+    },
+    {
+      "symbol": "KO",
+      "description": "Coca-Cola Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 70.15,
+      "quantity": 1201,
+      "market_value": 84250.15,
+      "lots": [
+        {
+          "acquired": "2018-10-12",
+          "quantity": 89,
+          "cost_basis": 3147.07
+        },
+        {
+          "acquired": "2023-04-11",
+          "quantity": 687,
+          "cost_basis": null
+        },
+        {
+          "acquired": "2015-01-05",
+          "quantity": 425,
+          "cost_basis": 11133.39
+        }
+      ]
+    },
+    {
+      "symbol": "XOM",
+      "description": "Exxon Mobil Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 113.8,
+      "quantity": 1463,
+      "market_value": 166489.4,
+      "lots": [
+        {
+          "acquired": "2022-05-17",
+          "quantity": 46,
+          "cost_basis": 2833.95
+        },
+        {
+          "acquired": "2024-08-03",
+          "quantity": 458,
+          "cost_basis": 63262.21
+        },
+        {
+          "acquired": "2016-05-13",
+          "quantity": 959,
+          "cost_basis": 45885.51
+        }
+      ]
+    },
+    {
+      "symbol": "NVO",
+      "description": "Novo Nordisk A/S ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 72.3,
+      "quantity": 2451,
+      "market_value": 177207.3,
+      "lots": [
+        {
+          "acquired": "2022-12-30",
+          "quantity": 2330,
+          "cost_basis": 129286.5
+        },
+        {
+          "acquired": "2020-12-27",
+          "quantity": 121,
+          "cost_basis": 5712.77
+        }
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "description": "SPDR S&P 500 ETF Trust",
+      "kind": "etf",
+      "sleeve": "us_equity",
+      "price": 668.2,
+      "quantity": 223,
+      "market_value": 149008.6,
+      "lots": [
+        {
+          "acquired": "2017-03-13",
+          "quantity": 49,
+          "cost_basis": 12363.65
+        },
+        {
+          "acquired": "2025-07-30",
+          "quantity": 174,
+          "cost_basis": 103029.37
+        }
+      ]
+    },
+    {
+      "symbol": "MUB",
+      "description": "iShares National Muni Bond ETF",
+      "kind": "etf",
+      "sleeve": "fixed_income",
+      "price": 107.1,
+      "quantity": 1120,
+      "market_value": 119952.0,
+      "lots": [
+        {
+          "acquired": "2026-02-13",
+          "quantity": 1043,
+          "cost_basis": 103524.18
+        },
+        {
+          "acquired": "2020-08-15",
+          "quantity": 77,
+          "cost_basis": 5040.29
+        }
+      ]
+    },
+    {
+      "symbol": "MIVCX",
+      "description": "Meridian International Value Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "intl_equity",
+      "price": 18.62,
+      "quantity": 6372,
+      "market_value": 118646.64,
+      "lots": [
+        {
+          "acquired": "2026-07-12",
+          "quantity": 6372,
+          "cost_basis": 112124.31,
+          "cdsc_until": "2027-07-12"
+        }
+      ]
+    },
+    {
+      "symbol": "64990QAB3",
+      "description": "NEW YORK ST DORM AUTH REV 5.000% 07/01/2032",
+      "kind": "bond",
+      "sleeve": "fixed_income",
+      "price": 108.15,
+      "quantity": 200000,
+      "market_value": 216300.0,
+      "lots": [
+        {
+          "acquired": "2025-04-27",
+          "quantity": 200000,
+          "cost_basis": 214260.38
+        }
+      ],
+      "accrued_interest": 4138.89
+    }
+  ],
+  "cash": 25826.18,
+  "accrued_interest": 4138.89,
+  "total_value": 1150713.46,
+  "note": "Prospect: Linda Okafor. Account moving from another custodian. Questionnaire says growth. Client was firm that the Coca-Cola position stays. Do not touch it. Open to trimming Exxon. Needs $40K in cash by February for a roof replacement.",
+  "constraints": {
+    "model": "growth",
+    "gain_budget": null,
+    "holds": [
+      "KO"
+    ],
+    "cash_need": 40000
+  },
+  "concentrated": null
+}

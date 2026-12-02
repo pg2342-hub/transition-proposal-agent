@@ -1,0 +1,5 @@
+cases: data/ladder_cases.jsonl
+checks: checks_ladder:checks
+agent: agent:ladder_rules
+gate: gate_ladder.yml
+runs: 3

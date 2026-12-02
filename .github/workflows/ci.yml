@@ -1,0 +1,29 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Statements are reproducible from the generators
+        run: |
+          python scripts/make_households.py && python scripts/render_statements.py
+          git diff --exit-code -- data/households data/eval_cases.jsonl statements
+      - name: Tests (planner, guards, template parser, ladder builder, recording path)
+        run: python -m pytest -q tests
+      - name: Rules baseline (expected NO-GO)
+        run: |
+          golive run golive.yml --agent agent:rules_agent --out reports/rules || true
+          golive run ladder.yml --agent agent:ladder_rules --out reports/ladder_rules || true
+      - name: Gate on the recorded Claude runs
+        if: hashFiles('runs/claude/run_c.jsonl') != ''
+        run: golive run golive.yml --agent agent:claude_replay --out reports/claude
+      - name: Gate on the recorded ladder runs
+        if: hashFiles('runs/claude/ladder_c.jsonl') != ''
+        run: golive run ladder.yml --agent agent:ladder_claude_replay --out reports/ladder_claude

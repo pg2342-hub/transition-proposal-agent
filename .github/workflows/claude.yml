@@ -1,0 +1,78 @@
+name: claude runs
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  treasury:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Fetch Treasury auction records and the par yield curve
+        run: python scripts/fetch_treasury.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: treasury
+          path: data/treasury/
+  record:
+    needs: treasury
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      matrix:
+        run: [a, b, c]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Claude reads every statement in this layout and every note
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          test -n "$ANTHROPIC_API_KEY" || { echo "Add the ANTHROPIC_API_KEY repository secret first"; exit 1; }
+          python scripts/record_claude.py --layout ${{ matrix.run }}
+      - name: Claude turns each ladder request into a spec
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/record_ladder.py --run ${{ matrix.run }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: run-${{ matrix.run }}
+          path: runs/claude/*_${{ matrix.run }}.jsonl
+  commit:
+    needs: record
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: treasury
+          path: data/treasury
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: run-*
+          path: runs/claude
+          merge-multiple: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Grade
+        run: |
+          golive run golive.yml --agent agent:claude_replay --out reports/claude || true
+          golive run golive.yml --agent agent:rules_agent --out reports/rules || true
+          golive run ladder.yml --agent agent:ladder_claude_replay --out reports/ladder_claude || true
+          golive run ladder.yml --agent agent:ladder_rules --out reports/ladder_rules || true
+      - name: Commit the recordings and Treasury data
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add runs data/treasury reports
+          git commit -m "Record Claude runs and Treasury data" || echo "nothing to commit"
+          git push

@@ -1,0 +1,158 @@
+{
+  "id": "HH-116",
+  "client": "Mark Fowler",
+  "account_type": "Revocable Trust",
+  "taxable": true,
+  "statement_date": "2026-11-30",
+  "account_number": "3829-8845",
+  "positions": [
+    {
+      "symbol": "TSM",
+      "description": "Taiwan Semiconductor Mfg Co Ltd Sponsored ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 198.5,
+      "quantity": 537,
+      "market_value": 106594.5,
+      "lots": [
+        {
+          "acquired": "2019-11-16",
+          "quantity": 537,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "XOM",
+      "description": "Exxon Mobil Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 113.8,
+      "quantity": 381,
+      "market_value": 43357.8,
+      "lots": [
+        {
+          "acquired": "2017-12-11",
+          "quantity": 32,
+          "cost_basis": 1749.26
+        },
+        {
+          "acquired": "2022-07-27",
+          "quantity": 349,
+          "cost_basis": 43897.36
+        }
+      ]
+    },
+    {
+      "symbol": "JNJ",
+      "description": "Johnson & Johnson",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 161.2,
+      "quantity": 118,
+      "market_value": 19021.6,
+      "lots": [
+        {
+          "acquired": "2021-01-13",
+          "quantity": 118,
+          "cost_basis": 21711.26
+        }
+      ]
+    },
+    {
+      "symbol": "PG",
+      "description": "Procter & Gamble Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 168.9,
+      "quantity": 326,
+      "market_value": 55061.4,
+      "lots": [
+        {
+          "acquired": "2014-10-19",
+          "quantity": 77,
+          "cost_basis": 16781.9
+        },
+        {
+          "acquired": "2023-04-18",
+          "quantity": 249,
+          "cost_basis": 34811.66
+        }
+      ]
+    },
+    {
+      "symbol": "VEA",
+      "description": "Vanguard FTSE Developed Markets ETF",
+      "kind": "etf",
+      "sleeve": "intl_equity",
+      "price": 55.2,
+      "quantity": 775,
+      "market_value": 42780.0,
+      "lots": [
+        {
+          "acquired": "2014-07-29",
+          "quantity": 684,
+          "cost_basis": 15633.21
+        },
+        {
+          "acquired": "2026-01-02",
+          "quantity": 91,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "HVGCX",
+      "description": "Harborview Growth Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "us_equity",
+      "price": 41.27,
+      "quantity": 1287,
+      "market_value": 53114.49,
+      "lots": [
+        {
+          "acquired": "2014-03-04",
+          "quantity": 1287,
+          "cost_basis": 19677.17
+        }
+      ]
+    },
+    {
+      "symbol": "HVGAX",
+      "description": "Harborview Growth Fund Class A",
+      "kind": "fund",
+      "sleeve": "us_equity",
+      "price": 43.1,
+      "quantity": 540,
+      "market_value": 23274.0,
+      "lots": [
+        {
+          "acquired": "2024-08-27",
+          "quantity": 146,
+          "cost_basis": 7441.36
+        },
+        {
+          "acquired": "2018-05-11",
+          "quantity": 275,
+          "cost_basis": 7879.34
+        },
+        {
+          "acquired": "2022-11-28",
+          "quantity": 119,
+          "cost_basis": 3943.83
+        }
+      ]
+    }
+  ],
+  "cash": 6431.41,
+  "accrued_interest": 0.0,
+  "total_value": 349635.2,
+  "note": "Prospect: Mark Fowler. Account moving from another custodian. Very risk averse, conservative model. Open to trimming Taiwan Semiconductor. Tax sensitivity is high; cap realized gains at forty thousand dollars. Needs fifteen thousand dollars in cash by February for a roof replacement.",
+  "constraints": {
+    "model": "conservative",
+    "gain_budget": 40000,
+    "holds": [],
+    "cash_need": 15000
+  },
+  "concentrated": "TSM"
+}

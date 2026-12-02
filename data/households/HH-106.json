@@ -1,0 +1,138 @@
+{
+  "id": "HH-106",
+  "client": "David Pruitt",
+  "account_type": "Joint Tenants WROS",
+  "taxable": true,
+  "statement_date": "2026-11-30",
+  "account_number": "5044-8054",
+  "positions": [
+    {
+      "symbol": "AAPL",
+      "description": "Apple Inc",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 232.1,
+      "quantity": 896,
+      "market_value": 207961.6,
+      "lots": [
+        {
+          "acquired": "2026-08-26",
+          "quantity": 896,
+          "cost_basis": 198834.2
+        }
+      ]
+    },
+    {
+      "symbol": "JNJ",
+      "description": "Johnson & Johnson",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 161.2,
+      "quantity": 1321,
+      "market_value": 212945.2,
+      "lots": [
+        {
+          "acquired": "2017-01-05",
+          "quantity": 164,
+          "cost_basis": null
+        },
+        {
+          "acquired": "2015-07-17",
+          "quantity": 652,
+          "cost_basis": 32643.2
+        },
+        {
+          "acquired": "2023-04-15",
+          "quantity": 505,
+          "cost_basis": 73968.22
+        }
+      ]
+    },
+    {
+      "symbol": "NVO",
+      "description": "Novo Nordisk A/S ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 72.3,
+      "quantity": 1160,
+      "market_value": 83868.0,
+      "lots": [
+        {
+          "acquired": "2021-11-11",
+          "quantity": 1160,
+          "cost_basis": 53676.98
+        }
+      ]
+    },
+    {
+      "symbol": "KO",
+      "description": "Coca-Cola Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 70.15,
+      "quantity": 2007,
+      "market_value": 140791.05,
+      "lots": [
+        {
+          "acquired": "2023-04-22",
+          "quantity": 1538,
+          "cost_basis": 93677.74
+        },
+        {
+          "acquired": "2014-10-17",
+          "quantity": 469,
+          "cost_basis": 36255.32
+        }
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "description": "SPDR S&P 500 ETF Trust",
+      "kind": "etf",
+      "sleeve": "us_equity",
+      "price": 668.2,
+      "quantity": 182,
+      "market_value": 121612.4,
+      "lots": [
+        {
+          "acquired": "2022-08-06",
+          "quantity": 182,
+          "cost_basis": 91928.49
+        }
+      ]
+    },
+    {
+      "symbol": "HVGCX",
+      "description": "Harborview Growth Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "us_equity",
+      "price": 41.27,
+      "quantity": 2525,
+      "market_value": 104206.75,
+      "lots": [
+        {
+          "acquired": "2026-05-10",
+          "quantity": 2148,
+          "cost_basis": 84344.05,
+          "cdsc_until": "2027-05-10"
+        },
+        {
+          "acquired": "2014-08-14",
+          "quantity": 377,
+          "cost_basis": 5662.94
+        }
+      ]
+    }
+  ],
+  "cash": 27873.46,
+  "accrued_interest": 0.0,
+  "total_value": 899258.46,
+  "note": "Prospect: David Pruitt. Account moving from another custodian. Questionnaire scored moderate. On the first call they said 15,000 dollars of gains max, but after talking to their CPA they're comfortable with up to 30k in realized gains this year.",
+  "constraints": {
+    "model": "moderate",
+    "gain_budget": 30000,
+    "holds": [],
+    "cash_need": 0
+  },
+  "concentrated": null
+}

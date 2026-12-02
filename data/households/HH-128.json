@@ -1,0 +1,187 @@
+{
+  "id": "HH-128",
+  "client": "Michael Jensen",
+  "account_type": "Revocable Trust",
+  "taxable": true,
+  "statement_date": "2026-11-30",
+  "account_number": "4956-8407",
+  "positions": [
+    {
+      "symbol": "INTC",
+      "description": "Intel Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 22.15,
+      "quantity": 3803,
+      "market_value": 84236.45,
+      "lots": [
+        {
+          "acquired": "2021-12-22",
+          "quantity": 1432,
+          "cost_basis": 15010.14
+        },
+        {
+          "acquired": "2019-12-28",
+          "quantity": 2371,
+          "cost_basis": 22130.25
+        }
+      ]
+    },
+    {
+      "symbol": "PG",
+      "description": "Procter & Gamble Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 168.9,
+      "quantity": 566,
+      "market_value": 95597.4,
+      "lots": [
+        {
+          "acquired": "2024-11-19",
+          "quantity": 189,
+          "cost_basis": 26838.84
+        },
+        {
+          "acquired": "2016-08-17",
+          "quantity": 377,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "KO",
+      "description": "Coca-Cola Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 70.15,
+      "quantity": 2096,
+      "market_value": 147034.4,
+      "lots": [
+        {
+          "acquired": "2023-05-27",
+          "quantity": 1060,
+          "cost_basis": 58495.83
+        },
+        {
+          "acquired": "2018-01-05",
+          "quantity": 464,
+          "cost_basis": 15398.11
+        },
+        {
+          "acquired": "2021-07-27",
+          "quantity": 572,
+          "cost_basis": 27047.02
+        }
+      ]
+    },
+    {
+      "symbol": "XOM",
+      "description": "Exxon Mobil Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 113.8,
+      "quantity": 646,
+      "market_value": 73514.8,
+      "lots": [
+        {
+          "acquired": "2026-05-15",
+          "quantity": 646,
+          "cost_basis": 71199.68
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "description": "Taiwan Semiconductor Mfg Co Ltd Sponsored ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 198.5,
+      "quantity": 498,
+      "market_value": 98853.0,
+      "lots": [
+        {
+          "acquired": "2017-11-18",
+          "quantity": 498,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "MUB",
+      "description": "iShares National Muni Bond ETF",
+      "kind": "etf",
+      "sleeve": "fixed_income",
+      "price": 107.1,
+      "quantity": 1360,
+      "market_value": 145656.0,
+      "lots": [
+        {
+          "acquired": "2025-12-11",
+          "quantity": 1360,
+          "cost_basis": 132122.79
+        }
+      ]
+    },
+    {
+      "symbol": "VTI",
+      "description": "Vanguard Total Stock Market ETF",
+      "kind": "etf",
+      "sleeve": "us_equity",
+      "price": 328.4,
+      "quantity": 432,
+      "market_value": 141868.8,
+      "lots": [
+        {
+          "acquired": "2016-12-16",
+          "quantity": 187,
+          "cost_basis": 18569.89
+        },
+        {
+          "acquired": "2019-09-10",
+          "quantity": 171,
+          "cost_basis": 35700.33
+        },
+        {
+          "acquired": "2018-04-28",
+          "quantity": 74,
+          "cost_basis": 34259.07
+        }
+      ]
+    },
+    {
+      "symbol": "MIVCX",
+      "description": "Meridian International Value Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "intl_equity",
+      "price": 18.62,
+      "quantity": 4663,
+      "market_value": 86825.06,
+      "lots": [
+        {
+          "acquired": "2014-07-29",
+          "quantity": 2732,
+          "cost_basis": 19464.74
+        },
+        {
+          "acquired": "2026-10-17",
+          "quantity": 1931,
+          "cost_basis": 35360.73,
+          "cdsc_until": "2027-10-17"
+        }
+      ]
+    }
+  ],
+  "cash": 26018.64,
+  "accrued_interest": 0.0,
+  "total_value": 899604.55,
+  "note": "Prospect: Michael Jensen. Account moving from another custodian. Questionnaire scored moderate. Client was firm that the Taiwan Semiconductor position stays. Do not touch it. Mentioned a sibling made money in Coca-Cola; no attachment to it though. Willing to realize about 30,000 dollars of capital gains to get into the model.",
+  "constraints": {
+    "model": "moderate",
+    "gain_budget": 30000,
+    "holds": [
+      "TSM"
+    ],
+    "cash_need": 0
+  },
+  "concentrated": null
+}

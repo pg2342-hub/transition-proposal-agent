@@ -1,0 +1,170 @@
+{
+  "id": "HH-115",
+  "client": "Janet Sato",
+  "account_type": "Revocable Trust",
+  "taxable": true,
+  "statement_date": "2026-11-30",
+  "account_number": "7297-6457",
+  "positions": [
+    {
+      "symbol": "PG",
+      "description": "Procter & Gamble Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 168.9,
+      "quantity": 1349,
+      "market_value": 227846.1,
+      "lots": [
+        {
+          "acquired": "2014-12-04",
+          "quantity": 581,
+          "cost_basis": 35942.32
+        },
+        {
+          "acquired": "2017-12-06",
+          "quantity": 367,
+          "cost_basis": 30312.71
+        },
+        {
+          "acquired": "2014-11-17",
+          "quantity": 401,
+          "cost_basis": 26032.17
+        }
+      ]
+    },
+    {
+      "symbol": "MSFT",
+      "description": "Microsoft Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 468.4,
+      "quantity": 253,
+      "market_value": 118505.2,
+      "lots": [
+        {
+          "acquired": "2015-07-04",
+          "quantity": 187,
+          "cost_basis": 31809.78
+        },
+        {
+          "acquired": "2013-12-01",
+          "quantity": 66,
+          "cost_basis": 14959.73
+        }
+      ]
+    },
+    {
+      "symbol": "NVO",
+      "description": "Novo Nordisk A/S ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 72.3,
+      "quantity": 1111,
+      "market_value": 80325.3,
+      "lots": [
+        {
+          "acquired": "2021-07-07",
+          "quantity": 701,
+          "cost_basis": 20667.78
+        },
+        {
+          "acquired": "2014-07-14",
+          "quantity": 410,
+          "cost_basis": 8395.61
+        }
+      ]
+    },
+    {
+      "symbol": "BND",
+      "description": "Vanguard Total Bond Market ETF",
+      "kind": "etf",
+      "sleeve": "fixed_income",
+      "price": 73.95,
+      "quantity": 898,
+      "market_value": 66407.1,
+      "lots": [
+        {
+          "acquired": "2023-07-30",
+          "quantity": 898,
+          "cost_basis": 89130.98
+        }
+      ]
+    },
+    {
+      "symbol": "VXUS",
+      "description": "Vanguard Total International Stock ETF",
+      "kind": "etf",
+      "sleeve": "intl_equity",
+      "price": 70.85,
+      "quantity": 1517,
+      "market_value": 107479.45,
+      "lots": [
+        {
+          "acquired": "2017-08-08",
+          "quantity": 981,
+          "cost_basis": 33722.86
+        },
+        {
+          "acquired": "2020-04-16",
+          "quantity": 536,
+          "cost_basis": 16622.28
+        }
+      ]
+    },
+    {
+      "symbol": "AGG",
+      "description": "iShares Core US Aggregate Bond ETF",
+      "kind": "etf",
+      "sleeve": "fixed_income",
+      "price": 99.8,
+      "quantity": 666,
+      "market_value": 66466.8,
+      "lots": [
+        {
+          "acquired": "2016-05-01",
+          "quantity": 666,
+          "cost_basis": 31889.02
+        }
+      ]
+    },
+    {
+      "symbol": "ATFAX",
+      "description": "Atlas Tax-Free Income Fund Class A",
+      "kind": "fund",
+      "sleeve": "fixed_income",
+      "price": 10.92,
+      "quantity": 6112,
+      "market_value": 66743.04,
+      "lots": [
+        {
+          "acquired": "2016-01-06",
+          "quantity": 371,
+          "cost_basis": 2190.93
+        },
+        {
+          "acquired": "2026-04-07",
+          "quantity": 4843,
+          "cost_basis": 45441.85
+        },
+        {
+          "acquired": "2018-11-24",
+          "quantity": 898,
+          "cost_basis": 5662.18
+        }
+      ]
+    }
+  ],
+  "cash": 15506.91,
+  "accrued_interest": 0.0,
+  "total_value": 749279.9,
+  "note": "Prospect: Janet Sato. Account moving from another custodian. Risk profile came back conservative. Janet will not sell the Microsoft shares under any circumstances. They were inherited from a parent.",
+  "constraints": {
+    "model": "conservative",
+    "gain_budget": null,
+    "holds": [
+      "MSFT"
+    ],
+    "cash_need": 0
+  },
+  "concentrated": "PG"
+}

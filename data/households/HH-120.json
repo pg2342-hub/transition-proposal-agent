@@ -1,0 +1,150 @@
+{
+  "id": "HH-120",
+  "client": "Kevin Nakamura",
+  "account_type": "Joint Tenants WROS",
+  "taxable": true,
+  "statement_date": "2026-11-30",
+  "account_number": "9313-7138",
+  "positions": [
+    {
+      "symbol": "TSM",
+      "description": "Taiwan Semiconductor Mfg Co Ltd Sponsored ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 198.5,
+      "quantity": 715,
+      "market_value": 141927.5,
+      "lots": [
+        {
+          "acquired": "2014-11-16",
+          "quantity": 715,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "XOM",
+      "description": "Exxon Mobil Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 113.8,
+      "quantity": 1428,
+      "market_value": 162506.4,
+      "lots": [
+        {
+          "acquired": "2023-11-22",
+          "quantity": 519,
+          "cost_basis": 39775.58
+        },
+        {
+          "acquired": "2019-08-01",
+          "quantity": 111,
+          "cost_basis": 18450.32
+        },
+        {
+          "acquired": "2026-09-14",
+          "quantity": 798,
+          "cost_basis": 108861.15
+        }
+      ]
+    },
+    {
+      "symbol": "MSFT",
+      "description": "Microsoft Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 468.4,
+      "quantity": 197,
+      "market_value": 92274.8,
+      "lots": [
+        {
+          "acquired": "2016-07-13",
+          "quantity": 25,
+          "cost_basis": 5693.03
+        },
+        {
+          "acquired": "2015-10-25",
+          "quantity": 172,
+          "cost_basis": 38625.4
+        }
+      ]
+    },
+    {
+      "symbol": "VEA",
+      "description": "Vanguard FTSE Developed Markets ETF",
+      "kind": "etf",
+      "sleeve": "intl_equity",
+      "price": 55.2,
+      "quantity": 3201,
+      "market_value": 176695.2,
+      "lots": [
+        {
+          "acquired": "2014-03-07",
+          "quantity": 1301,
+          "cost_basis": 25295.34
+        },
+        {
+          "acquired": "2018-03-27",
+          "quantity": 1715,
+          "cost_basis": 44962.27
+        },
+        {
+          "acquired": "2022-02-21",
+          "quantity": 185,
+          "cost_basis": 6994.3
+        }
+      ]
+    },
+    {
+      "symbol": "ATFAX",
+      "description": "Atlas Tax-Free Income Fund Class A",
+      "kind": "fund",
+      "sleeve": "fixed_income",
+      "price": 10.92,
+      "quantity": 13763,
+      "market_value": 150291.96,
+      "lots": [
+        {
+          "acquired": "2015-07-28",
+          "quantity": 13763,
+          "cost_basis": 60230.22
+        }
+      ]
+    },
+    {
+      "symbol": "MCBCX",
+      "description": "Meridian Core Bond Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "fixed_income",
+      "price": 9.84,
+      "quantity": 17057,
+      "market_value": 167840.88,
+      "lots": [
+        {
+          "acquired": "2015-04-18",
+          "quantity": 8393,
+          "cost_basis": 98286.01
+        },
+        {
+          "acquired": "2026-04-17",
+          "quantity": 8664,
+          "cost_basis": 115948.85,
+          "cdsc_until": "2027-04-17"
+        }
+      ]
+    }
+  ],
+  "cash": 7834.33,
+  "accrued_interest": 0.0,
+  "total_value": 899371.07,
+  "note": "Prospect: Kevin Nakamura. Account moving from another custodian. Long horizon, growth model. Kevin will not sell the Taiwan Semiconductor shares under any circumstances. They were inherited from a parent. On the first call they said $12,000 of gains max, but after talking to their CPA they're comfortable with up to twenty-five thousand dollars in realized gains this year.",
+  "constraints": {
+    "model": "growth",
+    "gain_budget": 25000,
+    "holds": [
+      "TSM"
+    ],
+    "cash_need": 0
+  },
+  "concentrated": null
+}

@@ -1,0 +1,194 @@
+{
+  "id": "HH-119",
+  "client": "Diane Garza",
+  "account_type": "Traditional IRA",
+  "taxable": false,
+  "statement_date": "2026-11-30",
+  "account_number": "7767-1833",
+  "positions": [
+    {
+      "symbol": "JPM",
+      "description": "JPMorgan Chase & Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 251.3,
+      "quantity": 738,
+      "market_value": 185459.4,
+      "lots": [
+        {
+          "acquired": "2020-05-08",
+          "quantity": 216,
+          "cost_basis": 22864.38
+        },
+        {
+          "acquired": "2015-10-16",
+          "quantity": 206,
+          "cost_basis": 77019.99
+        },
+        {
+          "acquired": "2026-02-03",
+          "quantity": 316,
+          "cost_basis": 72772.21
+        }
+      ]
+    },
+    {
+      "symbol": "MSFT",
+      "description": "Microsoft Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 468.4,
+      "quantity": 93,
+      "market_value": 43561.2,
+      "lots": [
+        {
+          "acquired": "2019-02-22",
+          "quantity": 93,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "KO",
+      "description": "Coca-Cola Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 70.15,
+      "quantity": 535,
+      "market_value": 37530.25,
+      "lots": [
+        {
+          "acquired": "2015-11-17",
+          "quantity": 125,
+          "cost_basis": 3165.83
+        },
+        {
+          "acquired": "2014-11-14",
+          "quantity": 410,
+          "cost_basis": 7585.07
+        }
+      ]
+    },
+    {
+      "symbol": "NVO",
+      "description": "Novo Nordisk A/S ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 72.3,
+      "quantity": 633,
+      "market_value": 45765.9,
+      "lots": [
+        {
+          "acquired": "2017-10-22",
+          "quantity": 633,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "XOM",
+      "description": "Exxon Mobil Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 113.8,
+      "quantity": 602,
+      "market_value": 68507.6,
+      "lots": [
+        {
+          "acquired": "2026-02-09",
+          "quantity": 602,
+          "cost_basis": 79480.08
+        }
+      ]
+    },
+    {
+      "symbol": "VEA",
+      "description": "Vanguard FTSE Developed Markets ETF",
+      "kind": "etf",
+      "sleeve": "intl_equity",
+      "price": 55.2,
+      "quantity": 933,
+      "market_value": 51501.6,
+      "lots": [
+        {
+          "acquired": "2022-12-10",
+          "quantity": 808,
+          "cost_basis": 25087.09
+        },
+        {
+          "acquired": "2025-02-19",
+          "quantity": 125,
+          "cost_basis": 6301.73
+        }
+      ]
+    },
+    {
+      "symbol": "HVGAX",
+      "description": "Harborview Growth Fund Class A",
+      "kind": "fund",
+      "sleeve": "us_equity",
+      "price": 43.1,
+      "quantity": 940,
+      "market_value": 40514.0,
+      "lots": [
+        {
+          "acquired": "2025-09-30",
+          "quantity": 910,
+          "cost_basis": 55348.72
+        },
+        {
+          "acquired": "2019-02-24",
+          "quantity": 30,
+          "cost_basis": 483.52
+        }
+      ]
+    },
+    {
+      "symbol": "MCBCX",
+      "description": "Meridian Core Bond Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "fixed_income",
+      "price": 9.84,
+      "quantity": 7919,
+      "market_value": 77922.96,
+      "lots": [
+        {
+          "acquired": "2026-09-17",
+          "quantity": 7919,
+          "cost_basis": 75140.47,
+          "cdsc_until": "2027-09-17"
+        }
+      ]
+    },
+    {
+      "symbol": "64990QAB3",
+      "description": "NEW YORK ST DORM AUTH REV 5.000% 07/01/2032",
+      "kind": "bond",
+      "sleeve": "fixed_income",
+      "price": 108.15,
+      "quantity": 40000,
+      "market_value": 43260.0,
+      "lots": [
+        {
+          "acquired": "2023-12-09",
+          "quantity": 40000,
+          "cost_basis": 41706.47
+        }
+      ],
+      "accrued_interest": 827.78
+    }
+  ],
+  "cash": 22251.76,
+  "accrued_interest": 827.78,
+  "total_value": 617102.45,
+  "note": "Prospect: Diane Garza. Account moving from another custodian. Moderate risk tolerance. Client was firm that the Microsoft position stays. Do not touch it. Mentioned a sibling made money in Coca-Cola; no attachment to it though. Gain budget: twenty thousand dollars for 2026.",
+  "constraints": {
+    "model": "moderate",
+    "gain_budget": 20000,
+    "holds": [
+      "MSFT"
+    ],
+    "cash_need": 0
+  },
+  "concentrated": "JPM"
+}

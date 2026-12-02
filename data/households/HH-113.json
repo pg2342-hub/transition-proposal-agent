@@ -1,0 +1,186 @@
+{
+  "id": "HH-113",
+  "client": "Carol Eriksen",
+  "account_type": "Individual",
+  "taxable": true,
+  "statement_date": "2026-11-30",
+  "account_number": "8068-8981",
+  "positions": [
+    {
+      "symbol": "JPM",
+      "description": "JPMorgan Chase & Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 251.3,
+      "quantity": 536,
+      "market_value": 134696.8,
+      "lots": [
+        {
+          "acquired": "2019-02-01",
+          "quantity": 454,
+          "cost_basis": 44086.62
+        },
+        {
+          "acquired": "2022-04-28",
+          "quantity": 82,
+          "cost_basis": 17279.82
+        }
+      ]
+    },
+    {
+      "symbol": "XOM",
+      "description": "Exxon Mobil Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 113.8,
+      "quantity": 522,
+      "market_value": 59403.6,
+      "lots": [
+        {
+          "acquired": "2018-10-02",
+          "quantity": 522,
+          "cost_basis": 20642.94
+        }
+      ]
+    },
+    {
+      "symbol": "AAPL",
+      "description": "Apple Inc",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 232.1,
+      "quantity": 523,
+      "market_value": 121388.3,
+      "lots": [
+        {
+          "acquired": "2022-11-16",
+          "quantity": 190,
+          "cost_basis": 31041.32
+        },
+        {
+          "acquired": "2023-09-19",
+          "quantity": 333,
+          "cost_basis": 52404.54
+        }
+      ]
+    },
+    {
+      "symbol": "HD",
+      "description": "Home Depot Inc",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 402.75,
+      "quantity": 154,
+      "market_value": 62023.5,
+      "lots": [
+        {
+          "acquired": "2025-12-19",
+          "quantity": 154,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "description": "Taiwan Semiconductor Mfg Co Ltd Sponsored ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 198.5,
+      "quantity": 495,
+      "market_value": 98257.5,
+      "lots": [
+        {
+          "acquired": "2014-08-06",
+          "quantity": 458,
+          "cost_basis": 41061.22
+        },
+        {
+          "acquired": "2025-05-21",
+          "quantity": 37,
+          "cost_basis": 6583.14
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "description": "Intel Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 22.15,
+      "quantity": 5669,
+      "market_value": 125568.35,
+      "lots": [
+        {
+          "acquired": "2019-08-03",
+          "quantity": 5669,
+          "cost_basis": 170158.7
+        }
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "description": "SPDR S&P 500 ETF Trust",
+      "kind": "etf",
+      "sleeve": "us_equity",
+      "price": 668.2,
+      "quantity": 101,
+      "market_value": 67488.2,
+      "lots": [
+        {
+          "acquired": "2026-04-30",
+          "quantity": 25,
+          "cost_basis": 16120.79
+        },
+        {
+          "acquired": "2022-02-12",
+          "quantity": 72,
+          "cost_basis": 34147.32
+        },
+        {
+          "acquired": "2026-10-01",
+          "quantity": 4,
+          "cost_basis": 2651.73
+        }
+      ]
+    },
+    {
+      "symbol": "ATFAX",
+      "description": "Atlas Tax-Free Income Fund Class A",
+      "kind": "fund",
+      "sleeve": "fixed_income",
+      "price": 10.92,
+      "quantity": 6745,
+      "market_value": 73655.4,
+      "lots": [
+        {
+          "acquired": "2020-09-24",
+          "quantity": 5502,
+          "cost_basis": 41725.64
+        },
+        {
+          "acquired": "2015-05-12",
+          "quantity": 899,
+          "cost_basis": 2708.48
+        },
+        {
+          "acquired": "2026-01-30",
+          "quantity": 344,
+          "cost_basis": 4392.92
+        }
+      ]
+    }
+  ],
+  "cash": 6470.3,
+  "accrued_interest": 0.0,
+  "total_value": 748951.95,
+  "note": "Prospect: Carol Eriksen. Account moving from another custodian. Retiring next year; put them in the conservative model. Client was firm that the Intel position stays. Do not touch it. Tax sensitivity is high; cap realized gains at 20,000 dollars. Needs forty thousand dollars in cash by February for a roof replacement.",
+  "constraints": {
+    "model": "conservative",
+    "gain_budget": 20000,
+    "holds": [
+      "INTC"
+    ],
+    "cash_need": 40000
+  },
+  "concentrated": null
+}

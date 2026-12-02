@@ -1,0 +1,166 @@
+{
+  "id": "HH-122",
+  "client": "James Hale",
+  "account_type": "Joint Tenants WROS",
+  "taxable": true,
+  "statement_date": "2026-11-30",
+  "account_number": "5709-1367",
+  "positions": [
+    {
+      "symbol": "KO",
+      "description": "Coca-Cola Co",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 70.15,
+      "quantity": 3197,
+      "market_value": 224269.55,
+      "lots": [
+        {
+          "acquired": "2014-11-10",
+          "quantity": 773,
+          "cost_basis": 17549.96
+        },
+        {
+          "acquired": "2026-08-01",
+          "quantity": 367,
+          "cost_basis": 25098.68
+        },
+        {
+          "acquired": "2025-12-05",
+          "quantity": 2057,
+          "cost_basis": 125543.72
+        }
+      ]
+    },
+    {
+      "symbol": "MSFT",
+      "description": "Microsoft Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 468.4,
+      "quantity": 261,
+      "market_value": 122252.4,
+      "lots": [
+        {
+          "acquired": "2026-06-21",
+          "quantity": 261,
+          "cost_basis": 112305.47
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "description": "Taiwan Semiconductor Mfg Co Ltd Sponsored ADR",
+      "kind": "stock",
+      "sleeve": "intl_equity",
+      "price": 198.5,
+      "quantity": 1052,
+      "market_value": 208822.0,
+      "lots": [
+        {
+          "acquired": "2023-07-02",
+          "quantity": 108,
+          "cost_basis": 12292.86
+        },
+        {
+          "acquired": "2024-10-02",
+          "quantity": 944,
+          "cost_basis": 120807.1
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "description": "Intel Corp",
+      "kind": "stock",
+      "sleeve": "us_equity",
+      "price": 22.15,
+      "quantity": 5466,
+      "market_value": 121071.9,
+      "lots": [
+        {
+          "acquired": "2026-03-28",
+          "quantity": 1240,
+          "cost_basis": 25197.78
+        },
+        {
+          "acquired": "2014-04-27",
+          "quantity": 774,
+          "cost_basis": 6057.8
+        },
+        {
+          "acquired": "2023-06-17",
+          "quantity": 3452,
+          "cost_basis": 55780.52
+        }
+      ]
+    },
+    {
+      "symbol": "QQQ",
+      "description": "Invesco QQQ Trust Series 1",
+      "kind": "etf",
+      "sleeve": "us_equity",
+      "price": 590.1,
+      "quantity": 242,
+      "market_value": 142804.2,
+      "lots": [
+        {
+          "acquired": "2024-10-06",
+          "quantity": 242,
+          "cost_basis": null
+        }
+      ]
+    },
+    {
+      "symbol": "HVGAX",
+      "description": "Harborview Growth Fund Class A",
+      "kind": "fund",
+      "sleeve": "us_equity",
+      "price": 43.1,
+      "quantity": 3457,
+      "market_value": 148996.7,
+      "lots": [
+        {
+          "acquired": "2026-02-01",
+          "quantity": 2745,
+          "cost_basis": 108846.15
+        },
+        {
+          "acquired": "2020-01-23",
+          "quantity": 712,
+          "cost_basis": 17625.59
+        }
+      ]
+    },
+    {
+      "symbol": "MCBCX",
+      "description": "Meridian Core Bond Fund Class C",
+      "kind": "fund_c",
+      "sleeve": "fixed_income",
+      "price": 9.84,
+      "quantity": 15768,
+      "market_value": 155157.12,
+      "lots": [
+        {
+          "acquired": "2026-05-30",
+          "quantity": 15768,
+          "cost_basis": 151773.93,
+          "cdsc_until": "2027-05-30"
+        }
+      ]
+    }
+  ],
+  "cash": 26133.13,
+  "accrued_interest": 0.0,
+  "total_value": 1149507.0,
+  "note": "Prospect: James Hale. Account moving from another custodian. Balanced/moderate model fits. Keep the Microsoft; client worked there for 22 years and it's sentimental. Mentioned a sibling made money in Intel; no attachment to it though. Keep realized gains under 15,000 dollars this year.",
+  "constraints": {
+    "model": "moderate",
+    "gain_budget": 15000,
+    "holds": [
+      "MSFT"
+    ],
+    "cash_need": 0
+  },
+  "concentrated": null
+}

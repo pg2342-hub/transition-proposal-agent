@@ -1,0 +1,5 @@
+name: Transition proposal go-live gate
+max_critical_failures: 0
+rules:
+  - name: all households
+    min_pass: 28
