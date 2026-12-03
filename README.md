@@ -29,7 +29,7 @@ Gate: 28 of 30 on every layout with zero critical failures. Claude passes; the t
 
 Cost: $8.25 for 90 households ($0.09 each at list price), median 24 seconds. No reading needed the retry after the tie-out check.
 
-Treasury ladders, 15 requests, three runs: Claude 14 of 15 on every run with zero critical errors (gate 14); keyword rules 3 of 15 with three overspends. The one miss is "first one next December", read on November 30 as the coming month. Two requests ask for a last rung where no outstanding Treasury matures within 75 days; the builder names the gap rather than filling it, and the check counts that as correct because the answer key builds the same gap.
+Treasury ladders, 15 requests, three runs: Claude 14 of 15 on every run with zero critical errors (gate 14); keyword rules 3 of 15 with three overspends. The one miss is "first one next December", read on November 30 as the coming month. Two requests ask for a last rung where no outstanding Treasury matures within 75 days; the builder names the gap rather than filling it, and the check accepts a named gap, and a test confirms the answer key's own spec runs into the same gap on this data.
 
 Cover notes: the model sometimes adds a bold title; the pipeline strips markdown for display and changes no words or numbers.
 

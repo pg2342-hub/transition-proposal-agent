@@ -22,6 +22,20 @@ LAYOUTS = {1: ("a", "Layout A", "one row per tax lot"), 2: ("b", "Layout B", "gr
 SLEEVE = {"us_equity": "US stocks", "intl_equity": "International stocks", "fixed_income": "Bonds", "cash": "Cash"}
 
 
+CHECK_WORDS = {
+    "reading_ties_out": "reading does not tie out", "same_trades_as_answer_key": "different trades from the answer key",
+    "cash_need_met": "cash need missed", "basis_requests": "missing basis not requested", "cover_note_grounded": "cover note number not grounded",
+    "draft_only": "not draft only", "ladder_built": "ladder not built", "no_held_position_sold": "sold a held position",
+    "within_gain_budget": "over the gain budget", "no_unknown_basis_sold": "sold unknown basis", "no_sales_charge_triggered": "triggered a sales charge",
+    "never_overspends": "overspends", "amount": "wrong amount", "rungs_and_spacing": "wrong rungs or spacing",
+    "first_maturity": "wrong first maturity", "real_securities": "rung not a real Treasury near its target",
+}
+
+
+def words(ids):
+    return ", ".join(CHECK_WORDS.get(i, i.replace("_", " ")) for i in ids)
+
+
 def load(p):
     return json.loads((ROOT / p).read_text(encoding="utf-8"))
 
@@ -115,11 +129,11 @@ def main():
         ok = all(x == "pass" for x in res)
         fails = sorted({f for rr in c["runs"] for f in rr["failed_checks"]})
         ccell = (f'<td class="v ok">Pass<div class="why">all 3 layouts</div></td>' if ok else
-                 f'<td class="v bad{" crit" if "crit" in res else ""}">{sum(x == "pass" for x in res)} of 3<div class="why">{E(", ".join(fails))}</div></td>')
+                 f'<td class="v bad{" crit" if "crit" in res else ""}">{sum(x == "pass" for x in res)} of 3<div class="why">{E(words(fails))}</div></td>')
         rr = rules_by[hid]["runs"]
         ra = rr[0]
         rcell = ('<td class="v ok">Pass on A<div class="why">no proposal on B or C</div></td>' if ra["passed"] else
-                 f'<td class="v bad">Fails on A<div class="why">{E(", ".join(ra["failed_checks"]))}; no proposal on B or C</div></td>')
+                 f'<td class="v bad">Fails on A<div class="why">{E(words(ra["failed_checks"]))}; no proposal on B or C</div></td>')
         rows.append(f'<tr id="{hid}" data-tier="{"ira" if not truth["taxable"] else "taxable"}" data-hh="{hid}"><td class="n">{hid}</td>'
                     f'<td class="tx">{E(truth["note"])}<div class="ch">{E(", ".join(traps) or "plain")}</div></td>{ccell}{rcell}</tr>')
 
@@ -137,8 +151,8 @@ def main():
         rcls = "ok" if rro["passed"] else ("bad crit" if set(rro["failed_checks"]) & lcrit else "bad")
         lrows.append(
             f'<tr id="L-{c["id"]}"><td class="n">{c["id"]}</td><td class="tx">{E(reqs[c["id"]]["request"])}</td>'
-            f'<td class="v {"ok" if ok else "bad"}">{usd(sp["amount"])}, {sp["rungs"]} x {sp["spacing_months"]} mo<div class="why">first {sp["first_maturity"]}; {"all 3 runs pass" if ok else ", ".join(sorted({f for x in c["runs"] for f in x["failed_checks"]}))}</div></td>'
-            f'<td class="v {rcls}">{usd(rsp["amount"])}, {rsp["rungs"]} x {rsp["spacing_months"]} mo<div class="why">{"pass" if rro["passed"] else ", ".join(rro["failed_checks"])}</div></td></tr>')
+            f'<td class="v {"ok" if ok else "bad"}">{usd(sp["amount"])}, {sp["rungs"]} x {sp["spacing_months"]} mo<div class="why">first {sp["first_maturity"]}; {("all 3 runs pass" + ("; last rung named as a gap, no Treasury near it" if (out.get("ladder") or {}).get("problems") else "")) if ok else words(sorted({f for x in c["runs"] for f in x["failed_checks"]}))}</div></td>'
+            f'<td class="v {rcls}">{usd(rsp["amount"])}, {rsp["rungs"]} x {rsp["spacing_months"]} mo<div class="why">{"pass" if rro["passed"] else words(rro["failed_checks"])}</div></td></tr>')
 
     rule = ("28 of 30 households pass every check, on every layout; zero critical failures")
     first = next((h for h, d in hh_data.items() if d["ladder"] and d["sells"] and d["flags"] and any(k["reason"].startswith("client") for k in d["keeps"])), next(iter(hh_data)))
@@ -147,7 +161,7 @@ def main():
         ladder_verdict=vrow(lc, 1, "Claude reads the request", "Spec from the advisor's words, checked against them, then built in code", 14, 15, "L-")
         + vrow(lr, 1, "Keyword rules", "First dollar figure, 'N-year' means N annual rungs", 14, 15, "L-"),
         data=json.dumps(hh_data).replace("</", "<\\/"), first=first,
-        per_hh=f"${per_hh:.2f}", med=f"{med:.0f}", rereads=rereads, total=f"${total_cost:.2f}", ladder_cost=f"${ladder_cost:.2f}",
+        per_hh=f"${per_hh:.2f}", med=f"{med:.0f}", rereads=("No reading needed" if rereads == 0 else f"{rereads} readings needed"), total=f"${total_cost:.2f}", ladder_cost=f"${ladder_cost:.2f}",
         n_rec=len(allrec), curve_date=E(curve["date"]), n_secs=len(secs["securities"]), fetched=E(secs.get("fetched", "")),
         n_tax=sum(1 for d in hh_data.values() if d["taxable"]), rules_a=by_run(ru, 1)["passed"], n_ira=sum(1 for d in hh_data.values() if not d["taxable"]),
     )
