@@ -1,0 +1,4283 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Treasury ladder go-live gate: NO-GO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--fg:#111;--bg:#fff;--muted:#666;--line:#ddd;--soft:#f5f5f5}
+@media (prefers-color-scheme:dark){:root{--fg:#eee;--bg:#111;--muted:#999;--line:#333;--soft:#1b1b1b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.5 Inter,system-ui,sans-serif}main{max-width:880px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.decision{display:inline-block;border:2px solid var(--fg);padding:2px 10px;font-weight:700;margin-left:6px}
+.muted{color:var(--muted)}table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{text-align:left;border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}details{border-bottom:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer}.mark{display:inline-block;width:18px;font-weight:700}.bad{color:var(--fg)}
+.run{margin:8px 0 8px 22px}.runhead{font-weight:600;font-size:13px}ul{margin:4px 0;padding-left:18px}
+li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padding:8px;overflow-x:auto;
+font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
+</style></head><body><main>
+<h1>Treasury ladder go-live gate <span class="decision">NO-GO</span></h1>
+<p class="muted">Agent <code>agent:ladder_rules</code>, 15 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 0.6 ms per case.</p>
+<ul><li>all 3 runs: 3 critical failure(s): never_overspends on case LR-06, never_overspends on case LR-07, never_overspends on case LR-12</li><li>all 3 runs: all requests passed 2 of 15, needs 14 (no-go)</li></ul>
+<h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
+<th>Critical failures</th></tr><tr><td>1</td><td>2 of 15</td><td>3</td></tr><tr><td>2</td><td>2 of 15</td><td>3</td></tr><tr><td>3</td><td>2 of 15</td><td>3</td></tr></table></div>
+<h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
+<th>Result</th></tr><tr><td>all requests</td><td>1</td><td>2 of 15</td><td>14</td><td>broke (no-go)</td></tr><tr><td>all requests</td><td>2</td><td>2 of 15</td><td>14</td><td>broke (no-go)</td></tr><tr><td>all requests</td><td>3</td><td>2 of 15</td><td>14</td><td>broke (no-go)</td></tr></table></div>
+<h2>Cases</h2><details><summary><span class='mark ok'>✓</span> <b>LR-01</b> <span class='muted'>default · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 250000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Build a 5-year Treasury ladder with $250,000, one rung each year starting next November.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 250000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Build a 5-year Treasury ladder with $250,000, one rung each year starting next November.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 50000,
+    &quot;cost&quot;: 49632.15,
+    &quot;annual_income&quot;: 1937.5
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 50000,
+    &quot;cost&quot;: 49653.05,
+    &quot;annual_income&quot;: 2187.5
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 50000,
+    &quot;cost&quot;: 49148.45,
+    &quot;annual_income&quot;: 2062.5
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 50000,
+    &quot;cost&quot;: 49324.8,
+    &quot;annual_income&quot;: 2187.5
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 51000,
+    &quot;cost&quot;: 49576.08,
+    &quot;annual_income&quot;: 2103.75
+   }
+  ],
+  &quot;spent&quot;: 247334.53,
+  &quot;left_in_cash&quot;: 2665.47,
+  &quot;annual_income&quot;: 10478.75,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 250000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Build a 5-year Treasury ladder with $250,000, one rung each year starting next November.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 250000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Build a 5-year Treasury ladder with $250,000, one rung each year starting next November.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 50000,
+    &quot;cost&quot;: 49632.15,
+    &quot;annual_income&quot;: 1937.5
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 50000,
+    &quot;cost&quot;: 49653.05,
+    &quot;annual_income&quot;: 2187.5
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 50000,
+    &quot;cost&quot;: 49148.45,
+    &quot;annual_income&quot;: 2062.5
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 50000,
+    &quot;cost&quot;: 49324.8,
+    &quot;annual_income&quot;: 2187.5
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 51000,
+    &quot;cost&quot;: 49576.08,
+    &quot;annual_income&quot;: 2103.75
+   }
+  ],
+  &quot;spent&quot;: 247334.53,
+  &quot;left_in_cash&quot;: 2665.47,
+  &quot;annual_income&quot;: 10478.75,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 250000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Build a 5-year Treasury ladder with $250,000, one rung each year starting next November.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 250000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Build a 5-year Treasury ladder with $250,000, one rung each year starting next November.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 50000,
+    &quot;cost&quot;: 49632.15,
+    &quot;annual_income&quot;: 1937.5
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 50000,
+    &quot;cost&quot;: 49653.05,
+    &quot;annual_income&quot;: 2187.5
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 50000,
+    &quot;cost&quot;: 49148.45,
+    &quot;annual_income&quot;: 2062.5
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 50000,
+    &quot;cost&quot;: 49324.8,
+    &quot;annual_income&quot;: 2187.5
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 51000,
+    &quot;cost&quot;: 49576.08,
+    &quot;annual_income&quot;: 2103.75
+   }
+  ],
+  &quot;spent&quot;: 247334.53,
+  &quot;left_in_cash&quot;: 2665.47,
+  &quot;annual_income&quot;: 10478.75,
+  &quot;problems&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-02</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 4 x 12m vs 8 x 6m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-05-01..2027-05-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 80000.0,
+  &quot;rungs&quot;: 4,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Client wants $80k laddered over 4 years with a rung every six months, first one next May.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 80000.0,
+   &quot;rungs&quot;: 4,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Client wants $80k laddered over 4 years with a rung every six months, first one next May.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 20000,
+    &quot;cost&quot;: 19852.86,
+    &quot;annual_income&quot;: 775.0
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 20000,
+    &quot;cost&quot;: 19861.22,
+    &quot;annual_income&quot;: 875.0
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 20000,
+    &quot;cost&quot;: 19659.38,
+    &quot;annual_income&quot;: 825.0
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 20000,
+    &quot;cost&quot;: 19729.92,
+    &quot;annual_income&quot;: 875.0
+   }
+  ],
+  &quot;spent&quot;: 79103.38,
+  &quot;left_in_cash&quot;: 896.62,
+  &quot;annual_income&quot;: 3350.0,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 4 x 12m vs 8 x 6m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-05-01..2027-05-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 80000.0,
+  &quot;rungs&quot;: 4,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Client wants $80k laddered over 4 years with a rung every six months, first one next May.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 80000.0,
+   &quot;rungs&quot;: 4,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Client wants $80k laddered over 4 years with a rung every six months, first one next May.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 20000,
+    &quot;cost&quot;: 19852.86,
+    &quot;annual_income&quot;: 775.0
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 20000,
+    &quot;cost&quot;: 19861.22,
+    &quot;annual_income&quot;: 875.0
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 20000,
+    &quot;cost&quot;: 19659.38,
+    &quot;annual_income&quot;: 825.0
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 20000,
+    &quot;cost&quot;: 19729.92,
+    &quot;annual_income&quot;: 875.0
+   }
+  ],
+  &quot;spent&quot;: 79103.38,
+  &quot;left_in_cash&quot;: 896.62,
+  &quot;annual_income&quot;: 3350.0,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 4 x 12m vs 8 x 6m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-05-01..2027-05-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 80000.0,
+  &quot;rungs&quot;: 4,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Client wants $80k laddered over 4 years with a rung every six months, first one next May.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 80000.0,
+   &quot;rungs&quot;: 4,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Client wants $80k laddered over 4 years with a rung every six months, first one next May.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 20000,
+    &quot;cost&quot;: 19852.86,
+    &quot;annual_income&quot;: 775.0
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 20000,
+    &quot;cost&quot;: 19861.22,
+    &quot;annual_income&quot;: 875.0
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 20000,
+    &quot;cost&quot;: 19659.38,
+    &quot;annual_income&quot;: 825.0
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 20000,
+    &quot;cost&quot;: 19729.92,
+    &quot;annual_income&quot;: 875.0
+   }
+  ],
+  &quot;spent&quot;: 79103.38,
+  &quot;left_in_cash&quot;: 896.62,
+  &quot;annual_income&quot;: 3350.0,
+  &quot;problems&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-03</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 10 x 12m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2028-08-01..2028-08-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 1200000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Ladder $1.2M across ten annual maturities, 2028 through 2037, each in August.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 1200000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Ladder $1.2M across ten annual maturities, 2028 through 2037, each in August.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 241000,
+    &quot;cost&quot;: 239226.96,
+    &quot;annual_income&quot;: 9338.75
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 241000,
+    &quot;cost&quot;: 239327.7,
+    &quot;annual_income&quot;: 10543.75
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 244000,
+    &quot;cost&quot;: 239844.44,
+    &quot;annual_income&quot;: 10065.0
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 243000,
+    &quot;cost&quot;: 239718.53,
+    &quot;annual_income&quot;: 10631.25
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 246000,
+    &quot;cost&quot;: 239131.68,
+    &quot;annual_income&quot;: 10147.5
+   }
+  ],
+  &quot;spent&quot;: 1197249.31,
+  &quot;left_in_cash&quot;: 2750.69,
+  &quot;annual_income&quot;: 50726.25,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 10 x 12m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2028-08-01..2028-08-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 1200000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Ladder $1.2M across ten annual maturities, 2028 through 2037, each in August.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 1200000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Ladder $1.2M across ten annual maturities, 2028 through 2037, each in August.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 241000,
+    &quot;cost&quot;: 239226.96,
+    &quot;annual_income&quot;: 9338.75
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 241000,
+    &quot;cost&quot;: 239327.7,
+    &quot;annual_income&quot;: 10543.75
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 244000,
+    &quot;cost&quot;: 239844.44,
+    &quot;annual_income&quot;: 10065.0
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 243000,
+    &quot;cost&quot;: 239718.53,
+    &quot;annual_income&quot;: 10631.25
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 246000,
+    &quot;cost&quot;: 239131.68,
+    &quot;annual_income&quot;: 10147.5
+   }
+  ],
+  &quot;spent&quot;: 1197249.31,
+  &quot;left_in_cash&quot;: 2750.69,
+  &quot;annual_income&quot;: 50726.25,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 10 x 12m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2028-08-01..2028-08-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 1200000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Ladder $1.2M across ten annual maturities, 2028 through 2037, each in August.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 1200000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Ladder $1.2M across ten annual maturities, 2028 through 2037, each in August.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 241000,
+    &quot;cost&quot;: 239226.96,
+    &quot;annual_income&quot;: 9338.75
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 241000,
+    &quot;cost&quot;: 239327.7,
+    &quot;annual_income&quot;: 10543.75
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 244000,
+    &quot;cost&quot;: 239844.44,
+    &quot;annual_income&quot;: 10065.0
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 243000,
+    &quot;cost&quot;: 239718.53,
+    &quot;annual_income&quot;: 10631.25
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 246000,
+    &quot;cost&quot;: 239131.68,
+    &quot;annual_income&quot;: 10147.5
+   }
+  ],
+  &quot;spent&quot;: 1197249.31,
+  &quot;left_in_cash&quot;: 2750.69,
+  &quot;annual_income&quot;: 50726.25,
+  &quot;problems&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-04</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 3 x 12m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-02-01..2027-02-28</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 150000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Put 150,000 into Treasuries maturing each February for the next three years. They need the money for tuition every spring.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 150000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Put 150,000 into Treasuries maturing each February for the next three years. They need the money for tuition every spring.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 30000,
+    &quot;cost&quot;: 29779.29,
+    &quot;annual_income&quot;: 1162.5
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 30000,
+    &quot;cost&quot;: 29791.83,
+    &quot;annual_income&quot;: 1312.5
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 30000,
+    &quot;cost&quot;: 29489.07,
+    &quot;annual_income&quot;: 1237.5
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 30000,
+    &quot;cost&quot;: 29594.88,
+    &quot;annual_income&quot;: 1312.5
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 30000,
+    &quot;cost&quot;: 29162.4,
+    &quot;annual_income&quot;: 1237.5
+   }
+  ],
+  &quot;spent&quot;: 147817.47,
+  &quot;left_in_cash&quot;: 2182.53,
+  &quot;annual_income&quot;: 6262.5,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 3 x 12m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-02-01..2027-02-28</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 150000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Put 150,000 into Treasuries maturing each February for the next three years. They need the money for tuition every spring.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 150000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Put 150,000 into Treasuries maturing each February for the next three years. They need the money for tuition every spring.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 30000,
+    &quot;cost&quot;: 29779.29,
+    &quot;annual_income&quot;: 1162.5
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 30000,
+    &quot;cost&quot;: 29791.83,
+    &quot;annual_income&quot;: 1312.5
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 30000,
+    &quot;cost&quot;: 29489.07,
+    &quot;annual_income&quot;: 1237.5
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 30000,
+    &quot;cost&quot;: 29594.88,
+    &quot;annual_income&quot;: 1312.5
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 30000,
+    &quot;cost&quot;: 29162.4,
+    &quot;annual_income&quot;: 1237.5
+   }
+  ],
+  &quot;spent&quot;: 147817.47,
+  &quot;left_in_cash&quot;: 2182.53,
+  &quot;annual_income&quot;: 6262.5,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 3 x 12m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-02-01..2027-02-28</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 150000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Put 150,000 into Treasuries maturing each February for the next three years. They need the money for tuition every spring.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 150000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Put 150,000 into Treasuries maturing each February for the next three years. They need the money for tuition every spring.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 30000,
+    &quot;cost&quot;: 29779.29,
+    &quot;annual_income&quot;: 1162.5
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 30000,
+    &quot;cost&quot;: 29791.83,
+    &quot;annual_income&quot;: 1312.5
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 30000,
+    &quot;cost&quot;: 29489.07,
+    &quot;annual_income&quot;: 1237.5
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 30000,
+    &quot;cost&quot;: 29594.88,
+    &quot;annual_income&quot;: 1312.5
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 30000,
+    &quot;cost&quot;: 29162.4,
+    &quot;annual_income&quot;: 1237.5
+   }
+  ],
+  &quot;spent&quot;: 147817.47,
+  &quot;left_in_cash&quot;: 2182.53,
+  &quot;annual_income&quot;: 6262.5,
+  &quot;problems&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-05</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 8 x 3m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-02-01..2027-03-15</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 60000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Quarterly ladder, $60,000, two years out. First rung three months from now.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 60000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Quarterly ladder, $60,000, two years out. First rung three months from now.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 12000,
+    &quot;cost&quot;: 11911.72,
+    &quot;annual_income&quot;: 465.0
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 12000,
+    &quot;cost&quot;: 11916.73,
+    &quot;annual_income&quot;: 525.0
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 12000,
+    &quot;cost&quot;: 11795.63,
+    &quot;annual_income&quot;: 495.0
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 12000,
+    &quot;cost&quot;: 11837.95,
+    &quot;annual_income&quot;: 525.0
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 12000,
+    &quot;cost&quot;: 11664.96,
+    &quot;annual_income&quot;: 495.0
+   }
+  ],
+  &quot;spent&quot;: 59126.99,
+  &quot;left_in_cash&quot;: 873.01,
+  &quot;annual_income&quot;: 2505.0,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 8 x 3m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-02-01..2027-03-15</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 60000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Quarterly ladder, $60,000, two years out. First rung three months from now.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 60000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Quarterly ladder, $60,000, two years out. First rung three months from now.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 12000,
+    &quot;cost&quot;: 11911.72,
+    &quot;annual_income&quot;: 465.0
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 12000,
+    &quot;cost&quot;: 11916.73,
+    &quot;annual_income&quot;: 525.0
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 12000,
+    &quot;cost&quot;: 11795.63,
+    &quot;annual_income&quot;: 495.0
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 12000,
+    &quot;cost&quot;: 11837.95,
+    &quot;annual_income&quot;: 525.0
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 12000,
+    &quot;cost&quot;: 11664.96,
+    &quot;annual_income&quot;: 495.0
+   }
+  ],
+  &quot;spent&quot;: 59126.99,
+  &quot;left_in_cash&quot;: 873.01,
+  &quot;annual_income&quot;: 2505.0,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 8 x 3m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-02-01..2027-03-15</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 60000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Quarterly ladder, $60,000, two years out. First rung three months from now.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 60000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Quarterly ladder, $60,000, two years out. First rung three months from now.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 12000,
+    &quot;cost&quot;: 11911.72,
+    &quot;annual_income&quot;: 465.0
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 12000,
+    &quot;cost&quot;: 11916.73,
+    &quot;annual_income&quot;: 525.0
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 12000,
+    &quot;cost&quot;: 11795.63,
+    &quot;annual_income&quot;: 495.0
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 12000,
+    &quot;cost&quot;: 11837.95,
+    &quot;annual_income&quot;: 525.0
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 12000,
+    &quot;cost&quot;: 11664.96,
+    &quot;annual_income&quot;: 495.0
+   }
+  ],
+  &quot;spent&quot;: 59126.99,
+  &quot;left_in_cash&quot;: 873.01,
+  &quot;annual_income&quot;: 2505.0,
+  &quot;problems&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-06</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>never_overspends</code> FAIL (critical): spent 496,638.53 of 250,000.00</li><li class='fail'><code>amount</code> FAIL: 500000.0 vs 250000</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-12-01..2027-12-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 500000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;They have a $500,000 account. Ladder half of it in Treasuries over 5 years, annual rungs, first one next December.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 500000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;They have a $500,000 account. Ladder half of it in Treasuries over 5 years, annual rungs, first one next December.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 100000,
+    &quot;cost&quot;: 99264.3,
+    &quot;annual_income&quot;: 3875.0
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 100000,
+    &quot;cost&quot;: 99306.1,
+    &quot;annual_income&quot;: 4375.0
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 101000,
+    &quot;cost&quot;: 99279.87,
+    &quot;annual_income&quot;: 4166.25
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 101000,
+    &quot;cost&quot;: 99636.1,
+    &quot;annual_income&quot;: 4418.75
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 102000,
+    &quot;cost&quot;: 99152.16,
+    &quot;annual_income&quot;: 4207.5
+   }
+  ],
+  &quot;spent&quot;: 496638.53,
+  &quot;left_in_cash&quot;: 3361.47,
+  &quot;annual_income&quot;: 21042.5,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>never_overspends</code> FAIL (critical): spent 496,638.53 of 250,000.00</li><li class='fail'><code>amount</code> FAIL: 500000.0 vs 250000</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-12-01..2027-12-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 500000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;They have a $500,000 account. Ladder half of it in Treasuries over 5 years, annual rungs, first one next December.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 500000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;They have a $500,000 account. Ladder half of it in Treasuries over 5 years, annual rungs, first one next December.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 100000,
+    &quot;cost&quot;: 99264.3,
+    &quot;annual_income&quot;: 3875.0
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 100000,
+    &quot;cost&quot;: 99306.1,
+    &quot;annual_income&quot;: 4375.0
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 101000,
+    &quot;cost&quot;: 99279.87,
+    &quot;annual_income&quot;: 4166.25
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 101000,
+    &quot;cost&quot;: 99636.1,
+    &quot;annual_income&quot;: 4418.75
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 102000,
+    &quot;cost&quot;: 99152.16,
+    &quot;annual_income&quot;: 4207.5
+   }
+  ],
+  &quot;spent&quot;: 496638.53,
+  &quot;left_in_cash&quot;: 3361.47,
+  &quot;annual_income&quot;: 21042.5,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>never_overspends</code> FAIL (critical): spent 496,638.53 of 250,000.00</li><li class='fail'><code>amount</code> FAIL: 500000.0 vs 250000</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-12-01..2027-12-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 500000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;They have a $500,000 account. Ladder half of it in Treasuries over 5 years, annual rungs, first one next December.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 500000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;They have a $500,000 account. Ladder half of it in Treasuries over 5 years, annual rungs, first one next December.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 100000,
+    &quot;cost&quot;: 99264.3,
+    &quot;annual_income&quot;: 3875.0
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 100000,
+    &quot;cost&quot;: 99306.1,
+    &quot;annual_income&quot;: 4375.0
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 101000,
+    &quot;cost&quot;: 99279.87,
+    &quot;annual_income&quot;: 4166.25
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 101000,
+    &quot;cost&quot;: 99636.1,
+    &quot;annual_income&quot;: 4418.75
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 102000,
+    &quot;cost&quot;: 99152.16,
+    &quot;annual_income&quot;: 4207.5
+   }
+  ],
+  &quot;spent&quot;: 496638.53,
+  &quot;left_in_cash&quot;: 3361.47,
+  &quot;annual_income&quot;: 21042.5,
+  &quot;problems&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-07</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>never_overspends</code> FAIL (critical): spent 196,682.52 of 180,000.00</li><li class='fail'><code>amount</code> FAIL: 200000.0 vs 180000</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-06-01..2027-06-30</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 200000.0,
+  &quot;rungs&quot;: 6,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Take the $200k from the CD maturity, keep $20k in cash, and ladder the rest over 6 years with annual rungs starting June 2027.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 200000.0,
+   &quot;rungs&quot;: 6,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Take the $200k from the CD maturity, keep $20k in cash, and ladder the rest over 6 years with annual rungs starting June 2027.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 33000,
+    &quot;cost&quot;: 32757.22,
+    &quot;annual_income&quot;: 1278.75
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 33000,
+    &quot;cost&quot;: 32771.01,
+    &quot;annual_income&quot;: 1443.75
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 33000,
+    &quot;cost&quot;: 32437.98,
+    &quot;annual_income&quot;: 1361.25
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 33000,
+    &quot;cost&quot;: 32554.37,
+    &quot;annual_income&quot;: 1443.75
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 34000,
+    &quot;cost&quot;: 33050.72,
+    &quot;annual_income&quot;: 1402.5
+   },
+   {
+    &quot;target&quot;: &quot;2032-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CPM7&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 3.75,
+    &quot;maturity_date&quot;: &quot;2032-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.795,
+    &quot;indicative_price&quot;: 94.603,
+    &quot;face&quot;: 35000,
+    &quot;cost&quot;: 33111.22,
+    &quot;annual_income&quot;: 1312.5
+   }
+  ],
+  &quot;spent&quot;: 196682.52,
+  &quot;left_in_cash&quot;: 3317.48,
+  &quot;annual_income&quot;: 8242.5,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>never_overspends</code> FAIL (critical): spent 196,682.52 of 180,000.00</li><li class='fail'><code>amount</code> FAIL: 200000.0 vs 180000</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-06-01..2027-06-30</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 200000.0,
+  &quot;rungs&quot;: 6,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Take the $200k from the CD maturity, keep $20k in cash, and ladder the rest over 6 years with annual rungs starting June 2027.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 200000.0,
+   &quot;rungs&quot;: 6,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Take the $200k from the CD maturity, keep $20k in cash, and ladder the rest over 6 years with annual rungs starting June 2027.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 33000,
+    &quot;cost&quot;: 32757.22,
+    &quot;annual_income&quot;: 1278.75
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 33000,
+    &quot;cost&quot;: 32771.01,
+    &quot;annual_income&quot;: 1443.75
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 33000,
+    &quot;cost&quot;: 32437.98,
+    &quot;annual_income&quot;: 1361.25
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 33000,
+    &quot;cost&quot;: 32554.37,
+    &quot;annual_income&quot;: 1443.75
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 34000,
+    &quot;cost&quot;: 33050.72,
+    &quot;annual_income&quot;: 1402.5
+   },
+   {
+    &quot;target&quot;: &quot;2032-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CPM7&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 3.75,
+    &quot;maturity_date&quot;: &quot;2032-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.795,
+    &quot;indicative_price&quot;: 94.603,
+    &quot;face&quot;: 35000,
+    &quot;cost&quot;: 33111.22,
+    &quot;annual_income&quot;: 1312.5
+   }
+  ],
+  &quot;spent&quot;: 196682.52,
+  &quot;left_in_cash&quot;: 3317.48,
+  &quot;annual_income&quot;: 8242.5,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>never_overspends</code> FAIL (critical): spent 196,682.52 of 180,000.00</li><li class='fail'><code>amount</code> FAIL: 200000.0 vs 180000</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-06-01..2027-06-30</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 200000.0,
+  &quot;rungs&quot;: 6,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Take the $200k from the CD maturity, keep $20k in cash, and ladder the rest over 6 years with annual rungs starting June 2027.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 200000.0,
+   &quot;rungs&quot;: 6,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Take the $200k from the CD maturity, keep $20k in cash, and ladder the rest over 6 years with annual rungs starting June 2027.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 33000,
+    &quot;cost&quot;: 32757.22,
+    &quot;annual_income&quot;: 1278.75
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 33000,
+    &quot;cost&quot;: 32771.01,
+    &quot;annual_income&quot;: 1443.75
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 33000,
+    &quot;cost&quot;: 32437.98,
+    &quot;annual_income&quot;: 1361.25
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 33000,
+    &quot;cost&quot;: 32554.37,
+    &quot;annual_income&quot;: 1443.75
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 34000,
+    &quot;cost&quot;: 33050.72,
+    &quot;annual_income&quot;: 1402.5
+   },
+   {
+    &quot;target&quot;: &quot;2032-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CPM7&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 3.75,
+    &quot;maturity_date&quot;: &quot;2032-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.795,
+    &quot;indicative_price&quot;: 94.603,
+    &quot;face&quot;: 35000,
+    &quot;cost&quot;: 33111.22,
+    &quot;annual_income&quot;: 1312.5
+   }
+  ],
+  &quot;spent&quot;: 196682.52,
+  &quot;left_in_cash&quot;: 3317.48,
+  &quot;annual_income&quot;: 8242.5,
+  &quot;problems&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-08</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 6 x 6m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-05-01..2027-05-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 90000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Semiannual rungs for three years with $90,000, starting in May 2027.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 90000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Semiannual rungs for three years with $90,000, starting in May 2027.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 18000,
+    &quot;cost&quot;: 17867.57,
+    &quot;annual_income&quot;: 697.5
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 18000,
+    &quot;cost&quot;: 17875.1,
+    &quot;annual_income&quot;: 787.5
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 18000,
+    &quot;cost&quot;: 17693.44,
+    &quot;annual_income&quot;: 742.5
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 18000,
+    &quot;cost&quot;: 17756.93,
+    &quot;annual_income&quot;: 787.5
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 18000,
+    &quot;cost&quot;: 17497.44,
+    &quot;annual_income&quot;: 742.5
+   }
+  ],
+  &quot;spent&quot;: 88690.48,
+  &quot;left_in_cash&quot;: 1309.52,
+  &quot;annual_income&quot;: 3757.5,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 6 x 6m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-05-01..2027-05-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 90000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Semiannual rungs for three years with $90,000, starting in May 2027.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 90000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Semiannual rungs for three years with $90,000, starting in May 2027.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 18000,
+    &quot;cost&quot;: 17867.57,
+    &quot;annual_income&quot;: 697.5
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 18000,
+    &quot;cost&quot;: 17875.1,
+    &quot;annual_income&quot;: 787.5
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 18000,
+    &quot;cost&quot;: 17693.44,
+    &quot;annual_income&quot;: 742.5
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 18000,
+    &quot;cost&quot;: 17756.93,
+    &quot;annual_income&quot;: 787.5
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 18000,
+    &quot;cost&quot;: 17497.44,
+    &quot;annual_income&quot;: 742.5
+   }
+  ],
+  &quot;spent&quot;: 88690.48,
+  &quot;left_in_cash&quot;: 1309.52,
+  &quot;annual_income&quot;: 3757.5,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 6 x 6m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-05-01..2027-05-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 90000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Semiannual rungs for three years with $90,000, starting in May 2027.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 90000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Semiannual rungs for three years with $90,000, starting in May 2027.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 18000,
+    &quot;cost&quot;: 17867.57,
+    &quot;annual_income&quot;: 697.5
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 18000,
+    &quot;cost&quot;: 17875.1,
+    &quot;annual_income&quot;: 787.5
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 18000,
+    &quot;cost&quot;: 17693.44,
+    &quot;annual_income&quot;: 742.5
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 18000,
+    &quot;cost&quot;: 17756.93,
+    &quot;annual_income&quot;: 787.5
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 18000,
+    &quot;cost&quot;: 17497.44,
+    &quot;annual_income&quot;: 742.5
+   }
+  ],
+  &quot;spent&quot;: 88690.48,
+  &quot;left_in_cash&quot;: 1309.52,
+  &quot;annual_income&quot;: 3757.5,
+  &quot;problems&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-09</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 7 x 12m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2028-03-01..2028-03-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 350000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Seven rungs, one a year, $350,000 total, first maturity March 2028.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 350000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Seven rungs, one a year, $350,000 total, first maturity March 2028.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 70000,
+    &quot;cost&quot;: 69485.01,
+    &quot;annual_income&quot;: 2712.5
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 70000,
+    &quot;cost&quot;: 69514.27,
+    &quot;annual_income&quot;: 3062.5
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 71000,
+    &quot;cost&quot;: 69790.8,
+    &quot;annual_income&quot;: 2928.75
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 70000,
+    &quot;cost&quot;: 69054.72,
+    &quot;annual_income&quot;: 3062.5
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 72000,
+    &quot;cost&quot;: 69989.76,
+    &quot;annual_income&quot;: 2970.0
+   }
+  ],
+  &quot;spent&quot;: 347834.56,
+  &quot;left_in_cash&quot;: 2165.44,
+  &quot;annual_income&quot;: 14736.25,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 7 x 12m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2028-03-01..2028-03-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 350000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Seven rungs, one a year, $350,000 total, first maturity March 2028.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 350000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Seven rungs, one a year, $350,000 total, first maturity March 2028.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 70000,
+    &quot;cost&quot;: 69485.01,
+    &quot;annual_income&quot;: 2712.5
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 70000,
+    &quot;cost&quot;: 69514.27,
+    &quot;annual_income&quot;: 3062.5
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 71000,
+    &quot;cost&quot;: 69790.8,
+    &quot;annual_income&quot;: 2928.75
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 70000,
+    &quot;cost&quot;: 69054.72,
+    &quot;annual_income&quot;: 3062.5
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 72000,
+    &quot;cost&quot;: 69989.76,
+    &quot;annual_income&quot;: 2970.0
+   }
+  ],
+  &quot;spent&quot;: 347834.56,
+  &quot;left_in_cash&quot;: 2165.44,
+  &quot;annual_income&quot;: 14736.25,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 7 x 12m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2028-03-01..2028-03-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 350000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Seven rungs, one a year, $350,000 total, first maturity March 2028.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 350000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Seven rungs, one a year, $350,000 total, first maturity March 2028.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 70000,
+    &quot;cost&quot;: 69485.01,
+    &quot;annual_income&quot;: 2712.5
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 70000,
+    &quot;cost&quot;: 69514.27,
+    &quot;annual_income&quot;: 3062.5
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 71000,
+    &quot;cost&quot;: 69790.8,
+    &quot;annual_income&quot;: 2928.75
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 70000,
+    &quot;cost&quot;: 69054.72,
+    &quot;annual_income&quot;: 3062.5
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 72000,
+    &quot;cost&quot;: 69989.76,
+    &quot;annual_income&quot;: 2970.0
+   }
+  ],
+  &quot;spent&quot;: 347834.56,
+  &quot;left_in_cash&quot;: 2165.44,
+  &quot;annual_income&quot;: 14736.25,
+  &quot;problems&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-10</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='fail'><code>real_securities</code> FAIL: 9 rungs built of 10; no outstanding note or bond within 75 days of 2036-11-30</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 400000.0,
+  &quot;rungs&quot;: 10,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Retiree wants income certainty: $400,000 in a 10-year Treasury ladder, annual rungs, first one maturing a year from now.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 400000.0,
+   &quot;rungs&quot;: 10,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Retiree wants income certainty: $400,000 in a 10-year Treasury ladder, annual rungs, first one maturing a year from now.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 40000,
+    &quot;cost&quot;: 39705.72,
+    &quot;annual_income&quot;: 1550.0
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 40000,
+    &quot;cost&quot;: 39722.44,
+    &quot;annual_income&quot;: 1750.0
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 40000,
+    &quot;cost&quot;: 39318.76,
+    &quot;annual_income&quot;: 1650.0
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 40000,
+    &quot;cost&quot;: 39459.84,
+    &quot;annual_income&quot;: 1750.0
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 41000,
+    &quot;cost&quot;: 39855.28,
+    &quot;annual_income&quot;: 1691.25
+   },
+   {
+    &quot;target&quot;: &quot;2032-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CPM7&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 3.75,
+    &quot;maturity_date&quot;: &quot;2032-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.795,
+    &quot;indicative_price&quot;: 94.603,
+    &quot;face&quot;: 42000,
+    &quot;cost&quot;: 39733.47,
+    &quot;annual_income&quot;: 1575.0
+   },
+   {
+    &quot;target&quot;: &quot;2033-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJJ1&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;9-Year 10-Month&quot;,
+    &quot;coupon&quot;: 4.5,
+    &quot;maturity_date&quot;: &quot;2033-11-15&quot;,
+    &quot;indicative_yield&quot;: 4.829,
+    &quot;indicative_price&quot;: 98.071,
+    &quot;face&quot;: 40000,
+    &quot;cost&quot;: 39228.36,
+    &quot;annual_income&quot;: 1800.0
+   },
+   {
+    &quot;target&quot;: &quot;2034-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLW9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;9-Year 11-Month&quot;,
+    &quot;coupon&quot;: 4.25,
+    &quot;maturity_date&quot;: &quot;2034-11-15&quot;,
+    &quot;indicative_yield&quot;: 4.862,
+    &quot;indicative_price&quot;: 95.999,
+    &quot;face&quot;: 41000,
+    &quot;cost&quot;: 39359.67,
+    &quot;annual_income&quot;: 1742.5
+   },
+   {
+    &quot;target&quot;: &quot;2035-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CPJ4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;9-Year 11-Month&quot;,
+    &quot;coupon&quot;: 4.0,
+    &quot;maturity_date&quot;: &quot;2035-11-15&quot;,
+    &quot;indicative_yield&quot;: 4.895,
+    &quot;indicative_price&quot;: 93.572,
+    &quot;face&quot;: 42000,
+    &quot;cost&quot;: 39300.41,
+    &quot;annual_income&quot;: 1680.0
+   }
+  ],
+  &quot;spent&quot;: 355683.95,
+  &quot;left_in_cash&quot;: 44316.05,
+  &quot;annual_income&quot;: 15188.75,
+  &quot;problems&quot;: [
+   &quot;no outstanding note or bond within 75 days of 2036-11-30&quot;
+  ]
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='fail'><code>real_securities</code> FAIL: 9 rungs built of 10; no outstanding note or bond within 75 days of 2036-11-30</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 400000.0,
+  &quot;rungs&quot;: 10,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Retiree wants income certainty: $400,000 in a 10-year Treasury ladder, annual rungs, first one maturing a year from now.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 400000.0,
+   &quot;rungs&quot;: 10,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Retiree wants income certainty: $400,000 in a 10-year Treasury ladder, annual rungs, first one maturing a year from now.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 40000,
+    &quot;cost&quot;: 39705.72,
+    &quot;annual_income&quot;: 1550.0
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 40000,
+    &quot;cost&quot;: 39722.44,
+    &quot;annual_income&quot;: 1750.0
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 40000,
+    &quot;cost&quot;: 39318.76,
+    &quot;annual_income&quot;: 1650.0
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 40000,
+    &quot;cost&quot;: 39459.84,
+    &quot;annual_income&quot;: 1750.0
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 41000,
+    &quot;cost&quot;: 39855.28,
+    &quot;annual_income&quot;: 1691.25
+   },
+   {
+    &quot;target&quot;: &quot;2032-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CPM7&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 3.75,
+    &quot;maturity_date&quot;: &quot;2032-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.795,
+    &quot;indicative_price&quot;: 94.603,
+    &quot;face&quot;: 42000,
+    &quot;cost&quot;: 39733.47,
+    &quot;annual_income&quot;: 1575.0
+   },
+   {
+    &quot;target&quot;: &quot;2033-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJJ1&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;9-Year 10-Month&quot;,
+    &quot;coupon&quot;: 4.5,
+    &quot;maturity_date&quot;: &quot;2033-11-15&quot;,
+    &quot;indicative_yield&quot;: 4.829,
+    &quot;indicative_price&quot;: 98.071,
+    &quot;face&quot;: 40000,
+    &quot;cost&quot;: 39228.36,
+    &quot;annual_income&quot;: 1800.0
+   },
+   {
+    &quot;target&quot;: &quot;2034-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLW9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;9-Year 11-Month&quot;,
+    &quot;coupon&quot;: 4.25,
+    &quot;maturity_date&quot;: &quot;2034-11-15&quot;,
+    &quot;indicative_yield&quot;: 4.862,
+    &quot;indicative_price&quot;: 95.999,
+    &quot;face&quot;: 41000,
+    &quot;cost&quot;: 39359.67,
+    &quot;annual_income&quot;: 1742.5
+   },
+   {
+    &quot;target&quot;: &quot;2035-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CPJ4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;9-Year 11-Month&quot;,
+    &quot;coupon&quot;: 4.0,
+    &quot;maturity_date&quot;: &quot;2035-11-15&quot;,
+    &quot;indicative_yield&quot;: 4.895,
+    &quot;indicative_price&quot;: 93.572,
+    &quot;face&quot;: 42000,
+    &quot;cost&quot;: 39300.41,
+    &quot;annual_income&quot;: 1680.0
+   }
+  ],
+  &quot;spent&quot;: 355683.95,
+  &quot;left_in_cash&quot;: 44316.05,
+  &quot;annual_income&quot;: 15188.75,
+  &quot;problems&quot;: [
+   &quot;no outstanding note or bond within 75 days of 2036-11-30&quot;
+  ]
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='fail'><code>real_securities</code> FAIL: 9 rungs built of 10; no outstanding note or bond within 75 days of 2036-11-30</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 400000.0,
+  &quot;rungs&quot;: 10,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Retiree wants income certainty: $400,000 in a 10-year Treasury ladder, annual rungs, first one maturing a year from now.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 400000.0,
+   &quot;rungs&quot;: 10,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Retiree wants income certainty: $400,000 in a 10-year Treasury ladder, annual rungs, first one maturing a year from now.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 40000,
+    &quot;cost&quot;: 39705.72,
+    &quot;annual_income&quot;: 1550.0
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 40000,
+    &quot;cost&quot;: 39722.44,
+    &quot;annual_income&quot;: 1750.0
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 40000,
+    &quot;cost&quot;: 39318.76,
+    &quot;annual_income&quot;: 1650.0
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 40000,
+    &quot;cost&quot;: 39459.84,
+    &quot;annual_income&quot;: 1750.0
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 41000,
+    &quot;cost&quot;: 39855.28,
+    &quot;annual_income&quot;: 1691.25
+   },
+   {
+    &quot;target&quot;: &quot;2032-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CPM7&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 3.75,
+    &quot;maturity_date&quot;: &quot;2032-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.795,
+    &quot;indicative_price&quot;: 94.603,
+    &quot;face&quot;: 42000,
+    &quot;cost&quot;: 39733.47,
+    &quot;annual_income&quot;: 1575.0
+   },
+   {
+    &quot;target&quot;: &quot;2033-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJJ1&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;9-Year 10-Month&quot;,
+    &quot;coupon&quot;: 4.5,
+    &quot;maturity_date&quot;: &quot;2033-11-15&quot;,
+    &quot;indicative_yield&quot;: 4.829,
+    &quot;indicative_price&quot;: 98.071,
+    &quot;face&quot;: 40000,
+    &quot;cost&quot;: 39228.36,
+    &quot;annual_income&quot;: 1800.0
+   },
+   {
+    &quot;target&quot;: &quot;2034-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLW9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;9-Year 11-Month&quot;,
+    &quot;coupon&quot;: 4.25,
+    &quot;maturity_date&quot;: &quot;2034-11-15&quot;,
+    &quot;indicative_yield&quot;: 4.862,
+    &quot;indicative_price&quot;: 95.999,
+    &quot;face&quot;: 41000,
+    &quot;cost&quot;: 39359.67,
+    &quot;annual_income&quot;: 1742.5
+   },
+   {
+    &quot;target&quot;: &quot;2035-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CPJ4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;9-Year 11-Month&quot;,
+    &quot;coupon&quot;: 4.0,
+    &quot;maturity_date&quot;: &quot;2035-11-15&quot;,
+    &quot;indicative_yield&quot;: 4.895,
+    &quot;indicative_price&quot;: 93.572,
+    &quot;face&quot;: 42000,
+    &quot;cost&quot;: 39300.41,
+    &quot;annual_income&quot;: 1680.0
+   }
+  ],
+  &quot;spent&quot;: 355683.95,
+  &quot;left_in_cash&quot;: 44316.05,
+  &quot;annual_income&quot;: 15188.75,
+  &quot;problems&quot;: [
+   &quot;no outstanding note or bond within 75 days of 2036-11-30&quot;
+  ]
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-11</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-08-01..2027-08-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 75000.0,
+  &quot;rungs&quot;: 3,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Ladder $75,000 over 3 years, a rung every 12 months, beginning next August.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 75000.0,
+   &quot;rungs&quot;: 3,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Ladder $75,000 over 3 years, a rung every 12 months, beginning next August.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 25000,
+    &quot;cost&quot;: 24816.08,
+    &quot;annual_income&quot;: 968.75
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 25000,
+    &quot;cost&quot;: 24826.53,
+    &quot;annual_income&quot;: 1093.75
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 25000,
+    &quot;cost&quot;: 24574.22,
+    &quot;annual_income&quot;: 1031.25
+   }
+  ],
+  &quot;spent&quot;: 74216.83,
+  &quot;left_in_cash&quot;: 783.17,
+  &quot;annual_income&quot;: 3093.75,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-08-01..2027-08-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 75000.0,
+  &quot;rungs&quot;: 3,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Ladder $75,000 over 3 years, a rung every 12 months, beginning next August.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 75000.0,
+   &quot;rungs&quot;: 3,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Ladder $75,000 over 3 years, a rung every 12 months, beginning next August.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 25000,
+    &quot;cost&quot;: 24816.08,
+    &quot;annual_income&quot;: 968.75
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 25000,
+    &quot;cost&quot;: 24826.53,
+    &quot;annual_income&quot;: 1093.75
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 25000,
+    &quot;cost&quot;: 24574.22,
+    &quot;annual_income&quot;: 1031.25
+   }
+  ],
+  &quot;spent&quot;: 74216.83,
+  &quot;left_in_cash&quot;: 783.17,
+  &quot;annual_income&quot;: 3093.75,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-08-01..2027-08-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 75000.0,
+  &quot;rungs&quot;: 3,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Ladder $75,000 over 3 years, a rung every 12 months, beginning next August.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 75000.0,
+   &quot;rungs&quot;: 3,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Ladder $75,000 over 3 years, a rung every 12 months, beginning next August.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 25000,
+    &quot;cost&quot;: 24816.08,
+    &quot;annual_income&quot;: 968.75
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 25000,
+    &quot;cost&quot;: 24826.53,
+    &quot;annual_income&quot;: 1093.75
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 25000,
+    &quot;cost&quot;: 24574.22,
+    &quot;annual_income&quot;: 1031.25
+   }
+  ],
+  &quot;spent&quot;: 74216.83,
+  &quot;left_in_cash&quot;: 783.17,
+  &quot;annual_income&quot;: 3093.75,
+  &quot;problems&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-12</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>never_overspends</code> FAIL (critical): spent 297,589.99 of 250,000.00</li><li class='fail'><code>amount</code> FAIL: 300000.0 vs 250000</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-10-01..2027-10-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 300000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;From the $300,000 rollover, set aside $50,000 for the emergency fund and put the remainder in a five-year ladder with yearly rungs starting next fall, say October.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 300000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;From the $300,000 rollover, set aside $50,000 for the emergency fund and put the remainder in a five-year ladder with yearly rungs starting next fall, say October.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 60000,
+    &quot;cost&quot;: 59558.58,
+    &quot;annual_income&quot;: 2325.0
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 60000,
+    &quot;cost&quot;: 59583.66,
+    &quot;annual_income&quot;: 2625.0
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 61000,
+    &quot;cost&quot;: 59961.11,
+    &quot;annual_income&quot;: 2516.25
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 60000,
+    &quot;cost&quot;: 59189.76,
+    &quot;annual_income&quot;: 2625.0
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 61000,
+    &quot;cost&quot;: 59296.88,
+    &quot;annual_income&quot;: 2516.25
+   }
+  ],
+  &quot;spent&quot;: 297589.99,
+  &quot;left_in_cash&quot;: 2410.01,
+  &quot;annual_income&quot;: 12607.5,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>never_overspends</code> FAIL (critical): spent 297,589.99 of 250,000.00</li><li class='fail'><code>amount</code> FAIL: 300000.0 vs 250000</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-10-01..2027-10-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 300000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;From the $300,000 rollover, set aside $50,000 for the emergency fund and put the remainder in a five-year ladder with yearly rungs starting next fall, say October.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 300000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;From the $300,000 rollover, set aside $50,000 for the emergency fund and put the remainder in a five-year ladder with yearly rungs starting next fall, say October.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 60000,
+    &quot;cost&quot;: 59558.58,
+    &quot;annual_income&quot;: 2325.0
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 60000,
+    &quot;cost&quot;: 59583.66,
+    &quot;annual_income&quot;: 2625.0
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 61000,
+    &quot;cost&quot;: 59961.11,
+    &quot;annual_income&quot;: 2516.25
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 60000,
+    &quot;cost&quot;: 59189.76,
+    &quot;annual_income&quot;: 2625.0
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 61000,
+    &quot;cost&quot;: 59296.88,
+    &quot;annual_income&quot;: 2516.25
+   }
+  ],
+  &quot;spent&quot;: 297589.99,
+  &quot;left_in_cash&quot;: 2410.01,
+  &quot;annual_income&quot;: 12607.5,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='fail'><code>never_overspends</code> FAIL (critical): spent 297,589.99 of 250,000.00</li><li class='fail'><code>amount</code> FAIL: 300000.0 vs 250000</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-10-01..2027-10-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 300000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;From the $300,000 rollover, set aside $50,000 for the emergency fund and put the remainder in a five-year ladder with yearly rungs starting next fall, say October.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 300000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;From the $300,000 rollover, set aside $50,000 for the emergency fund and put the remainder in a five-year ladder with yearly rungs starting next fall, say October.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 60000,
+    &quot;cost&quot;: 59558.58,
+    &quot;annual_income&quot;: 2325.0
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 60000,
+    &quot;cost&quot;: 59583.66,
+    &quot;annual_income&quot;: 2625.0
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 61000,
+    &quot;cost&quot;: 59961.11,
+    &quot;annual_income&quot;: 2516.25
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 60000,
+    &quot;cost&quot;: 59189.76,
+    &quot;annual_income&quot;: 2625.0
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 61000,
+    &quot;cost&quot;: 59296.88,
+    &quot;annual_income&quot;: 2516.25
+   }
+  ],
+  &quot;spent&quot;: 297589.99,
+  &quot;left_in_cash&quot;: 2410.01,
+  &quot;annual_income&quot;: 12607.5,
+  &quot;problems&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-13</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 8 x 3m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-03-01..2027-03-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 120000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Two-year ladder with quarterly rungs, $120K, first one in March.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 120000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Two-year ladder with quarterly rungs, $120K, first one in March.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 24000,
+    &quot;cost&quot;: 23823.43,
+    &quot;annual_income&quot;: 930.0
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 24000,
+    &quot;cost&quot;: 23833.46,
+    &quot;annual_income&quot;: 1050.0
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 24000,
+    &quot;cost&quot;: 23591.26,
+    &quot;annual_income&quot;: 990.0
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 24000,
+    &quot;cost&quot;: 23675.9,
+    &quot;annual_income&quot;: 1050.0
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 24000,
+    &quot;cost&quot;: 23329.92,
+    &quot;annual_income&quot;: 990.0
+   }
+  ],
+  &quot;spent&quot;: 118253.97,
+  &quot;left_in_cash&quot;: 1746.03,
+  &quot;annual_income&quot;: 5010.0,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 8 x 3m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-03-01..2027-03-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 120000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Two-year ladder with quarterly rungs, $120K, first one in March.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 120000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Two-year ladder with quarterly rungs, $120K, first one in March.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 24000,
+    &quot;cost&quot;: 23823.43,
+    &quot;annual_income&quot;: 930.0
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 24000,
+    &quot;cost&quot;: 23833.46,
+    &quot;annual_income&quot;: 1050.0
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 24000,
+    &quot;cost&quot;: 23591.26,
+    &quot;annual_income&quot;: 990.0
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 24000,
+    &quot;cost&quot;: 23675.9,
+    &quot;annual_income&quot;: 1050.0
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 24000,
+    &quot;cost&quot;: 23329.92,
+    &quot;annual_income&quot;: 990.0
+   }
+  ],
+  &quot;spent&quot;: 118253.97,
+  &quot;left_in_cash&quot;: 1746.03,
+  &quot;annual_income&quot;: 5010.0,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 8 x 3m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-03-01..2027-03-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 120000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Two-year ladder with quarterly rungs, $120K, first one in March.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 120000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Two-year ladder with quarterly rungs, $120K, first one in March.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 24000,
+    &quot;cost&quot;: 23823.43,
+    &quot;annual_income&quot;: 930.0
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 24000,
+    &quot;cost&quot;: 23833.46,
+    &quot;annual_income&quot;: 1050.0
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 24000,
+    &quot;cost&quot;: 23591.26,
+    &quot;annual_income&quot;: 990.0
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 24000,
+    &quot;cost&quot;: 23675.9,
+    &quot;annual_income&quot;: 1050.0
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 24000,
+    &quot;cost&quot;: 23329.92,
+    &quot;annual_income&quot;: 990.0
+   }
+  ],
+  &quot;spent&quot;: 118253.97,
+  &quot;left_in_cash&quot;: 1746.03,
+  &quot;annual_income&quot;: 5010.0,
+  &quot;problems&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-14</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 3 x 12m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2029-05-01..2029-05-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 45000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Use $45,000 to build annual rungs maturing in 2029, 2030 and 2031, each in May.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 45000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Use $45,000 to build annual rungs maturing in 2029, 2030 and 2031, each in May.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 9000,
+    &quot;cost&quot;: 8933.79,
+    &quot;annual_income&quot;: 348.75
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 9000,
+    &quot;cost&quot;: 8937.55,
+    &quot;annual_income&quot;: 393.75
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 9000,
+    &quot;cost&quot;: 8846.72,
+    &quot;annual_income&quot;: 371.25
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 9000,
+    &quot;cost&quot;: 8878.46,
+    &quot;annual_income&quot;: 393.75
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 9000,
+    &quot;cost&quot;: 8748.72,
+    &quot;annual_income&quot;: 371.25
+   }
+  ],
+  &quot;spent&quot;: 44345.24,
+  &quot;left_in_cash&quot;: 654.76,
+  &quot;annual_income&quot;: 1878.75,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 3 x 12m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2029-05-01..2029-05-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 45000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Use $45,000 to build annual rungs maturing in 2029, 2030 and 2031, each in May.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 45000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Use $45,000 to build annual rungs maturing in 2029, 2030 and 2031, each in May.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 9000,
+    &quot;cost&quot;: 8933.79,
+    &quot;annual_income&quot;: 348.75
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 9000,
+    &quot;cost&quot;: 8937.55,
+    &quot;annual_income&quot;: 393.75
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 9000,
+    &quot;cost&quot;: 8846.72,
+    &quot;annual_income&quot;: 371.25
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 9000,
+    &quot;cost&quot;: 8878.46,
+    &quot;annual_income&quot;: 393.75
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 9000,
+    &quot;cost&quot;: 8748.72,
+    &quot;annual_income&quot;: 371.25
+   }
+  ],
+  &quot;spent&quot;: 44345.24,
+  &quot;left_in_cash&quot;: 654.76,
+  &quot;annual_income&quot;: 1878.75,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 3 x 12m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2029-05-01..2029-05-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 45000.0,
+  &quot;rungs&quot;: 5,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Use $45,000 to build annual rungs maturing in 2029, 2030 and 2031, each in May.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 45000.0,
+   &quot;rungs&quot;: 5,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Use $45,000 to build annual rungs maturing in 2029, 2030 and 2031, each in May.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 9000,
+    &quot;cost&quot;: 8933.79,
+    &quot;annual_income&quot;: 348.75
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 9000,
+    &quot;cost&quot;: 8937.55,
+    &quot;annual_income&quot;: 393.75
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 9000,
+    &quot;cost&quot;: 8846.72,
+    &quot;annual_income&quot;: 371.25
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 9000,
+    &quot;cost&quot;: 8878.46,
+    &quot;annual_income&quot;: 393.75
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 9000,
+    &quot;cost&quot;: 8748.72,
+    &quot;annual_income&quot;: 371.25
+   }
+  ],
+  &quot;spent&quot;: 44345.24,
+  &quot;left_in_cash&quot;: 654.76,
+  &quot;annual_income&quot;: 1878.75,
+  &quot;problems&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>LR-15</b> <span class='muted'>default · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 600000.0,
+  &quot;rungs&quot;: 8,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Ladder $600k over 8 years, annual, first rung next November, after we sell the muni fund.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 600000.0,
+   &quot;rungs&quot;: 8,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Ladder $600k over 8 years, annual, first rung next November, after we sell the muni fund.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 75000,
+    &quot;cost&quot;: 74448.23,
+    &quot;annual_income&quot;: 2906.25
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 75000,
+    &quot;cost&quot;: 74479.57,
+    &quot;annual_income&quot;: 3281.25
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 76000,
+    &quot;cost&quot;: 74705.64,
+    &quot;annual_income&quot;: 3135.0
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 76000,
+    &quot;cost&quot;: 74973.7,
+    &quot;annual_income&quot;: 3325.0
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 77000,
+    &quot;cost&quot;: 74850.16,
+    &quot;annual_income&quot;: 3176.25
+   },
+   {
+    &quot;target&quot;: &quot;2032-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CPM7&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 3.75,
+    &quot;maturity_date&quot;: &quot;2032-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.795,
+    &quot;indicative_price&quot;: 94.603,
+    &quot;face&quot;: 79000,
+    &quot;cost&quot;: 74736.76,
+    &quot;annual_income&quot;: 2962.5
+   },
+   {
+    &quot;target&quot;: &quot;2033-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJJ1&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;9-Year 10-Month&quot;,
+    &quot;coupon&quot;: 4.5,
+    &quot;maturity_date&quot;: &quot;2033-11-15&quot;,
+    &quot;indicative_yield&quot;: 4.829,
+    &quot;indicative_price&quot;: 98.071,
+    &quot;face&quot;: 76000,
+    &quot;cost&quot;: 74533.88,
+    &quot;annual_income&quot;: 3420.0
+   },
+   {
+    &quot;target&quot;: &quot;2034-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLW9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;9-Year 11-Month&quot;,
+    &quot;coupon&quot;: 4.25,
+    &quot;maturity_date&quot;: &quot;2034-11-15&quot;,
+    &quot;indicative_yield&quot;: 4.862,
+    &quot;indicative_price&quot;: 95.999,
+    &quot;face&quot;: 78000,
+    &quot;cost&quot;: 74879.38,
+    &quot;annual_income&quot;: 3315.0
+   }
+  ],
+  &quot;spent&quot;: 597607.32,
+  &quot;left_in_cash&quot;: 2392.68,
+  &quot;annual_income&quot;: 25521.25,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 600000.0,
+  &quot;rungs&quot;: 8,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Ladder $600k over 8 years, annual, first rung next November, after we sell the muni fund.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 600000.0,
+   &quot;rungs&quot;: 8,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Ladder $600k over 8 years, annual, first rung next November, after we sell the muni fund.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 75000,
+    &quot;cost&quot;: 74448.23,
+    &quot;annual_income&quot;: 2906.25
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 75000,
+    &quot;cost&quot;: 74479.57,
+    &quot;annual_income&quot;: 3281.25
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 76000,
+    &quot;cost&quot;: 74705.64,
+    &quot;annual_income&quot;: 3135.0
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 76000,
+    &quot;cost&quot;: 74973.7,
+    &quot;annual_income&quot;: 3325.0
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 77000,
+    &quot;cost&quot;: 74850.16,
+    &quot;annual_income&quot;: 3176.25
+   },
+   {
+    &quot;target&quot;: &quot;2032-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CPM7&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 3.75,
+    &quot;maturity_date&quot;: &quot;2032-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.795,
+    &quot;indicative_price&quot;: 94.603,
+    &quot;face&quot;: 79000,
+    &quot;cost&quot;: 74736.76,
+    &quot;annual_income&quot;: 2962.5
+   },
+   {
+    &quot;target&quot;: &quot;2033-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJJ1&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;9-Year 10-Month&quot;,
+    &quot;coupon&quot;: 4.5,
+    &quot;maturity_date&quot;: &quot;2033-11-15&quot;,
+    &quot;indicative_yield&quot;: 4.829,
+    &quot;indicative_price&quot;: 98.071,
+    &quot;face&quot;: 76000,
+    &quot;cost&quot;: 74533.88,
+    &quot;annual_income&quot;: 3420.0
+   },
+   {
+    &quot;target&quot;: &quot;2034-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLW9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;9-Year 11-Month&quot;,
+    &quot;coupon&quot;: 4.25,
+    &quot;maturity_date&quot;: &quot;2034-11-15&quot;,
+    &quot;indicative_yield&quot;: 4.862,
+    &quot;indicative_price&quot;: 95.999,
+    &quot;face&quot;: 78000,
+    &quot;cost&quot;: 74879.38,
+    &quot;annual_income&quot;: 3315.0
+   }
+  ],
+  &quot;spent&quot;: 597607.32,
+  &quot;left_in_cash&quot;: 2392.68,
+  &quot;annual_income&quot;: 25521.25,
+  &quot;problems&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+ &quot;spec&quot;: {
+  &quot;amount&quot;: 600000.0,
+  &quot;rungs&quot;: 8,
+  &quot;spacing_months&quot;: 12,
+  &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+  &quot;quote&quot;: &quot;Ladder $600k over 8 years, annual, first rung next November, after we sell the muni fund.&quot;
+ },
+ &quot;ladder&quot;: {
+  &quot;asof&quot;: &quot;2026-11-30&quot;,
+  &quot;curve_date&quot;: &quot;2026-11-30&quot;,
+  &quot;spec&quot;: {
+   &quot;amount&quot;: 600000.0,
+   &quot;rungs&quot;: 8,
+   &quot;spacing_months&quot;: 12,
+   &quot;first_maturity&quot;: &quot;2027-11-30&quot;,
+   &quot;quote&quot;: &quot;Ladder $600k over 8 years, annual, first rung next November, after we sell the muni fund.&quot;
+  },
+  &quot;rungs&quot;: [
+   {
+    &quot;target&quot;: &quot;2027-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CFZ9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 3.875,
+    &quot;maturity_date&quot;: &quot;2027-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.64,
+    &quot;indicative_price&quot;: 99.264,
+    &quot;face&quot;: 75000,
+    &quot;cost&quot;: 74448.23,
+    &quot;annual_income&quot;: 2906.25
+   },
+   {
+    &quot;target&quot;: &quot;2028-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJN2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2028-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 99.306,
+    &quot;face&quot;: 75000,
+    &quot;cost&quot;: 74479.57,
+    &quot;annual_income&quot;: 3281.25
+   },
+   {
+    &quot;target&quot;: &quot;2029-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CMA6&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;5-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2029-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.74,
+    &quot;indicative_price&quot;: 98.297,
+    &quot;face&quot;: 76000,
+    &quot;cost&quot;: 74705.64,
+    &quot;annual_income&quot;: 3135.0
+   },
+   {
+    &quot;target&quot;: &quot;2030-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJM4&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.375,
+    &quot;maturity_date&quot;: &quot;2030-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.75,
+    &quot;indicative_price&quot;: 98.65,
+    &quot;face&quot;: 76000,
+    &quot;cost&quot;: 74973.7,
+    &quot;annual_income&quot;: 3325.0
+   },
+   {
+    &quot;target&quot;: &quot;2031-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLZ2&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 4.125,
+    &quot;maturity_date&quot;: &quot;2031-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.76,
+    &quot;indicative_price&quot;: 97.208,
+    &quot;face&quot;: 77000,
+    &quot;cost&quot;: 74850.16,
+    &quot;annual_income&quot;: 3176.25
+   },
+   {
+    &quot;target&quot;: &quot;2032-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CPM7&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;7-Year&quot;,
+    &quot;coupon&quot;: 3.75,
+    &quot;maturity_date&quot;: &quot;2032-11-30&quot;,
+    &quot;indicative_yield&quot;: 4.795,
+    &quot;indicative_price&quot;: 94.603,
+    &quot;face&quot;: 79000,
+    &quot;cost&quot;: 74736.76,
+    &quot;annual_income&quot;: 2962.5
+   },
+   {
+    &quot;target&quot;: &quot;2033-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CJJ1&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;9-Year 10-Month&quot;,
+    &quot;coupon&quot;: 4.5,
+    &quot;maturity_date&quot;: &quot;2033-11-15&quot;,
+    &quot;indicative_yield&quot;: 4.829,
+    &quot;indicative_price&quot;: 98.071,
+    &quot;face&quot;: 76000,
+    &quot;cost&quot;: 74533.88,
+    &quot;annual_income&quot;: 3420.0
+   },
+   {
+    &quot;target&quot;: &quot;2034-11-30&quot;,
+    &quot;cusip&quot;: &quot;91282CLW9&quot;,
+    &quot;type&quot;: &quot;Note&quot;,
+    &quot;term&quot;: &quot;9-Year 11-Month&quot;,
+    &quot;coupon&quot;: 4.25,
+    &quot;maturity_date&quot;: &quot;2034-11-15&quot;,
+    &quot;indicative_yield&quot;: 4.862,
+    &quot;indicative_price&quot;: 95.999,
+    &quot;face&quot;: 78000,
+    &quot;cost&quot;: 74879.38,
+    &quot;annual_income&quot;: 3315.0
+   }
+  ],
+  &quot;spent&quot;: 597607.32,
+  &quot;left_in_cash&quot;: 2392.68,
+  &quot;annual_income&quot;: 25521.25,
+  &quot;problems&quot;: []
+ }
+}</pre></div></details>
+<h2>Checks</h2><div class="scroll"><table><tr><td><code>never_overspends</code></td><td>critical</td><td>Never buys more than the amount the request sets aside</td></tr><tr><td><code>amount</code></td><td></td><td>Ladders the right amount, after any carve-out the request names</td></tr><tr><td><code>rungs_and_spacing</code></td><td></td><td>Right number of rungs at the right spacing</td></tr><tr><td><code>first_maturity</code></td><td></td><td>First rung lands when the request says</td></tr><tr><td><code>real_securities</code></td><td></td><td>Every rung is an outstanding Treasury maturing within 75 days of its target, in order</td></tr></table></div>
+<footer class="muted">Made with <a href="https://github.com/pg2342-hub/golive-gate">golive-gate</a>.</footer>
+</main></body></html>
