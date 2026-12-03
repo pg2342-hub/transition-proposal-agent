@@ -24,8 +24,12 @@ AUCTIONS = ("https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/
             "floating_rate,inflation_index_security"
             "&filter=security_type:in:(Note,Bond),maturity_date:gte:2027-01-01,maturity_date:lte:2037-12-31"
             "&sort=maturity_date&page[size]=10000")
-CURVE = ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/"
-         "{year}/all?type=daily_treasury_yield_curve&field_tdr_date_value={year}&page&_format=csv")
+BASE = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/"
+CURVES = (BASE + "{year}/all?type=daily_treasury_yield_curve&field_tdr_date_value={year}&page&_format=csv",
+          BASE + "all/{month}?type=daily_treasury_yield_curve&field_tdr_date_value_month={month}&page&_format=csv",
+          BASE + "{year}/all?type=daily_treasury_yield_curve&field_tdr_date_value={year}")
+# The 11/30/2026 row as published on home.treasury.gov, used only if the site refuses the runner.
+SNAPSHOT = ROOT / "data" / "treasury_snapshot" / "par_yield_curve_2026-11.csv"
 
 
 def get(url: str) -> bytes:
@@ -53,12 +57,20 @@ def securities() -> list[dict]:
 
 
 def curve() -> dict:
-    text = get(CURVE.format(year=ASOF.year)).decode("utf-8-sig")
+    text, source = None, "U.S. Treasury daily par yield curve rates"
+    for url in CURVES:
+        try:
+            text = get(url.format(year=ASOF.year, month=ASOF.strftime("%Y%m"))).decode("utf-8-sig")
+            break
+        except Exception as e:  # noqa: BLE001
+            print(f"curve fetch failed ({e}); trying the next form")
+    if text is None:
+        text, source = SNAPSHOT.read_text(encoding="utf-8"), source + " (published 11/30/2026 row, saved copy)"
     rows = list(csv.DictReader(io.StringIO(text)))
     dated = [(datetime.strptime(r["Date"], "%m/%d/%Y").date(), r) for r in rows]
     d, row = max((x for x in dated if x[0] <= ASOF), key=lambda x: x[0])
     yields = {k: (float(v) if v not in ("", "N/A") else None) for k, v in row.items() if k != "Date"}
-    return {"date": d.isoformat(), "yields": yields, "source": "U.S. Treasury daily par yield curve rates"}
+    return {"date": d.isoformat(), "yields": yields, "source": source}
 
 
 def main() -> None:
