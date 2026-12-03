@@ -5,7 +5,7 @@ from __future__ import annotations
 import re
 import time
 
-from transition.reader import MODEL, PRICE_IN, PRICE_OUT, _tool_input
+from transition.reader import MODEL, PRICE_IN, PRICE_OUT, ask_json
 
 TOOL = {
     "name": "submit_ladder_spec",
@@ -30,13 +30,12 @@ SYSTEM = ("You set up Treasury ladders for a wealth firm. Read the advisor's req
 
 def parse(client, request: str, asof: str) -> tuple[dict, dict]:
     t0 = time.time()
-    resp = client.messages.create(model=MODEL, max_tokens=1500, system=SYSTEM.format(asof=asof),
-                                  messages=[{"role": "user", "content": request}],
-                                  tools=[TOOL], tool_choice={"type": "tool", "name": "submit_ladder_spec"})
+    spec, resp = ask_json(client, TOOL, model=MODEL, max_tokens=16000, system=SYSTEM.format(asof=asof),
+                          messages=[{"role": "user", "content": request}])
     u = resp.usage
     usage = {"input_tokens": u.input_tokens, "output_tokens": u.output_tokens, "latency_s": round(time.time() - t0, 2),
              "cost_usd": round(u.input_tokens * PRICE_IN + u.output_tokens * PRICE_OUT, 5)}
-    return _tool_input(resp, "submit_ladder_spec"), usage
+    return spec, usage
 
 
 def amounts_in(text: str) -> set[float]:

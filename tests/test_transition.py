@@ -98,7 +98,8 @@ class FakeClient:
 
     def create(self, **kw):
         usage = SimpleNamespace(input_tokens=1000, output_tokens=200)
-        tool = (kw.get("tool_choice") or {}).get("name")
+        props = ((kw.get("output_config") or {}).get("format") or {}).get("schema", {}).get("properties", {})
+        tool = "submit_statement" if "positions" in props else "submit_constraints" if "holds" in props else None
         if tool == "submit_statement":
             keep = ("account_type", "statement_date", "total_value", "cash", "accrued_interest")
             reading = {k: self.hh[k] for k in keep}
@@ -106,9 +107,9 @@ class FakeClient:
             reading["positions"] = [{k: p[k] for k in ("symbol", "description", "kind", "sleeve", "price", "quantity", "market_value")}
                                     | {"kind": "fund" if p["kind"] == "fund_c" else p["kind"],
                                        "lots": [{"cdsc_until": None} | lot for lot in p["lots"]]} for p in self.hh["positions"]]
-            return SimpleNamespace(content=[SimpleNamespace(type="tool_use", name=tool, input=reading)], usage=usage)
+            return SimpleNamespace(content=[SimpleNamespace(type="text", text=json.dumps(reading))], usage=usage)
         if tool == "submit_constraints":
-            return SimpleNamespace(content=[SimpleNamespace(type="tool_use", name=tool, input=oracle_constraints(self.hh))], usage=usage)
+            return SimpleNamespace(content=[SimpleNamespace(type="text", text=json.dumps(oracle_constraints(self.hh)))], usage=usage)
         p = json.loads(kw["messages"][0]["content"].split("Proposal JSON:\n", 1)[1])
         text = f"Sell {len(p['sells'])} lots for ${p['proceeds']:,.2f}."
         return SimpleNamespace(content=[SimpleNamespace(type="text", text=text)], usage=usage)
