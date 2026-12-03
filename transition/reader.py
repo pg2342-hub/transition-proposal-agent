@@ -99,7 +99,8 @@ NOTE_SYSTEM = (
 )
 
 SUMMARY_SYSTEM = (
-    "You write the cover note an advisor reads before approving a transition proposal. Four to six plain sentences. "
+    "You write the cover note an advisor reads before approving a transition proposal. Four to six plain sentences, "
+    "with no title and no markdown. "
     "Say what gets sold and why, what stays and why, the realized gain against the budget, and anything the advisor "
     "must do first (such as requesting missing cost basis). Use only numbers that appear in the proposal JSON, written "
     "the same way (dollars with commas and two decimals, or whole percents). Do not recommend anything the proposal "

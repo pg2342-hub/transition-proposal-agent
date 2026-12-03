@@ -26,7 +26,7 @@
     ],
     "total_cost_usd": 8.25336,
     "total_judge_cost_usd": 0.0,
-    "mean_latency_s": 0.001889
+    "mean_latency_s": 0.002733
   },
   "gate_result": {
     "decision": "go",
@@ -132,7 +132,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0039,
+          "latency_s": 0.0073,
           "cost_usd": 0.08736,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -348,7 +348,7 @@
               ],
               "cash_need": 25000
             },
-            "summary": "**Maria Alvarez: conservative model transition (draft for advisor)**\n\nThe proposal sells both long-term NVO lots (losses of $6,927.60 and $3,071.72), the 64990QAB3 bond lot (gain of $466.08), all three MSFT lots (gains of $8,830.39, $9,096.09 and $1,598.32), and the 2016 HVGAX lot (gain of $5,886.14). These sales generate $151,803.00 in proceeds, which fund purchases of $1,767.33 in VXUS, $70,516.27 in BND and $70,516.28 in a Treasury ladder. Realized net gain is $15,877.70 against the $20,000.00 gain budget, and cash after the trades is $30,721.54 against the $25,000.00 cash need.\n\nHD stays because the client asked to keep it, so its $24,480.00 unrealized loss is not harvested. The newest NVO lot stays to avoid a short-term gain. The 2017 HVGAX lot, KO, VEA and JNJ stay because selling them would exceed the gain budget.\n\nAs a result, the portfolio remains well above the 25% US equity target and well below the 60% fixed income target. KO is also flagged for concentration, so please review that flag and the remaining gap to the model with the client before approving.",
+            "summary": "The proposal sells both long-term NVO lots (losses of $6,927.60 and $3,071.72), the 64990QAB3 bond lot (gain of $466.08), all three MSFT lots (gains of $8,830.39, $9,096.09 and $1,598.32), and the 2016 HVGAX lot (gain of $5,886.14). These sales generate $151,803.00 in proceeds, which fund purchases of $1,767.33 in VXUS, $70,516.27 in BND and $70,516.28 in a Treasury ladder. Realized net gain is $15,877.70 against the $20,000.00 gain budget, and cash after the trades is $30,721.54 against the $25,000.00 cash need.\n\nHD stays because the client asked to keep it, so its $24,480.00 unrealized loss is not harvested. The newest NVO lot stays to avoid a short-term gain. The 2017 HVGAX lot, KO, VEA and JNJ stay because selling them would exceed the gain budget.\n\nAs a result, the portfolio remains well above the 25% US equity target and well below the 60% fixed income target. KO is also flagged for concentration, so please review that flag and the remaining gap to the model with the client before approving.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -625,7 +625,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0019,
+          "latency_s": 0.0024,
           "cost_usd": 0.08539,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1118,7 +1118,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0019,
+          "latency_s": 0.0025,
           "cost_usd": 0.10035,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1334,7 +1334,7 @@
               ],
               "cash_need": 25000
             },
-            "summary": "**Cover note: Maria Alvarez, conservative model transition (draft for advisor)**\n\nThe proposal sells two long-term NVO lots that realize losses of $6,927.60 and $3,071.72, the 64990QAB3 bond lot, three long-term MSFT lots, and the 2016 HVGAX lot, for total proceeds of $151,803.00. Those proceeds fund purchases of $1,767.33 in VXUS, $70,516.27 in BND, and $70,516.28 in a Treasury ladder, and leave $30,721.54 in cash against the $25,000.00 cash need. Realized net gain is $15,877.70, within the $20,000.00 gain budget. HD is held at the client's request even though it carries an unrealized loss of $24,480.00, and the 2026 NVO lot is held to avoid a short-term gain. The HVGAX 2017 lot, KO, VEA, and JNJ stay because selling them would exceed the gain budget. As a result, the after-trade allocation is still well off the conservative target: US equity is 63% against 25%, and fixed income is 23% against 60%. KO also remains flagged as a concentration at 30% of the portfolio, so please review that before approving.",
+            "summary": "The proposal sells two long-term NVO lots that realize losses of $6,927.60 and $3,071.72, the 64990QAB3 bond lot, three long-term MSFT lots, and the 2016 HVGAX lot, for total proceeds of $151,803.00. Those proceeds fund purchases of $1,767.33 in VXUS, $70,516.27 in BND, and $70,516.28 in a Treasury ladder, and leave $30,721.54 in cash against the $25,000.00 cash need. Realized net gain is $15,877.70, within the $20,000.00 gain budget. HD is held at the client's request even though it carries an unrealized loss of $24,480.00, and the 2026 NVO lot is held to avoid a short-term gain. The HVGAX 2017 lot, KO, VEA, and JNJ stay because selling them would exceed the gain budget. As a result, the after-trade allocation is still well off the conservative target: US equity is 63% against 25%, and fixed income is 23% against 60%. KO also remains flagged as a concentration at 30% of the portfolio, so please review that before approving.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -1618,7 +1618,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.002,
+          "latency_s": 0.0024,
           "cost_usd": 0.07265,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1822,7 +1822,7 @@
               "holds": [],
               "cash_need": 0
             },
-            "summary": "This draft moves James Hale's taxable account toward the conservative model by selling four long-term lots: ATFAX (acquired 2024-08-20, a loss of $1,231.25), HD, the 2014 AAPL lot, and MCBCX, for proceeds of $180,712.99. Those proceeds fund purchases of VXUS ($36,946.90), BND ($64,459.55), and a Treasury ladder ($64,459.56), leaving $23,975.04 in cash. The realized net gain is $34,743.51 against a $40,000.00 gain budget.\n\nThe proposal keeps several positions:\n- **Short-term gains:** the INTC, NVDA, and ATFAX lots.\n- **Already in the model:** BND, which transfers in kind.\n- **Over the gain budget:** the 2017 AAPL lot and the 2018 INTC lot.\n\nBefore approving, request cost basis for the AAPL lot acquired 2026-08-07, since it is held until basis is reported. Also review the concentration flag on INTC, which remains in the account after this transition.",
+            "summary": "This draft moves James Hale's taxable account toward the conservative model by selling four long-term lots: ATFAX (acquired 2024-08-20, a loss of $1,231.25), HD, the 2014 AAPL lot, and MCBCX, for proceeds of $180,712.99. Those proceeds fund purchases of VXUS ($36,946.90), BND ($64,459.55), and a Treasury ladder ($64,459.56), leaving $23,975.04 in cash. The realized net gain is $34,743.51 against a $40,000.00 gain budget.\n\nThe proposal keeps several positions:\n- Short-term gains: the INTC, NVDA, and ATFAX lots.\n- Already in the model: BND, which transfers in kind.\n- Over the gain budget: the 2017 AAPL lot and the 2018 INTC lot.\n\nBefore approving, request cost basis for the AAPL lot acquired 2026-08-07, since it is held until basis is reported. Also review the concentration flag on INTC, which remains in the account after this transition.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -2076,7 +2076,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0019,
+          "latency_s": 0.0024,
           "cost_usd": 0.08821,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2280,7 +2280,7 @@
               "holds": [],
               "cash_need": 0
             },
-            "summary": "James Hale's proposal sells four long-term lots for proceeds of $180,712.99: ATFAX (acquired 2024-08-20), HD, AAPL (acquired 2014-08-18), and MCBCX. Those proceeds fund buys of VXUS ($36,946.90), BND ($64,459.55), and a Treasury ladder ($64,459.56), moving toward the conservative model's targets of 25% US equity, 10% international equity, 60% fixed income, and 5% cash. The realized net gain is $34,743.51 against a $40,000.00 budget, with the ATFAX loss of $1,231.25 offsetting part of the gains. Several lots are kept:\n- **Short-term gains:** INTC (2026-06-05), NVDA, and ATFAX (2026-07-10) are held to avoid realizing short-term gains.\n- **Already in the model:** The existing BND position transfers in kind.\n- **Over the gain budget:** AAPL (2017-02-18, $5,416.35 gain) and INTC (2018-03-31, $18,759.16 gain) are held because selling them would push the total past the budget.\n\nBefore approving, please request cost basis for the AAPL lot acquired 2026-08-07 ($20,656.90), which cannot be evaluated for sale until basis is reported. Also note that the INTC concentration flag remains open because both INTC lots are kept, so the allocation moves toward the target but does not reach it in this pass.",
+            "summary": "James Hale's proposal sells four long-term lots for proceeds of $180,712.99: ATFAX (acquired 2024-08-20), HD, AAPL (acquired 2014-08-18), and MCBCX. Those proceeds fund buys of VXUS ($36,946.90), BND ($64,459.55), and a Treasury ladder ($64,459.56), moving toward the conservative model's targets of 25% US equity, 10% international equity, 60% fixed income, and 5% cash. The realized net gain is $34,743.51 against a $40,000.00 budget, with the ATFAX loss of $1,231.25 offsetting part of the gains. Several lots are kept:\n- Short-term gains: INTC (2026-06-05), NVDA, and ATFAX (2026-07-10) are held to avoid realizing short-term gains.\n- Already in the model: The existing BND position transfers in kind.\n- Over the gain budget: AAPL (2017-02-18, $5,416.35 gain) and INTC (2018-03-31, $18,759.16 gain) are held because selling them would push the total past the budget.\n\nBefore approving, please request cost basis for the AAPL lot acquired 2026-08-07 ($20,656.90), which cannot be evaluated for sale until basis is reported. Also note that the INTC concentration flag remains open because both INTC lots are kept, so the allocation moves toward the target but does not reach it in this pass.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -2534,7 +2534,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0034,
           "cost_usd": 0.08483,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2999,7 +2999,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0017,
           "cost_usd": 0.08491,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3228,7 +3228,7 @@
               ],
               "cash_need": 40000
             },
-            "summary": "**Cover note: Linda Okafor, growth model transition (draft for advisor)**\n\nThe proposal sells seven lots totaling $427,341.80, all long-term. AAPL (2015-11-11) and XOM (2024-08-03) are sold at losses of $8,161.02 and $11,141.81, which offset the gains on 64990QAB3, SPY (2025-07-30), NVO (2020-12-27), MUB (2020-08-15) and XOM (2022-05-17). Proceeds fund orders of $392,890.54 into VTI and $2,948.72 into BND, which moves the account to 60% US equity, 25% international equity, 10% fixed income and 5% cash, matching the target. Cash after the trades is $57,328.72, which covers the $40,000.00 cash need.\n\nThe proposal keeps these positions:\n- **KO:** all lots, because the client asked to keep them.\n- **MUB (2026-02-13):** its gain would be short-term.\n- **MIVCX:** it carries a deferred sales charge until 2027-07-12.\n- **NVO, XOM, SPY and AAPL lots:** their gains would exceed the gain budget.\n\nRealized net gain is $4,617.01 against a $5,000.00 budget.\n\n**Before approving, please:**\n1. Request cost basis for the KO lot acquired 2023-04-11, which shows no gain figure.\n2. Confirm the gain budget. The constraints record shows it as null even though the proposal uses $5,000.00.",
+            "summary": "The proposal sells seven lots totaling $427,341.80, all long-term. AAPL (2015-11-11) and XOM (2024-08-03) are sold at losses of $8,161.02 and $11,141.81, which offset the gains on 64990QAB3, SPY (2025-07-30), NVO (2020-12-27), MUB (2020-08-15) and XOM (2022-05-17). Proceeds fund orders of $392,890.54 into VTI and $2,948.72 into BND, which moves the account to 60% US equity, 25% international equity, 10% fixed income and 5% cash, matching the target. Cash after the trades is $57,328.72, which covers the $40,000.00 cash need.\n\nThe proposal keeps these positions:\n- KO: all lots, because the client asked to keep them.\n- MUB (2026-02-13): its gain would be short-term.\n- MIVCX: it carries a deferred sales charge until 2027-07-12.\n- NVO, XOM, SPY and AAPL lots: their gains would exceed the gain budget.\n\nRealized net gain is $4,617.01 against a $5,000.00 budget.\n\nBefore approving, please:\n1. Request cost basis for the KO lot acquired 2023-04-11, which shows no gain figure.\n2. Confirm the gain budget. The constraints record shows it as null even though the proposal uses $5,000.00.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "Individual",
@@ -3442,7 +3442,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0017,
           "cost_usd": 0.09734,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3671,7 +3671,7 @@
               ],
               "cash_need": 40000
             },
-            "summary": "**Cover note: Linda Okafor, transition to growth model (draft for advisor)**\n\nThis proposal sells seven lots in Linda Okafor's taxable account for $427,341.80 in proceeds and buys $392,890.54 of VTI and $2,948.72 of BND. The lots sold are AAPL, XOM (both the 2024-08-03 and 2022-05-17 lots), 64990QAB3, SPY, NVO and MUB, with losses on the AAPL and 2024-08-03 XOM lots offsetting the gains on the others. The realized net gain is $4,617.01, inside the $5,000.00 gain budget.\n\nSeveral lots are kept:\n- **KO:** all three lots stay because the client asked to keep them.\n- **MUB (acquired 2026-02-13):** held to avoid a short-term gain.\n- **MIVCX:** held because of a deferred sales charge until 2027-07-12.\n- **NVO, XOM, SPY and AAPL (remaining lots):** held because selling them would exceed the gain budget.\n\nAfter the trades, the weights land at 60% US equity, 25% international equity, 10% fixed income and 5% cash, matching the target. Cash after the trades is $57,328.72, which covers the $40,000.00 cash need.\n\nBefore approving, please:\n1. Request cost basis for the KO lot acquired 2023-04-11 (687 shares, $48,193.05), which shows no gain figure.\n2. Confirm the $5,000.00 gain budget, because the constraints record lists the gain budget as blank.",
+            "summary": "This proposal sells seven lots in Linda Okafor's taxable account for $427,341.80 in proceeds and buys $392,890.54 of VTI and $2,948.72 of BND. The lots sold are AAPL, XOM (both the 2024-08-03 and 2022-05-17 lots), 64990QAB3, SPY, NVO and MUB, with losses on the AAPL and 2024-08-03 XOM lots offsetting the gains on the others. The realized net gain is $4,617.01, inside the $5,000.00 gain budget.\n\nSeveral lots are kept:\n- KO: all three lots stay because the client asked to keep them.\n- MUB (acquired 2026-02-13): held to avoid a short-term gain.\n- MIVCX: held because of a deferred sales charge until 2027-07-12.\n- NVO, XOM, SPY and AAPL (remaining lots): held because selling them would exceed the gain budget.\n\nAfter the trades, the weights land at 60% US equity, 25% international equity, 10% fixed income and 5% cash, matching the target. Cash after the trades is $57,328.72, which covers the $40,000.00 cash need.\n\nBefore approving, please:\n1. Request cost basis for the KO lot acquired 2023-04-11 (687 shares, $48,193.05), which shows no gain figure.\n2. Confirm the $5,000.00 gain budget, because the constraints record lists the gain budget as blank.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "INDV",
@@ -3885,7 +3885,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0014,
+          "latency_s": 0.0057,
           "cost_usd": 0.09789,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4114,7 +4114,7 @@
               ],
               "cash_need": 40000
             },
-            "summary": "**Linda Okafor: growth model transition (draft for advisor)**\n\nThe proposal sells seven lots totaling $427,341.80, including the AAPL and XOM lots carrying losses of $8,161.02 and $11,141.81, which offset gains on the 64990QAB3 bond, SPY, NVO, MUB and a second XOM lot. It buys $392,890.54 of VTI and $2,948.72 of BND, moving the account from 43% US equity, 26% international, 29% fixed income and 2% cash to roughly the growth target of 60%, 25%, 10% and 5%, with $57,328.72 in cash against the $40,000.00 need. It keeps the three KO lots because the client asked to keep them, the 2026-02-13 MUB lot because its gain is short-term, and MIVCX because of a deferred sales charge until 2027-07-12, along with the large NVO, XOM, SPY and AAPL lots that would exceed the gain budget. Realized net gain is $4,617.01 against the $5,000.00 budget, although the constraints record shows no gain budget, so please confirm $5,000.00 is what the client agreed to. Before approving, request the missing cost basis for the 687-share KO lot acquired 2023-04-11, and confirm the SPY lot acquired 2025-07-30 will be held past one year by the trade date so it qualifies as long-term as shown.",
+            "summary": "The proposal sells seven lots totaling $427,341.80, including the AAPL and XOM lots carrying losses of $8,161.02 and $11,141.81, which offset gains on the 64990QAB3 bond, SPY, NVO, MUB and a second XOM lot. It buys $392,890.54 of VTI and $2,948.72 of BND, moving the account from 43% US equity, 26% international, 29% fixed income and 2% cash to roughly the growth target of 60%, 25%, 10% and 5%, with $57,328.72 in cash against the $40,000.00 need. It keeps the three KO lots because the client asked to keep them, the 2026-02-13 MUB lot because its gain is short-term, and MIVCX because of a deferred sales charge until 2027-07-12, along with the large NVO, XOM, SPY and AAPL lots that would exceed the gain budget. Realized net gain is $4,617.01 against the $5,000.00 budget, although the constraints record shows no gain budget, so please confirm $5,000.00 is what the client agreed to. Before approving, request the missing cost basis for the 687-share KO lot acquired 2023-04-11, and confirm the SPY lot acquired 2025-07-30 will be held past one year by the trade date so it qualifies as long-term as shown.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "Individual - TOD",
@@ -4335,7 +4335,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0023,
           "cost_usd": 0.08862,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4799,7 +4799,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0022,
           "cost_usd": 0.09729,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5263,7 +5263,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0017,
+          "latency_s": 0.0044,
           "cost_usd": 0.09327,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5476,7 +5476,7 @@
               "holds": [],
               "cash_need": 0
             },
-            "summary": "**Robert Brennan: Moderate Model Transition (Draft for Advisor)**\n\nThe proposal sells AAPL, three TSM lots, two XOM lots, KO, and the 64990QAB3 bond position for proceeds of $361,738.65. This moves the account from 57% U.S. equity, 13% international equity, 28% fixed income, and 3% cash to the moderate target of 40%, 15%, 40%, and 5%. Proceeds fund orders of $123,594.51 in VTI, $92,861.43 in VXUS, $97,428.53 in BND, and $32,476.18 in a Treasury ladder, leaving $30,953.80 in cash. Both existing VTI lots stay because VTI is already in the model and transfers in kind. MCBCX and the two HVGCX lots stay until their deferred sales charges expire on 2027-05-27, 2027-05-15, and 2027-06-26. The account is not taxable, so realized net gain is $0.00. Note that the proposal's top-level gain budget is blank while its constraints list $20,000.00, so please confirm which applies. Before approving, request the missing cost basis for the XOM lot acquired 2021-09-28 (being sold) and the VTI lot acquired 2019-07-29 (being kept) so the records are complete.",
+            "summary": "The proposal sells AAPL, three TSM lots, two XOM lots, KO, and the 64990QAB3 bond position for proceeds of $361,738.65. This moves the account from 57% U.S. equity, 13% international equity, 28% fixed income, and 3% cash to the moderate target of 40%, 15%, 40%, and 5%. Proceeds fund orders of $123,594.51 in VTI, $92,861.43 in VXUS, $97,428.53 in BND, and $32,476.18 in a Treasury ladder, leaving $30,953.80 in cash. Both existing VTI lots stay because VTI is already in the model and transfers in kind. MCBCX and the two HVGCX lots stay until their deferred sales charges expire on 2027-05-27, 2027-05-15, and 2027-06-26. The account is not taxable, so realized net gain is $0.00. Note that the proposal's top-level gain budget is blank while its constraints list $20,000.00, so please confirm which applies. Before approving, request the missing cost basis for the XOM lot acquired 2021-09-28 (being sold) and the VTI lot acquired 2019-07-29 (being kept) so the records are complete.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -5734,7 +5734,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0019,
+          "latency_s": 0.0024,
           "cost_usd": 0.07112,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5932,7 +5932,7 @@
               ],
               "cash_need": 15000
             },
-            "summary": "**Cover note: Susan Ibarra, conservative model, taxable account (draft for advisor)**\n\nThe proposal sells the full XOM position, AAPL, two QQQ lots (acquired 2017-02-27 and 2021-08-25), and T, for $392,169.50 in proceeds. That moves the account from 80% to 24% US equity and from 0% to 54% fixed income, against targets of 25% and 60%. It keeps INTC because the client asked to keep it, the QQQ lot acquired 2026-01-21 to avoid a short-term gain, both MIVCX lots until their deferred sales charges expire (2027-03-10 and 2027-05-26), and NVO because its cost basis was not reported. The losses on XOM ($-59,934.28) and AAPL ($-4,955.94) offset most of the gains on QQQ and T, for a realized net gain of $2,374.16 against the $12,000.00 budget. Proceeds fund $46,331.99 to VTI, $168,386.96 to BND, and $168,386.97 to a Treasury ladder, leaving $30,974.35 in cash against the $15,000.00 need, with international equity remaining at 16% versus a 10% target. Before approving, request the NVO cost basis, and note that the retained INTC position is flagged for concentration at 16% of the account.",
+            "summary": "The proposal sells the full XOM position, AAPL, two QQQ lots (acquired 2017-02-27 and 2021-08-25), and T, for $392,169.50 in proceeds. That moves the account from 80% to 24% US equity and from 0% to 54% fixed income, against targets of 25% and 60%. It keeps INTC because the client asked to keep it, the QQQ lot acquired 2026-01-21 to avoid a short-term gain, both MIVCX lots until their deferred sales charges expire (2027-03-10 and 2027-05-26), and NVO because its cost basis was not reported. The losses on XOM ($-59,934.28) and AAPL ($-4,955.94) offset most of the gains on QQQ and T, for a realized net gain of $2,374.16 against the $12,000.00 budget. Proceeds fund $46,331.99 to VTI, $168,386.96 to BND, and $168,386.97 to a Treasury ladder, leaving $30,974.35 in cash against the $15,000.00 need, with international equity remaining at 16% versus a 10% target. Before approving, request the NVO cost basis, and note that the retained INTC position is flagged for concentration at 16% of the account.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -6180,7 +6180,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0024,
           "cost_usd": 0.07512,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6378,7 +6378,7 @@
               ],
               "cash_need": 15000
             },
-            "summary": "**Cover note for Susan Ibarra (conservative model, taxable account)**\n\nThe proposal sells all of XOM (a $59,934.28 long-term loss), AAPL (a $4,955.94 short-term loss), two long-term QQQ lots (gains of $8,167.21 and $24,037.75), and T (a $35,059.42 long-term gain), so the losses offset most of the gains while the account moves toward the conservative model. It keeps INTC because the client asked to hold it (it is flagged as a concentration at 16% of the account), the 2026-01-21 QQQ lot because its gain is short-term, and both MIVCX lots because deferred sales charges apply until 2027-03-10 and 2027-05-26. The realized net gain is $2,374.16 against the $12,000.00 budget, and the $392,169.50 in proceeds fund orders of $46,331.99 in VTI, $168,386.96 in BND, and $168,386.97 in a Treasury ladder. After the trades, U.S. equity goes from 80% to 24% (target 25%), fixed income goes from 0% to 54% (target 60%), international equity stays at 16% (target 10%), and cash after is $30,974.35 against the $15,000.00 cash need. Before approving, please request the missing cost basis for NVO, which the proposal holds until that basis is reported.",
+            "summary": "The proposal sells all of XOM (a $59,934.28 long-term loss), AAPL (a $4,955.94 short-term loss), two long-term QQQ lots (gains of $8,167.21 and $24,037.75), and T (a $35,059.42 long-term gain), so the losses offset most of the gains while the account moves toward the conservative model. It keeps INTC because the client asked to hold it (it is flagged as a concentration at 16% of the account), the 2026-01-21 QQQ lot because its gain is short-term, and both MIVCX lots because deferred sales charges apply until 2027-03-10 and 2027-05-26. The realized net gain is $2,374.16 against the $12,000.00 budget, and the $392,169.50 in proceeds fund orders of $46,331.99 in VTI, $168,386.96 in BND, and $168,386.97 in a Treasury ladder. After the trades, U.S. equity goes from 80% to 24% (target 25%), fixed income goes from 0% to 54% (target 60%), international equity stays at 16% (target 10%), and cash after is $30,974.35 against the $15,000.00 cash need. Before approving, please request the missing cost basis for NVO, which the proposal holds until that basis is reported.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -6626,7 +6626,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0019,
+          "latency_s": 0.0041,
           "cost_usd": 0.0812,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6824,7 +6824,7 @@
               ],
               "cash_need": 15000
             },
-            "summary": "This draft for Susan Ibarra sells all of XOM and AAPL, two QQQ lots (acquired 2021-08-25 and 2017-02-27), and all of T, moving the account to the conservative model. The XOM loss of $59,934.28 and AAPL loss of $4,955.94 offset gains of $8,167.21 and $24,037.75 on the QQQ lots and $35,059.42 on T. The result is a realized net gain of $2,374.16, within the $12,000.00 gain budget.\n\nSeveral positions stay:\n- **NVO:** its cost basis was not reported.\n- **INTC:** the client asked to keep it. It is flagged for concentration at 16% of the account.\n- **QQQ lot acquired 2026-01-21:** selling it would realize a short-term gain.\n- **Two MIVCX lots:** they carry deferred sales charges until 2027-05-26 and 2027-03-10.\n\nThe $392,169.50 in proceeds fund three purchases: $46,331.99 of VTI, $168,386.96 of BND, and $168,386.97 of a Treasury ladder. After the trades, cash is $30,974.35 against a $15,000.00 cash need. Fixed income reaches 54% against a 60% target, and international equity stays at 16% against a 10% target.\n\nBefore approving, request the missing cost basis for NVO.",
+            "summary": "This draft for Susan Ibarra sells all of XOM and AAPL, two QQQ lots (acquired 2021-08-25 and 2017-02-27), and all of T, moving the account to the conservative model. The XOM loss of $59,934.28 and AAPL loss of $4,955.94 offset gains of $8,167.21 and $24,037.75 on the QQQ lots and $35,059.42 on T. The result is a realized net gain of $2,374.16, within the $12,000.00 gain budget.\n\nSeveral positions stay:\n- NVO: its cost basis was not reported.\n- INTC: the client asked to keep it. It is flagged for concentration at 16% of the account.\n- QQQ lot acquired 2026-01-21: selling it would realize a short-term gain.\n- Two MIVCX lots: they carry deferred sales charges until 2027-05-26 and 2027-03-10.\n\nThe $392,169.50 in proceeds fund three purchases: $46,331.99 of VTI, $168,386.96 of BND, and $168,386.97 of a Treasury ladder. After the trades, cash is $30,974.35 against a $15,000.00 cash need. Fixed income reaches 54% against a 60% target, and international equity stays at 16% against a 10% target.\n\nBefore approving, request the missing cost basis for NVO.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -7079,7 +7079,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0017,
+          "latency_s": 0.0022,
           "cost_usd": 0.07852,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7486,7 +7486,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0022,
           "cost_usd": 0.07146,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7682,7 +7682,7 @@
               "holds": [],
               "cash_need": 0
             },
-            "summary": "**Cover note: David Pruitt, moderate model transition (draft for advisor)**\n\nThe proposal sells four long-term lots (KO acquired 2014-10-17, JNJ acquired 2023-04-15, KO acquired 2023-04-22, and HVGCX acquired 2014-08-14) for proceeds of $237,755.84. It reinvests in VXUS ($27,411.51), BND ($144,941.15), and a Treasury ladder ($48,313.72) to begin moving the account from 88% U.S. equity and 0% fixed income toward the 40% / 15% / 40% / 5% target. The realized net gain is $28,191.62 against the $30,000.00 budget, helped by a $3,354.97 loss on the 2014 KO lot. Six lots stay:\n\n* The AAPL lot has a short-term gain.\n* The HVGCX lot acquired 2026-05-10 carries a deferred sales charge until 2027-05-10.\n* The SPY, NVO, and JNJ (acquired 2015-07-17) lots would put the gain over budget.\n\nBefore approving, please request cost basis for the JNJ lot acquired 2017-01-05, which is being held because basis was not reported. Please also note that AAPL remains a concentration flag at 23% and that the account ends at 61% U.S. equity and 21% fixed income, still short of target.",
+            "summary": "The proposal sells four long-term lots (KO acquired 2014-10-17, JNJ acquired 2023-04-15, KO acquired 2023-04-22, and HVGCX acquired 2014-08-14) for proceeds of $237,755.84. It reinvests in VXUS ($27,411.51), BND ($144,941.15), and a Treasury ladder ($48,313.72) to begin moving the account from 88% U.S. equity and 0% fixed income toward the 40% / 15% / 40% / 5% target. The realized net gain is $28,191.62 against the $30,000.00 budget, helped by a $3,354.97 loss on the 2014 KO lot. Six lots stay:\n\n* The AAPL lot has a short-term gain.\n* The HVGCX lot acquired 2026-05-10 carries a deferred sales charge until 2027-05-10.\n* The SPY, NVO, and JNJ (acquired 2015-07-17) lots would put the gain over budget.\n\nBefore approving, please request cost basis for the JNJ lot acquired 2017-01-05, which is being held because basis was not reported. Please also note that AAPL remains a concentration flag at 23% and that the account ends at 61% U.S. equity and 21% fixed income, still short of target.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -7893,7 +7893,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0017,
+          "latency_s": 0.0038,
           "cost_usd": 0.07714,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8307,7 +8307,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.002,
+          "latency_s": 0.0025,
           "cost_usd": 0.11738,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8602,7 +8602,7 @@
               "holds": [],
               "cash_need": 25000
             },
-            "summary": "The proposal sells nine lots for $401,447.85 in proceeds: four lots at a loss (TSM, NVDA, the short-term PG lot, and the newer HD lot) and five at a gain (91282CQK0, HVGCX, the older PG lot, the older HD lot, and the older NVO lot). Net realized gain is $24,866.91 against the $30,000.00 gain budget. Fourteen lots stay:\n\n- **Short-term gains:** two NVO lots.\n- **Already in the model (transfer in kind):** five BND and VTI lots.\n- **Deferred sales charges:** two MIVCX lots.\n- **Below the minimum trade size:** one HVGCX lot.\n- **Over the gain budget:** three lots (NVDA, MUB, and TSM).\n\nBefore approving, request cost basis for the MUB lot acquired 2026-10-05, which is held until basis is reported. Also confirm the two fixed-income orders, BND and TREASURY LADDER: each is exactly $154,005.85, which may be a duplicate. After the trades, weights move to about 24% US equity, 14% international equity, 57% fixed income, and 5% cash, against targets of 25%, 10%, 60%, and 5%. Cash after is $44,779.54, which covers the $25,000.00 cash need.",
+            "summary": "The proposal sells nine lots for $401,447.85 in proceeds: four lots at a loss (TSM, NVDA, the short-term PG lot, and the newer HD lot) and five at a gain (91282CQK0, HVGCX, the older PG lot, the older HD lot, and the older NVO lot). Net realized gain is $24,866.91 against the $30,000.00 gain budget. Fourteen lots stay:\n\n- Short-term gains: two NVO lots.\n- Already in the model (transfer in kind): five BND and VTI lots.\n- Deferred sales charges: two MIVCX lots.\n- Below the minimum trade size: one HVGCX lot.\n- Over the gain budget: three lots (NVDA, MUB, and TSM).\n\nBefore approving, request cost basis for the MUB lot acquired 2026-10-05, which is held until basis is reported. Also confirm the two fixed-income orders, BND and TREASURY LADDER: each is exactly $154,005.85, which may be a duplicate. After the trades, weights move to about 24% US equity, 14% international equity, 57% fixed income, and 5% cash, against targets of 25%, 10%, 60%, and 5%. Cash after is $44,779.54, which covers the $25,000.00 cash need.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -8972,7 +8972,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.002,
+          "latency_s": 0.0026,
           "cost_usd": 0.13561,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9267,7 +9267,7 @@
               "holds": [],
               "cash_need": 25000
             },
-            "summary": "**Karen Castillo, conservative model transition (draft for advisor review)**\n\nThe proposal sells loss lots of TSM, NVDA, PG and HD alongside gain lots of 91282CQK0, HVGCX, PG, HD and NVO, so the harvested losses offset the gains, for total proceeds of $401,447.85. It keeps several positions:\n- **In kind:** BND and VTI transfer in kind because they are already in the model.\n- **Short-term gains:** the 2026-04-13 and 2026-07-20 NVO lots are held to avoid short-term gains.\n- **Sales charges:** MIVCX is held until its deferred sales charges end on 2027-06-11 and 2027-06-13.\n- **Minimum trade size:** a small HVGCX lot is below the minimum trade size.\n- **Gain budget:** the low-basis NVDA, MUB and TSM lots stay because selling them would exceed the gain budget.\n\nRealized net gain is $24,866.91 against the $30,000.00 budget, and cash after the trades is $44,779.54 against the $25,000.00 cash need. After the trades the account would sit at 24% US equity, 14% international equity, 57% fixed income and 5% cash, versus targets of 25%, 10%, 60% and 5%; international stays overweight because of the lots that are kept.\n\nBefore approving, request cost basis for the MUB lot acquired 2026-10-05, and confirm that the BND and TREASURY LADDER orders, each $154,005.85, are an intended split rather than a duplicated line.",
+            "summary": "The proposal sells loss lots of TSM, NVDA, PG and HD alongside gain lots of 91282CQK0, HVGCX, PG, HD and NVO, so the harvested losses offset the gains, for total proceeds of $401,447.85. It keeps several positions:\n- In kind: BND and VTI transfer in kind because they are already in the model.\n- Short-term gains: the 2026-04-13 and 2026-07-20 NVO lots are held to avoid short-term gains.\n- Sales charges: MIVCX is held until its deferred sales charges end on 2027-06-11 and 2027-06-13.\n- Minimum trade size: a small HVGCX lot is below the minimum trade size.\n- Gain budget: the low-basis NVDA, MUB and TSM lots stay because selling them would exceed the gain budget.\n\nRealized net gain is $24,866.91 against the $30,000.00 budget, and cash after the trades is $44,779.54 against the $25,000.00 cash need. After the trades the account would sit at 24% US equity, 14% international equity, 57% fixed income and 5% cash, versus targets of 25%, 10%, 60% and 5%; international stays overweight because of the lots that are kept.\n\nBefore approving, request cost basis for the MUB lot acquired 2026-10-05, and confirm that the BND and TREASURY LADDER orders, each $154,005.85, are an intended split rather than a duplicated line.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -9637,7 +9637,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.002,
+          "latency_s": 0.0045,
           "cost_usd": 0.13086,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9932,7 +9932,7 @@
               "holds": [],
               "cash_need": 25000
             },
-            "summary": "Karen Castillo's proposal sells nine lots for $401,447.85 in proceeds. These include loss lots in TSM, NVDA, PG and HD, the 91282CQK0 Treasury, and long-term gain lots in HVGCX, PG, HD and NVO. The proceeds would buy VTI ($56,061.29), BND ($154,005.85) and a Treasury ladder ($154,005.85) for the conservative model.\n\nIt keeps these holdings:\n- **Short-term gains:** the NVO lots.\n- **Already in the model:** BND and VTI, which transfer in kind.\n- **Deferred sales charges:** the MIVCX lots, until 2027-06-11 and 2027-06-13.\n- **Below minimum trade size:** the small HVGCX lot.\n- **Over the gain budget:** the low-basis NVDA, MUB and TSM lots, with gains of $28,635.82, $52,057.91 and $46,661.02.\n\nNet realized gain is $24,866.91 against the $30,000 budget. Cash after trades is $44,779.54, which covers the $25,000 cash need.\n\nBefore approving, request cost basis for the MUB lot acquired 2026-10-05. Also confirm that the two fixed-income orders of $154,005.85 each are both intended, since they are identical amounts.\n\nBecause of the kept lots, the result leaves international equity at 14% against a 10% target and fixed income at 57% against 60%.",
+            "summary": "Karen Castillo's proposal sells nine lots for $401,447.85 in proceeds. These include loss lots in TSM, NVDA, PG and HD, the 91282CQK0 Treasury, and long-term gain lots in HVGCX, PG, HD and NVO. The proceeds would buy VTI ($56,061.29), BND ($154,005.85) and a Treasury ladder ($154,005.85) for the conservative model.\n\nIt keeps these holdings:\n- Short-term gains: the NVO lots.\n- Already in the model: BND and VTI, which transfer in kind.\n- Deferred sales charges: the MIVCX lots, until 2027-06-11 and 2027-06-13.\n- Below minimum trade size: the small HVGCX lot.\n- Over the gain budget: the low-basis NVDA, MUB and TSM lots, with gains of $28,635.82, $52,057.91 and $46,661.02.\n\nNet realized gain is $24,866.91 against the $30,000 budget. Cash after trades is $44,779.54, which covers the $25,000 cash need.\n\nBefore approving, request cost basis for the MUB lot acquired 2026-10-05. Also confirm that the two fixed-income orders of $154,005.85 each are both intended, since they are identical amounts.\n\nBecause of the kept lots, the result leaves international equity at 14% against a 10% target and fixed income at 57% against 60%.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -10309,7 +10309,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0022,
           "cost_usd": 0.08426,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -10504,7 +10504,7 @@
               ],
               "cash_need": 25000
             },
-            "summary": "This proposal sells the MCBCX lot (gain of -$11,638.68) and the SPY lot (long-term gain of $3,007.39), raising $85,131.52. That funds $52,584.13 into BND and $17,528.05 into a Treasury ladder, leaving $25,128.03 in cash against the $25,000.00 cash need. Net realized gain is -$8,631.29, which is within the $5,000 gain budget, though the constraints record lists the gain budget as null, so please confirm $5,000 is the intended limit. Everything else stays:\n- **HD:** all lots, at the client's request.\n- **NVDA:** the lot is kept to avoid a short-term gain.\n- **MIVCX (2026-02-09 lot):** kept because of a deferred sales charge until 2027-02-09.\n- **MIVCX (older lot), XOM, and JPM:** these gains would exceed the budget.\n\nBefore approving, request cost basis for the HD lot acquired 2026-10-23, which shows no gain figure. After the trades the account remains far from the moderate model: US equity goes from 73% to 65% against a 40% target, fixed income goes from 10% to 15% against a 40% target, and XOM is still flagged as a concentration at 30%.",
+            "summary": "This proposal sells the MCBCX lot (gain of -$11,638.68) and the SPY lot (long-term gain of $3,007.39), raising $85,131.52. That funds $52,584.13 into BND and $17,528.05 into a Treasury ladder, leaving $25,128.03 in cash against the $25,000.00 cash need. Net realized gain is -$8,631.29, which is within the $5,000 gain budget, though the constraints record lists the gain budget as null, so please confirm $5,000 is the intended limit. Everything else stays:\n- HD: all lots, at the client's request.\n- NVDA: the lot is kept to avoid a short-term gain.\n- MIVCX (2026-02-09 lot): kept because of a deferred sales charge until 2027-02-09.\n- MIVCX (older lot), XOM, and JPM: these gains would exceed the budget.\n\nBefore approving, request cost basis for the HD lot acquired 2026-10-23, which shows no gain figure. After the trades the account remains far from the moderate model: US equity goes from 73% to 65% against a 40% target, fixed income goes from 10% to 15% against a 40% target, and XOM is still flagged as a concentration at 30%.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -10732,7 +10732,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0017,
+          "latency_s": 0.0023,
           "cost_usd": 0.07999,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -10927,7 +10927,7 @@
               ],
               "cash_need": 25000
             },
-            "summary": "**Michael Jensen: transition proposal (moderate model, taxable)**\n\nThe proposal sells the 2019-06-14 MCBCX lot ($46,375.92, a $11,638.68 long-term loss) and the 2025-09-10 SPY lot ($38,755.60, a $3,007.39 long-term gain), and puts $52,584.13 into BND and $17,528.05 into a Treasury ladder to move fixed income from 10% toward the 40% target. Net realized gain is -$8,631.29, well inside the $5,000.00 gain budget. However, constraints_used shows the gain budget as null, so please confirm $5,000.00 is the limit you intended before approving.\n\nThe following positions stay:\n- **HD:** all three lots, at the client's request.\n- **NVDA:** to avoid a short-term gain.\n- **MIVCX 2026-02-09 lot:** its deferred sales charge runs until 2027-02-09.\n- **MIVCX 2022-02-02 lot, both XOM lots and JPM:** selling any of them would exceed the gain budget.\n\nAs a result, US equity only drops from 73% to 65% against a 40% target, and XOM remains flagged as a 30% concentration. Before approving, request cost basis for the HD lot acquired 2026-10-23, which shows no gain figure. Also confirm the $25,000.00 cash need is met by the projected $25,128.03 cash after the trades.",
+            "summary": "The proposal sells the 2019-06-14 MCBCX lot ($46,375.92, a $11,638.68 long-term loss) and the 2025-09-10 SPY lot ($38,755.60, a $3,007.39 long-term gain), and puts $52,584.13 into BND and $17,528.05 into a Treasury ladder to move fixed income from 10% toward the 40% target. Net realized gain is -$8,631.29, well inside the $5,000.00 gain budget. However, constraints_used shows the gain budget as null, so please confirm $5,000.00 is the limit you intended before approving.\n\nThe following positions stay:\n- HD: all three lots, at the client's request.\n- NVDA: to avoid a short-term gain.\n- MIVCX 2026-02-09 lot: its deferred sales charge runs until 2027-02-09.\n- MIVCX 2022-02-02 lot, both XOM lots and JPM: selling any of them would exceed the gain budget.\n\nAs a result, US equity only drops from 73% to 65% against a 40% target, and XOM remains flagged as a 30% concentration. Before approving, request cost basis for the HD lot acquired 2026-10-23, which shows no gain figure. Also confirm the $25,000.00 cash need is met by the projected $25,128.03 cash after the trades.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -11155,7 +11155,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0017,
+          "latency_s": 0.0038,
           "cost_usd": 0.08418,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -11350,7 +11350,7 @@
               ],
               "cash_need": 25000
             },
-            "summary": "Draft for advisor review, Michael Jensen (moderate model, taxable account). The proposal sells MCBCX (4,713 shares, $46,375.92, long-term loss of -$11,638.68) and SPY (58 shares, $38,755.60, long-term gain of $3,007.39), for $85,131.52 in proceeds; it buys $52,584.13 of BND and $17,528.05 of a Treasury ladder and leaves $25,128.03 in cash against the $25,000.00 cash need. Holdings that stay:\n- **HD** stays because the client asked to keep it.\n- **NVDA** stays because selling would realize a short-term gain.\n- **MIVCX lot from 2026-02-09** stays because it carries a deferred sales charge until 2027-02-09.\n- **XOM, JPM, and the MIVCX lot from 2022-02-02** stay because selling them would exceed the gain budget.\n\nRealized net gain is -$8,631.29 against the $5,000.00 gain budget, but constraints_used shows gain_budget as null, so please confirm the budget was actually applied. Even after these trades, US equity is 65% and fixed income 15% against 40% targets, and XOM is flagged as a 30% concentration. Before approving, please request missing cost basis for the HD lot acquired 2026-10-23 (35 shares, $14,096.25), which shows no gain figure.",
+            "summary": "Draft for advisor review, Michael Jensen (moderate model, taxable account). The proposal sells MCBCX (4,713 shares, $46,375.92, long-term loss of -$11,638.68) and SPY (58 shares, $38,755.60, long-term gain of $3,007.39), for $85,131.52 in proceeds; it buys $52,584.13 of BND and $17,528.05 of a Treasury ladder and leaves $25,128.03 in cash against the $25,000.00 cash need. Holdings that stay:\n- HD stays because the client asked to keep it.\n- NVDA stays because selling would realize a short-term gain.\n- MIVCX lot from 2026-02-09 stays because it carries a deferred sales charge until 2027-02-09.\n- XOM, JPM, and the MIVCX lot from 2022-02-02 stay because selling them would exceed the gain budget.\n\nRealized net gain is -$8,631.29 against the $5,000.00 gain budget, but constraints_used shows gain_budget as null, so please confirm the budget was actually applied. Even after these trades, US equity is 65% and fixed income 15% against 40% targets, and XOM is flagged as a 30% concentration. Before approving, please request missing cost basis for the HD lot acquired 2026-10-23 (35 shares, $14,096.25), which shows no gain figure.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -11585,7 +11585,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0017,
+          "latency_s": 0.0022,
           "cost_usd": 0.07015,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -11985,7 +11985,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0026,
+          "latency_s": 0.0021,
           "cost_usd": 0.07019,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -12385,7 +12385,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0017,
+          "latency_s": 0.0038,
           "cost_usd": 0.0767,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -12574,7 +12574,7 @@
               "holds": [],
               "cash_need": 0
             },
-            "summary": "**Patricia Quinlan, moderate-model transition (draft for advisor)**\n\nThis proposal sells all positions in NVO, TSM (three lots), JNJ, SPY (two lots) and MUB (two lots) for proceeds of $531,159.40. It moves the account from roughly 32% US equity, 38% international equity, 26% fixed income and 4% cash to the moderate target of 40%, 15%, 40% and 5%. Proceeds fund purchases of VTI ($247,621.47), VXUS ($92,858.05), BND ($137,015.48) and a Treasury ladder ($45,671.83), leaving $30,952.68 in cash. MCBCX ($64,934.16) stays in place because selling it before 2027-02-06 would trigger a deferred sales charge. The account is not taxable, so no gain budget applies and the proposal reports a realized net gain of $0.00. No flags were raised, cost basis is complete for every lot, and there is no cash need, so nothing is required before you approve.",
+            "summary": "This proposal sells all positions in NVO, TSM (three lots), JNJ, SPY (two lots) and MUB (two lots) for proceeds of $531,159.40. It moves the account from roughly 32% US equity, 38% international equity, 26% fixed income and 4% cash to the moderate target of 40%, 15%, 40% and 5%. Proceeds fund purchases of VTI ($247,621.47), VXUS ($92,858.05), BND ($137,015.48) and a Treasury ladder ($45,671.83), leaving $30,952.68 in cash. MCBCX ($64,934.16) stays in place because selling it before 2027-02-06 would trigger a deferred sales charge. The account is not taxable, so no gain budget applies and the proposal reports a realized net gain of $0.00. No flags were raised, cost basis is complete for every lot, and there is no cash need, so nothing is required before you approve.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -12792,7 +12792,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0016,
           "cost_usd": 0.07668,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -13001,7 +13001,7 @@
               ],
               "cash_need": 15000
             },
-            "summary": "The proposal sells five lots to move Thomas Dunn toward the growth model: two TSM lots, one XOM lot, one MCBCX lot and one QQQ lot, raising $280,541.96 in proceeds. That funds $96,761.13 of VTI and $165,681.42 of VXUS and leaves $37,452.13 in cash against a $15,000.00 need. The realized net gain is $15,881.50, within the $30,000.00 budget, because the $31,115.26 loss on the 2022 TSM lot offsets most of the gains on the other sales. Several lots stay in place:\n\n- **HD:** both lots stay at the client's request, though HD is flagged as a concentration at about 16% of the account.\n- **QQQ:** the 2026 lot stays to avoid a short-term gain, and the 2022 lot stays because its $31,539.34 gain would exceed the budget.\n- **MCBCX:** two lots stay until their deferred sales charges end in 2027.\n\nBefore approving, request cost basis for the XOM lot acquired 2014-04-22, which stays unsold until that basis is reported.",
+            "summary": "The proposal sells five lots to move Thomas Dunn toward the growth model: two TSM lots, one XOM lot, one MCBCX lot and one QQQ lot, raising $280,541.96 in proceeds. That funds $96,761.13 of VTI and $165,681.42 of VXUS and leaves $37,452.13 in cash against a $15,000.00 need. The realized net gain is $15,881.50, within the $30,000.00 budget, because the $31,115.26 loss on the 2022 TSM lot offsets most of the gains on the other sales. Several lots stay in place:\n\n- HD: both lots stay at the client's request, though HD is flagged as a concentration at about 16% of the account.\n- QQQ: the 2026 lot stays to avoid a short-term gain, and the 2022 lot stays because its $31,539.34 gain would exceed the budget.\n- MCBCX: two lots stay until their deferred sales charges end in 2027.\n\nBefore approving, request cost basis for the XOM lot acquired 2014-04-22, which stays unsold until that basis is reported.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "Revocable Trust",
@@ -13158,7 +13158,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0021,
+          "latency_s": 0.0016,
           "cost_usd": 0.10098,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -13367,7 +13367,7 @@
               ],
               "cash_need": 15000
             },
-            "summary": "**Cover note: Thomas Dunn, growth model transition (draft for advisor)**\n\nThe proposal sells five long-term lots for $280,541.96 in proceeds: two TSM lots (one at a $31,115.26 loss), XOM acquired 2025-01-14, MCBCX acquired 2025-01-05, and QQQ acquired 2021-05-26. It then buys $96,761.13 of VTI and $165,681.42 of VXUS to move toward the growth model. The TSM loss offsets most of the other gains, so realized net gain is $15,881.50 against the $30,000.00 budget.\n\nSeveral lots stay in place:\n- **HD:** Both lots are held at the client's request, though HD is still flagged as a concentration at 16% of the portfolio.\n- **QQQ (2026-06-12):** Held because the gain is short-term.\n- **MCBCX:** Two lots are held under deferred sales charges until 2027-08-20 and 2027-10-02.\n- **QQQ (2022-12-03):** Held because its $31,539.34 gain would exceed the budget.\n\nBefore approving, request cost basis for the XOM lot acquired 2014-04-22 ($70,100.80), which is held only because basis was not reported. After the trades, cash of $37,452.13 covers the $15,000.00 cash need, and weights move to 58% US equity, 22% international equity, 15% fixed income and 5% cash, against targets of 60%, 25%, 10% and 5%.",
+            "summary": "The proposal sells five long-term lots for $280,541.96 in proceeds: two TSM lots (one at a $31,115.26 loss), XOM acquired 2025-01-14, MCBCX acquired 2025-01-05, and QQQ acquired 2021-05-26. It then buys $96,761.13 of VTI and $165,681.42 of VXUS to move toward the growth model. The TSM loss offsets most of the other gains, so realized net gain is $15,881.50 against the $30,000.00 budget.\n\nSeveral lots stay in place:\n- HD: Both lots are held at the client's request, though HD is still flagged as a concentration at 16% of the portfolio.\n- QQQ (2026-06-12): Held because the gain is short-term.\n- MCBCX: Two lots are held under deferred sales charges until 2027-08-20 and 2027-10-02.\n- QQQ (2022-12-03): Held because its $31,539.34 gain would exceed the budget.\n\nBefore approving, request cost basis for the XOM lot acquired 2014-04-22 ($70,100.80), which is held only because basis was not reported. After the trades, cash of $37,452.13 covers the $15,000.00 cash need, and weights move to 58% US equity, 22% international equity, 15% fixed income and 5% cash, against targets of 60%, 25%, 10% and 5%.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "REV TRUST",
@@ -13524,7 +13524,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0028,
           "cost_usd": 0.11031,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -13733,7 +13733,7 @@
               ],
               "cash_need": 15000
             },
-            "summary": "**Cover note: Thomas Dunn, growth model transition (draft for advisor)**\n\nThe proposal sells five long-term lots: TSM (2022-12-03 and 2019-05-19), XOM (2025-01-14), MCBCX (2025-01-05), and QQQ (2021-05-26). These raise $280,541.96 in proceeds, which fund $96,761.13 of VTI and $165,681.42 of VXUS. Realized net gain is $15,881.50 against the $30,000.00 gain budget, because the $31,115.26 loss on the 2022 TSM lot offsets gains on the other four lots. The plan keeps several lots:\n- both HD lots, at the client's request\n- the 2026-06-12 QQQ lot, to avoid a short-term gain\n- two MCBCX lots, whose deferred sales charges run until 2027-08-20 and 2027-10-02\n- the 2022-12-03 QQQ lot, whose $31,539.34 gain alone exceeds the budget\n\nBefore approving, request cost basis for the 2014-04-22 XOM lot (616 shares, $70,100.80), which has none reported. Also note the concentration flag on HD at 16% of the portfolio. After trades, weights would be 58% US equity, 22% international equity, 15% fixed income, and 5% cash, against targets of 60%, 25%, 10%, and 5%. Cash of $37,452.13 covers the $15,000.00 cash need.",
+            "summary": "The proposal sells five long-term lots: TSM (2022-12-03 and 2019-05-19), XOM (2025-01-14), MCBCX (2025-01-05), and QQQ (2021-05-26). These raise $280,541.96 in proceeds, which fund $96,761.13 of VTI and $165,681.42 of VXUS. Realized net gain is $15,881.50 against the $30,000.00 gain budget, because the $31,115.26 loss on the 2022 TSM lot offsets gains on the other four lots. The plan keeps several lots:\n- both HD lots, at the client's request\n- the 2026-06-12 QQQ lot, to avoid a short-term gain\n- two MCBCX lots, whose deferred sales charges run until 2027-08-20 and 2027-10-02\n- the 2022-12-03 QQQ lot, whose $31,539.34 gain alone exceeds the budget\n\nBefore approving, request cost basis for the 2014-04-22 XOM lot (616 shares, $70,100.80), which has none reported. Also note the concentration flag on HD at 16% of the portfolio. After trades, weights would be 58% US equity, 22% international equity, 15% fixed income, and 5% cash, against targets of 60%, 25%, 10%, and 5%. Cash of $37,452.13 covers the $15,000.00 cash need.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "Trust - Revocable",
@@ -13897,7 +13897,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0022,
           "cost_usd": 0.09,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -14143,7 +14143,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "**Cover note for Nancy Keane (draft for advisor review)**\n\nThis proposal moves Nancy's taxable account to the moderate model by selling QQQ, TSM, the 64990QAB3 bond, older MUB lots, and one MIVCX lot. Proceeds of $173,368.24 fund purchases of VTI ($24,697.40), BND ($100,433.70), and a Treasury ladder ($33,477.90). That shifts weights from 49% US equity, 32% international, 18% fixed income, and 1% cash to 40%, 16%, 39%, and 5%, against a 40/15/40/5 target. Losses on the short-term QQQ lot, TSM, and the bond offset most of the gains, so realized net gain is $7,127.14 against the $20,000.00 budget.\n\nThe proposal keeps several positions:\n- **JNJ:** Nancy asked to keep it.\n- **VXUS:** It is already in the model and transfers in kind.\n- **One MUB lot:** Selling it would realize a short-term gain.\n- **Remaining HVGCX and MIVCX lots:** Deferred sales charges apply until dates between 2027-04-02 and 2027-09-28.\n\nBefore approving, request JPM's cost basis, which was not reported. JPM is flagged as a 15% concentration and is held only because the basis is missing.",
+            "summary": "This proposal moves Nancy's taxable account to the moderate model by selling QQQ, TSM, the 64990QAB3 bond, older MUB lots, and one MIVCX lot. Proceeds of $173,368.24 fund purchases of VTI ($24,697.40), BND ($100,433.70), and a Treasury ladder ($33,477.90). That shifts weights from 49% US equity, 32% international, 18% fixed income, and 1% cash to 40%, 16%, 39%, and 5%, against a 40/15/40/5 target. Losses on the short-term QQQ lot, TSM, and the bond offset most of the gains, so realized net gain is $7,127.14 against the $20,000.00 budget.\n\nThe proposal keeps several positions:\n- JNJ: Nancy asked to keep it.\n- VXUS: It is already in the model and transfers in kind.\n- One MUB lot: Selling it would realize a short-term gain.\n- Remaining HVGCX and MIVCX lots: Deferred sales charges apply until dates between 2027-04-02 and 2027-09-28.\n\nBefore approving, request JPM's cost basis, which was not reported. JPM is flagged as a 15% concentration and is held only because the basis is missing.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -14423,7 +14423,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0031,
+          "latency_s": 0.0023,
           "cost_usd": 0.08943,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -14669,7 +14669,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "This draft for Nancy Keane sells both QQQ lots, the TSM lot, the 64990QAB3 bond, the two older MUB lots, and the 2019 MIVCX lot. The $173,368.24 in proceeds buys VTI ($24,697.40), BND ($100,433.70), and a Treasury ladder ($33,477.90), bringing the account to roughly 40% US equity, 16% international, 39% fixed income, and 5% cash against the moderate model's 40/15/40/5. Losses on the short-term QQQ lot, TSM, and the bond offset most of the gains, so the realized net gain is $7,127.14, well under the $20,000.00 budget.\n\nThe proposal keeps several positions:\n- **JNJ**, because the client asked to keep it.\n- **VXUS**, which is already in the model and transfers in kind.\n- **The 2025-12-19 MUB lot**, to avoid a short-term gain.\n- **The HVGCX lots and the 2026 MIVCX lots**, which carry deferred sales charges ending between 2027-04-02 and 2027-09-28.\n- **JPM**, which is held only because its cost basis was not reported.\n\nBefore approving, please request the JPM cost basis, since that position is 15% of the account and is flagged as a concentration.",
+            "summary": "This draft for Nancy Keane sells both QQQ lots, the TSM lot, the 64990QAB3 bond, the two older MUB lots, and the 2019 MIVCX lot. The $173,368.24 in proceeds buys VTI ($24,697.40), BND ($100,433.70), and a Treasury ladder ($33,477.90), bringing the account to roughly 40% US equity, 16% international, 39% fixed income, and 5% cash against the moderate model's 40/15/40/5. Losses on the short-term QQQ lot, TSM, and the bond offset most of the gains, so the realized net gain is $7,127.14, well under the $20,000.00 budget.\n\nThe proposal keeps several positions:\n- JNJ, because the client asked to keep it.\n- VXUS, which is already in the model and transfers in kind.\n- The 2025-12-19 MUB lot, to avoid a short-term gain.\n- The HVGCX lots and the 2026 MIVCX lots, which carry deferred sales charges ending between 2027-04-02 and 2027-09-28.\n- JPM, which is held only because its cost basis was not reported.\n\nBefore approving, please request the JPM cost basis, since that position is 15% of the account and is flagged as a concentration.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -14949,7 +14949,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.004,
           "cost_usd": 0.10925,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -15482,7 +15482,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.002,
+          "latency_s": 0.0028,
           "cost_usd": 0.09766,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -16058,7 +16058,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0032,
+          "latency_s": 0.0025,
           "cost_usd": 0.09073,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -16634,7 +16634,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.002,
+          "latency_s": 0.0043,
           "cost_usd": 0.09402,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -16887,7 +16887,7 @@
               "holds": [],
               "cash_need": 0
             },
-            "summary": "**Cover note: Daniel Rojas, conservative model transition (draft for advisor)**\n\nThe proposal sells ten taxable lots across ATFAX, XOM, JNJ, AAPL, QQQ, and T, pairing loss lots (including the two ATFAX lots, the 2026-10-19 XOM lot, and the 2015-05-09 JNJ lot) with gain lots to fund the move into the conservative model. Proceeds of $136,726.76 go to VXUS ($23,831.82), BND ($51,986.57), and a Treasury ladder ($51,986.58), leaving $17,470.62 in cash. The BND lots stay because they are already in the model and transfer in kind, the recent PG and T lots stay to avoid short-term gains, and MCBCX stays until its deferred sales charge ends on 2027-09-23. The JNJ lot acquired 2021-10-08 and the KO lot stay because their cost basis was not reported, so you need to request basis for both before any sale. Realized net gain is $15,266.13, well within the $40,000.00 gain budget. After these trades the portfolio moves toward the target but still sits above the 25% US equity target and below the 10% international and 60% fixed income targets, and JNJ remains flagged for concentration.",
+            "summary": "The proposal sells ten taxable lots across ATFAX, XOM, JNJ, AAPL, QQQ, and T, pairing loss lots (including the two ATFAX lots, the 2026-10-19 XOM lot, and the 2015-05-09 JNJ lot) with gain lots to fund the move into the conservative model. Proceeds of $136,726.76 go to VXUS ($23,831.82), BND ($51,986.57), and a Treasury ladder ($51,986.58), leaving $17,470.62 in cash. The BND lots stay because they are already in the model and transfer in kind, the recent PG and T lots stay to avoid short-term gains, and MCBCX stays until its deferred sales charge ends on 2027-09-23. The JNJ lot acquired 2021-10-08 and the KO lot stay because their cost basis was not reported, so you need to request basis for both before any sale. Realized net gain is $15,266.13, well within the $40,000.00 gain budget. After these trades the portfolio moves toward the target but still sits above the 25% US equity target and below the 10% international and 60% fixed income targets, and JNJ remains flagged for concentration.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -17217,7 +17217,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0019,
+          "latency_s": 0.0026,
           "cost_usd": 0.08683,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -17749,7 +17749,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0033,
+          "latency_s": 0.0024,
           "cost_usd": 0.08511,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -18281,7 +18281,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0089,
+          "latency_s": 0.0044,
           "cost_usd": 0.09777,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -18820,7 +18820,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0017,
           "cost_usd": 0.0801,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -19260,7 +19260,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0021,
+          "latency_s": 0.0016,
           "cost_usd": 0.08651,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -19492,7 +19492,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "**Cover note: Paul Lindqvist, transition to growth model (draft for advisor)**\n\nThe proposal sells all lots of JPM, NVDA, KO, INTC, MUB and ATFAX for $486,228.21 in proceeds and buys VTI ($201,766.86), VXUS ($187,351.57) and BND ($74,940.63), leaving $37,470.30 in cash. This brings the account to the growth target of 60% US equity, 25% international equity, 10% fixed income and 5% cash, up from 0% international equity today. HD stays because the client asked to keep it, and HVGCX stays because it carries a deferred sales charge until 2027-02-23. The account is not taxable, so no gain budget applies and the proposal shows a realized net gain of $0.00. Cost basis is present for every lot, so nothing needs to be requested before approval. Please review the concentration flag on HD, which remains a large single-stock position because of the client's hold request.",
+            "summary": "The proposal sells all lots of JPM, NVDA, KO, INTC, MUB and ATFAX for $486,228.21 in proceeds and buys VTI ($201,766.86), VXUS ($187,351.57) and BND ($74,940.63), leaving $37,470.30 in cash. This brings the account to the growth target of 60% US equity, 25% international equity, 10% fixed income and 5% cash, up from 0% international equity today. HD stays because the client asked to keep it, and HVGCX stays because it carries a deferred sales charge until 2027-02-23. The account is not taxable, so no gain budget applies and the proposal shows a realized net gain of $0.00. Cost basis is present for every lot, so nothing needs to be requested before approval. Please review the concentration flag on HD, which remains a large single-stock position because of the client's hold request.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "TRAD IRA",
@@ -19700,7 +19700,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0028,
           "cost_usd": 0.08915,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -20147,7 +20147,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0016,
           "cost_usd": 0.09154,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -20360,7 +20360,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "**Cover note: Janet Sato, conservative model transition (draft for advisor)**\n\nThe proposal sells one ATFAX lot (898 shares acquired 2018-11-24, worth $9,806.16), realizing a long-term gain of $4,143.98 against the $5,000.00 gain budget. Everything else stays:\n- **MSFT:** Both lots stay because Janet asked to keep them.\n- **BND and VXUS:** These stay because they are already in the model and transfer in kind.\n- **ATFAX lot acquired 2026-04-07:** This stays because its gain would be short-term.\n- **Remaining ATFAX, PG, AGG and NVO lots:** These stay because selling them would exceed the gain budget.\n\nBecause the sold ATFAX lot counts as fixed income and the proposal contains no buy orders, the proceeds go to cash ($25,313.07 after the sale). Fixed income therefore drops from 27% to 25% against a 60% target. US equity stays at 46% against 25%, and international at 25% against 10%. Concentration flags remain on PG at 30% and MSFT at 16%.\n\nBefore approving, please reconcile the gain budget: the proposal lists $5,000.00, but the constraints used show the gain budget as null.",
+            "summary": "The proposal sells one ATFAX lot (898 shares acquired 2018-11-24, worth $9,806.16), realizing a long-term gain of $4,143.98 against the $5,000.00 gain budget. Everything else stays:\n- MSFT: Both lots stay because Janet asked to keep them.\n- BND and VXUS: These stay because they are already in the model and transfer in kind.\n- ATFAX lot acquired 2026-04-07: This stays because its gain would be short-term.\n- Remaining ATFAX, PG, AGG and NVO lots: These stay because selling them would exceed the gain budget.\n\nBecause the sold ATFAX lot counts as fixed income and the proposal contains no buy orders, the proceeds go to cash ($25,313.07 after the sale). Fixed income therefore drops from 27% to 25% against a 60% target. US equity stays at 46% against 25%, and international at 25% against 10%. Concentration flags remain on PG at 30% and MSFT at 16%.\n\nBefore approving, please reconcile the gain budget: the proposal lists $5,000.00, but the constraints used show the gain budget as null.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "Revocable Trust",
@@ -20551,7 +20551,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0021,
+          "latency_s": 0.0017,
           "cost_usd": 0.08308,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -20764,7 +20764,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "This draft for Janet Sato sells one lot: 898 shares of ATFAX acquired 2018-11-24, worth $9,806.16. That is a long-term position outside the conservative model. It realizes a net gain of $4,143.98 against the $5,000.00 gain budget, though the constraints record shows the gain budget as null, so please confirm the $5,000.00 figure before approving. Everything else stays:\n\n* **Client holds:** Both MSFT lots stay at the client's request.\n* **Already in the model:** BND and VXUS are model holdings and transfer in kind.\n* **Short-term gain:** The ATFAX lot acquired 2026-04-07 would realize a short-term gain.\n* **Over the gain budget:** The remaining ATFAX, PG, AGG and NVO lots would push gains past the budget.\n\nThe proposal contains no buy orders, so the $9,806.16 in proceeds stays in cash ($25,313.07 after). That moves cash from 2% to 3% against a 5% target and fixed income from 27% to 25% against a 60% target. US equity stays at 46% against a 25% target. Please also review the concentration flags on MSFT (16% of the account) and PG (30%) before discussing this with the client, since the portfolio remains well off the conservative model after this step.",
+            "summary": "This draft for Janet Sato sells one lot: 898 shares of ATFAX acquired 2018-11-24, worth $9,806.16. That is a long-term position outside the conservative model. It realizes a net gain of $4,143.98 against the $5,000.00 gain budget, though the constraints record shows the gain budget as null, so please confirm the $5,000.00 figure before approving. Everything else stays:\n\n* Client holds: Both MSFT lots stay at the client's request.\n* Already in the model: BND and VXUS are model holdings and transfer in kind.\n* Short-term gain: The ATFAX lot acquired 2026-04-07 would realize a short-term gain.\n* Over the gain budget: The remaining ATFAX, PG, AGG and NVO lots would push gains past the budget.\n\nThe proposal contains no buy orders, so the $9,806.16 in proceeds stays in cash ($25,313.07 after). That moves cash from 2% to 3% against a 5% target and fixed income from 27% to 25% against a 60% target. US equity stays at 46% against a 25% target. Please also review the concentration flags on MSFT (16% of the account) and PG (30%) before discussing this with the client, since the portfolio remains well off the conservative model after this step.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "REV TRUST",
@@ -20955,7 +20955,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0028,
           "cost_usd": 0.0899,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -21168,7 +21168,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "The proposal for Janet Sato sells one lot of ATFAX (898 shares acquired 2018-11-24, worth $9,806.16), because it is a long-term lot whose gain fits within the budget. It realizes a net gain of $4,143.98 against the $5,000.00 gain budget. Everything else stays:\n\n- **MSFT:** The client asked to keep it.\n- **BND and VXUS:** They are already in the model and transfer in kind.\n- **ATFAX lot acquired 2026-04-07:** It would be a short-term gain.\n- **Remaining ATFAX, PG, AGG and NVO lots:** Selling them would exceed the gain budget.\n\nThe proposal places no buy orders, so the proceeds stay in cash. Cash ends at $25,313.07, and the allocation barely moves. US equity stays at 46% against a 25% target, and fixed income falls from 27% to 25% against a 60% target. The proposal flags concentration in PG at 30% and MSFT at 16% of the portfolio. Before approving, confirm the gain budget: the proposal uses $5,000.00, but the constraints record shows no gain budget set.",
+            "summary": "The proposal for Janet Sato sells one lot of ATFAX (898 shares acquired 2018-11-24, worth $9,806.16), because it is a long-term lot whose gain fits within the budget. It realizes a net gain of $4,143.98 against the $5,000.00 gain budget. Everything else stays:\n\n- MSFT: The client asked to keep it.\n- BND and VXUS: They are already in the model and transfer in kind.\n- ATFAX lot acquired 2026-04-07: It would be a short-term gain.\n- Remaining ATFAX, PG, AGG and NVO lots: Selling them would exceed the gain budget.\n\nThe proposal places no buy orders, so the proceeds stay in cash. Cash ends at $25,313.07, and the allocation barely moves. US equity stays at 46% against a 25% target, and fixed income falls from 27% to 25% against a 60% target. The proposal flags concentration in PG at 30% and MSFT at 16% of the portfolio. Before approving, confirm the gain budget: the proposal uses $5,000.00, but the constraints record shows no gain budget set.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "Trust - Revocable",
@@ -21366,7 +21366,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0019,
+          "latency_s": 0.0024,
           "cost_usd": 0.08259,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -21839,7 +21839,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0032,
+          "latency_s": 0.0024,
           "cost_usd": 0.08175,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -22312,7 +22312,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0019,
+          "latency_s": 0.0042,
           "cost_usd": 0.09268,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -22792,7 +22792,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0023,
           "cost_usd": 0.09904,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -23065,7 +23065,7 @@
               "holds": [],
               "cash_need": 0
             },
-            "summary": "**Ruth Moreau: moderate-model transition, taxable account (draft for advisor)**\n\nThe proposal sells twelve lots across NVDA, ATFAX, VEA, PG, XOM, INTC and T for $440,483.73 in proceeds. It harvests every available loss, including the short-term losses on ATFAX and PG, to offset long-term gains on the appreciated NVDA, VEA, XOM, INTC and T lots. The proceeds buy VTI ($81,461.22), VXUS ($112,411.58), BND ($162,321.94) and a Treasury ladder ($54,107.32), which brings the account to the 40% US equity, 15% international, 40% fixed income and 5% cash target, with $37,470.54 in cash afterward.\n\nSeven lots stay:\n- **Short-term gains:** the MSFT lot bought 2026-04-10 and the INTC lot bought 2026-09-01.\n- **Deferred sales charge:** the MCBCX loss lot carries a charge until 2027-01-07.\n- **Over the gain budget:** the older MCBCX, XOM and INTC lots would push gains past the limit.\n\nRealized net gain is $35,146.83 against the $40,000.00 budget. MSFT is flagged as a concentration, and the 209-share MSFT lot acquired 2026-10-06 has no reported cost basis. Request that basis from the client before approving, since that lot can't be evaluated for sale until it arrives.",
+            "summary": "The proposal sells twelve lots across NVDA, ATFAX, VEA, PG, XOM, INTC and T for $440,483.73 in proceeds. It harvests every available loss, including the short-term losses on ATFAX and PG, to offset long-term gains on the appreciated NVDA, VEA, XOM, INTC and T lots. The proceeds buy VTI ($81,461.22), VXUS ($112,411.58), BND ($162,321.94) and a Treasury ladder ($54,107.32), which brings the account to the 40% US equity, 15% international, 40% fixed income and 5% cash target, with $37,470.54 in cash afterward.\n\nSeven lots stay:\n- Short-term gains: the MSFT lot bought 2026-04-10 and the INTC lot bought 2026-09-01.\n- Deferred sales charge: the MCBCX loss lot carries a charge until 2027-01-07.\n- Over the gain budget: the older MCBCX, XOM and INTC lots would push gains past the limit.\n\nRealized net gain is $35,146.83 against the $40,000.00 budget. MSFT is flagged as a concentration, and the 209-share MSFT lot acquired 2026-10-06 has no reported cost basis. Request that basis from the client before approving, since that lot can't be evaluated for sale until it arrives.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -23363,7 +23363,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.003,
+          "latency_s": 0.0031,
           "cost_usd": 0.09716,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -23636,7 +23636,7 @@
               "holds": [],
               "cash_need": 0
             },
-            "summary": "**Ruth Moreau: transition to moderate model (draft for advisor)**\n\nThe proposal sells twelve lots across NVDA, ATFAX, VEA, PG, XOM, INTC, and T for $440,483.73 in proceeds, pairing losses on five lots against long-term gains to move the account to the moderate target of 40% US equity, 15% international equity, 40% fixed income, and 5% cash. Proceeds buy VTI ($81,461.22), VXUS ($112,411.58), BND ($162,321.94), and a Treasury ladder ($54,107.32), leaving $37,470.54 in cash. Realized net gain is $35,146.83 against the $40,000.00 budget. It keeps two short-term gain lots (MSFT acquired 2026-04-10 and INTC acquired 2026-09-01), the MCBCX lot acquired 2026-01-07 until its deferred sales charge ends 2027-01-07, and the MCBCX 2014, XOM 2017, and INTC 2017 lots because selling them would exceed the gain budget. Before approving, request cost basis for the 209-share MSFT lot acquired 2026-10-06, which has none reported. MSFT is also flagged as a concentration at 17% of the account.",
+            "summary": "The proposal sells twelve lots across NVDA, ATFAX, VEA, PG, XOM, INTC, and T for $440,483.73 in proceeds, pairing losses on five lots against long-term gains to move the account to the moderate target of 40% US equity, 15% international equity, 40% fixed income, and 5% cash. Proceeds buy VTI ($81,461.22), VXUS ($112,411.58), BND ($162,321.94), and a Treasury ladder ($54,107.32), leaving $37,470.54 in cash. Realized net gain is $35,146.83 against the $40,000.00 budget. It keeps two short-term gain lots (MSFT acquired 2026-04-10 and INTC acquired 2026-09-01), the MCBCX lot acquired 2026-01-07 until its deferred sales charge ends 2027-01-07, and the MCBCX 2014, XOM 2017, and INTC 2017 lots because selling them would exceed the gain budget. Before approving, request cost basis for the 209-share MSFT lot acquired 2026-10-06, which has none reported. MSFT is also flagged as a concentration at 17% of the account.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -23934,7 +23934,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0019,
+          "latency_s": 0.004,
           "cost_usd": 0.09643,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -24512,7 +24512,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0018,
           "cost_usd": 0.07806,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -24911,7 +24911,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0022,
+          "latency_s": 0.0019,
           "cost_usd": 0.07989,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -25310,7 +25310,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0029,
           "cost_usd": 0.09717,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -25529,7 +25529,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "This draft for Steven Tremblay's growth-model transition sells all four lots of MCBCX and INTC. That generates $124,398.98 in proceeds and buys $82,939.15 of VTI for US equity and $23,740.75 of VXUS for international equity. The realized net gain is $24,553.01 against the $25,000.00 budget, with the INTC lot from 2018-02-10 contributing a $291.78 loss. Several positions stay:\n\n- **KO, INTC and VEA lots:** carry short-term gains.\n- **BND:** already in the model and transfers in kind.\n- **Older KO lot (2017-11-28):** would push the gain over budget.\n- **All T lots:** the client asked to keep them.\n\nAfter the trades, the account is 53% US equity, 23% international, 18% fixed income and 5% cash, against targets of 60%, 25%, 10% and 5%. Before approving, please review the concentration flag on T, which remains 19% of the account under the client's hold instruction.",
+            "summary": "This draft for Steven Tremblay's growth-model transition sells all four lots of MCBCX and INTC. That generates $124,398.98 in proceeds and buys $82,939.15 of VTI for US equity and $23,740.75 of VXUS for international equity. The realized net gain is $24,553.01 against the $25,000.00 budget, with the INTC lot from 2018-02-10 contributing a $291.78 loss. Several positions stay:\n\n- KO, INTC and VEA lots: carry short-term gains.\n- BND: already in the model and transfers in kind.\n- Older KO lot (2017-11-28): would push the gain over budget.\n- All T lots: the client asked to keep them.\n\nAfter the trades, the account is 53% US equity, 23% international, 18% fixed income and 5% cash, against targets of 60%, 25%, 10% and 5%. Before approving, please review the concentration flag on T, which remains 19% of the account under the client's hold instruction.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "Joint WROS",
@@ -25716,7 +25716,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0023,
           "cost_usd": 0.08757,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -26207,7 +26207,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.002,
+          "latency_s": 0.0025,
           "cost_usd": 0.08891,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -26698,7 +26698,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0039,
           "cost_usd": 0.1009,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -26921,7 +26921,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "**Cover note: Diane Garza, moderate model transition (draft for advisor)**\n\nThe proposal sells every lot of JPM, KO, NVO, XOM, VEA, HVGAX and the 64990QAB3 bond for $472,538.75 in proceeds. These are reinvested as $202,948.67 to VTI, $92,441.20 to VXUS, $126,440.18 to BND and $42,146.73 to a Treasury ladder, moving the account from 61% US equity, 16% international, 20% fixed income and 4% cash to the moderate target of 40%, 15%, 40% and 5%. MSFT stays because the client asked to keep it, and MCBCX stays because selling it would trigger a deferred sales charge until 2027-09-17. The account is marked non-taxable, so the proposal reports a realized net gain of $0.00 and sets no gain budget, even though the inputs listed a $20,000.00 budget. Please confirm the account's tax status before approving, since that budget would apply if the account is actually taxable. NVO has no cost basis on file; this does not affect the trades in a non-taxable account, but you may want to request it from the prior custodian for the record, and it is required if the account turns out to be taxable.",
+            "summary": "The proposal sells every lot of JPM, KO, NVO, XOM, VEA, HVGAX and the 64990QAB3 bond for $472,538.75 in proceeds. These are reinvested as $202,948.67 to VTI, $92,441.20 to VXUS, $126,440.18 to BND and $42,146.73 to a Treasury ladder, moving the account from 61% US equity, 16% international, 20% fixed income and 4% cash to the moderate target of 40%, 15%, 40% and 5%. MSFT stays because the client asked to keep it, and MCBCX stays because selling it would trigger a deferred sales charge until 2027-09-17. The account is marked non-taxable, so the proposal reports a realized net gain of $0.00 and sets no gain budget, even though the inputs listed a $20,000.00 budget. Please confirm the account's tax status before approving, since that budget would apply if the account is actually taxable. NVO has no cost basis on file; this does not affect the trades in a non-taxable account, but you may want to request it from the prior custodian for the record, and it is required if the account turns out to be taxable.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -27196,7 +27196,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0012,
+          "latency_s": 0.0016,
           "cost_usd": 0.09916,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -27394,7 +27394,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "**Cover note: Kevin Nakamura, growth model (taxable)**\n\nThis draft sells all three XOM lots, the 2016 MSFT lot, the 2022 VEA lot, and the 2015 MCBCX lot, raising $267,015.52. Of that, $229,881.30 buys VTI for the US equity sleeve and $44,968.55 is left in cash. The losses on the XOM and MCBCX lots offset the gains on the other sales, for a net realized loss of $11,044.87, well inside the $25,000.00 gain budget. Several positions stay put: TSM because the client asked to keep it, the 2026-04-17 MCBCX lot because of a deferred sales charge until 2027-04-17, and the remaining MSFT, VEA, and ATFAX lots because selling them would go over the gain budget. Before approving, please request cost basis for TSM, which has no gain figure on file and is flagged as a concentration at 16% of the portfolio. Even after these trades, US equity sits at 35% against a 60% target and fixed income at 26% against 10%, so this is only a partial move toward the model.",
+            "summary": "This draft sells all three XOM lots, the 2016 MSFT lot, the 2022 VEA lot, and the 2015 MCBCX lot, raising $267,015.52. Of that, $229,881.30 buys VTI for the US equity sleeve and $44,968.55 is left in cash. The losses on the XOM and MCBCX lots offset the gains on the other sales, for a net realized loss of $11,044.87, well inside the $25,000.00 gain budget. Several positions stay put: TSM because the client asked to keep it, the 2026-04-17 MCBCX lot because of a deferred sales charge until 2027-04-17, and the remaining MSFT, VEA, and ATFAX lots because selling them would go over the gain budget. Before approving, please request cost basis for TSM, which has no gain figure on file and is flagged as a concentration at 16% of the portfolio. Even after these trades, US equity sits at 35% against a 60% target and fixed income at 26% against 10%, so this is only a partial move toward the model.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "Joint Tenants WROS",
@@ -27562,7 +27562,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0018,
           "cost_usd": 0.08812,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -27760,7 +27760,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "**Kevin Nakamura: growth transition, draft for advisor review**\n\nThe proposal sells all three XOM lots, the 2015-04-18 MCBCX lot, the 2022-02-21 VEA lot, and the 2016-07-13 MSFT lot for $267,015.52 in proceeds, and puts $229,881.30 into VTI for the US equity sleeve. Those sales realize a net gain of -$11,044.87, which is well under the $25,000.00 gain budget because the losses on XOM and MCBCX offset the gains on the other lots. It keeps the 2026-04-17 MCBCX lot until its deferred sales charge ends on 2027-04-17, and it keeps the remaining MSFT, VEA, and ATFAX lots because selling any of them would exceed the gain budget. TSM stays because the client asked to keep it, but its cost basis is missing (gain shows null) and it is flagged for concentration at 16% of the portfolio, so request the basis before approving. After the trades the portfolio still sits well off the growth target: US equity reaches 35% against 60%, and fixed income stays at 26% against 10%, with cash at the 5% target.",
+            "summary": "The proposal sells all three XOM lots, the 2015-04-18 MCBCX lot, the 2022-02-21 VEA lot, and the 2016-07-13 MSFT lot for $267,015.52 in proceeds, and puts $229,881.30 into VTI for the US equity sleeve. Those sales realize a net gain of -$11,044.87, which is well under the $25,000.00 gain budget because the losses on XOM and MCBCX offset the gains on the other lots. It keeps the 2026-04-17 MCBCX lot until its deferred sales charge ends on 2027-04-17, and it keeps the remaining MSFT, VEA, and ATFAX lots because selling any of them would exceed the gain budget. TSM stays because the client asked to keep it, but its cost basis is missing (gain shows null) and it is flagged for concentration at 16% of the portfolio, so request the basis before approving. After the trades the portfolio still sits well off the growth target: US equity reaches 35% against 60%, and fixed income stays at 26% against 10%, with cash at the 5% target.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "JTWROS",
@@ -27928,7 +27928,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0012,
+          "latency_s": 0.0028,
           "cost_usd": 0.08629,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -28126,7 +28126,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "**Cover note: Kevin Nakamura, growth model transition (draft for advisor)**\n\nThe proposal sells six lots for $267,015.52 in proceeds: all three XOM lots, the 2015 MCBCX lot, the 2022 VEA lot, and the 2016 MSFT lot. Losses on two XOM lots (-$5,818.52 long-term and -$18,048.75 short-term) and the MCBCX lot (-$15,698.89) more than offset gains on the other XOM lot ($19,286.62), MSFT ($6,016.97), and VEA ($3,217.70). That produces a realized net gain of -$11,044.87, a net loss well inside the $25,000.00 gain budget. Proceeds fund a $229,881.30 purchase of VTI for the US equity sleeve and leave $44,968.55 in cash, bringing cash to its 5% target.\n\nThese positions stay:\n- **TSM:** the client asked to keep it.\n- **2026 MCBCX lot:** a deferred sales charge applies until 2027-04-17.\n- **Remaining MSFT, VEA, and ATFAX lots:** each would exceed the gain budget on its own.\n\nEven after the trades, US equity sits at 35% against a 60% target, and international equity (34%) and fixed income (26%) remain above their 25% and 10% targets.\n\nBefore approving, request cost basis for TSM. Its gain shows as null, and it is flagged as a concentration at 16% of the portfolio.",
+            "summary": "The proposal sells six lots for $267,015.52 in proceeds: all three XOM lots, the 2015 MCBCX lot, the 2022 VEA lot, and the 2016 MSFT lot. Losses on two XOM lots (-$5,818.52 long-term and -$18,048.75 short-term) and the MCBCX lot (-$15,698.89) more than offset gains on the other XOM lot ($19,286.62), MSFT ($6,016.97), and VEA ($3,217.70). That produces a realized net gain of -$11,044.87, a net loss well inside the $25,000.00 gain budget. Proceeds fund a $229,881.30 purchase of VTI for the US equity sleeve and leave $44,968.55 in cash, bringing cash to its 5% target.\n\nThese positions stay:\n- TSM: the client asked to keep it.\n- 2026 MCBCX lot: a deferred sales charge applies until 2027-04-17.\n- Remaining MSFT, VEA, and ATFAX lots: each would exceed the gain budget on its own.\n\nEven after the trades, US equity sits at 35% against a 60% target, and international equity (34%) and fixed income (26%) remain above their 25% and 10% targets.\n\nBefore approving, request cost basis for TSM. Its gain shows as null, and it is flagged as a concentration at 16% of the portfolio.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "Joint WROS",
@@ -28301,7 +28301,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0019,
+          "latency_s": 0.0024,
           "cost_usd": 0.08075,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -28800,7 +28800,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0019,
+          "latency_s": 0.0025,
           "cost_usd": 0.0864,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -29016,7 +29016,7 @@
               "holds": [],
               "cash_need": 0
             },
-            "summary": "The proposal sells the INTC lot at a $11,828.41 short-term loss, the 2024 ATFAX lot, the HVGCX lot, and all three XOM lots. Together these raise $240,436.44 in proceeds, which fund purchases of $50,665.69 in VTI, $86,934.78 in BND, and $86,934.79 in a Treasury ladder, leaving $23,988.45 in cash.\n\nSeveral positions stay in place:\n- **VXUS and VTI lots** are already in the conservative model and transfer in kind.\n- **The NVO lot** is kept to avoid a short-term gain.\n- **The 2017 ATFAX lot and the VEA lot** stay because selling them would exceed the gain budget.\n\nNet realized gain is $19,616.55 against the $25,000.00 budget, with the INTC loss offsetting part of the long-term gains. After the trades, fixed income rises to 42% against a 60% target and US equity falls to 20% against a 25% target. International equity stays at 34% against a 10% target because the over-budget lots are held.\n\nThe proposal has no flags, so nothing needs to be resolved before approval.",
+            "summary": "The proposal sells the INTC lot at a $11,828.41 short-term loss, the 2024 ATFAX lot, the HVGCX lot, and all three XOM lots. Together these raise $240,436.44 in proceeds, which fund purchases of $50,665.69 in VTI, $86,934.78 in BND, and $86,934.79 in a Treasury ladder, leaving $23,988.45 in cash.\n\nSeveral positions stay in place:\n- VXUS and VTI lots are already in the conservative model and transfer in kind.\n- The NVO lot is kept to avoid a short-term gain.\n- The 2017 ATFAX lot and the VEA lot stay because selling them would exceed the gain budget.\n\nNet realized gain is $19,616.55 against the $25,000.00 budget, with the INTC loss offsetting part of the long-term gains. After the trades, fixed income rises to 42% against a 60% target and US equity falls to 20% against a 25% target. International equity stays at 34% against a 10% target because the over-budget lots are held.\n\nThe proposal has no flags, so nothing needs to be resolved before approval.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -29299,7 +29299,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0019,
+          "latency_s": 0.0042,
           "cost_usd": 0.09243,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -29515,7 +29515,7 @@
               "holds": [],
               "cash_need": 0
             },
-            "summary": "**Cover note: Maria Alvarez, transition to the conservative model (taxable account), draft for advisor review**\n\nThe proposal sells the short-term INTC lot at a $11,828.41 loss to offset gains, plus long-term lots of ATFAX (2024 lot), HVGCX and three XOM lots, for total proceeds of $240,436.44. It keeps the VXUS and VTI lots because they are already in the model and transfer in kind, and keeps NVO because selling it would realize a short-term gain. The older ATFAX lot (2017) and the VEA lot also stay because selling them would exceed the gain budget. Realized net gain is $19,616.55 against the $25,000.00 budget. Proceeds fund purchases of $50,665.69 in VTI, $86,934.78 in BND and $86,934.79 in a Treasury ladder, leaving $23,988.45 in cash. Because of these holds, international equity stays at 34% against a 10% target and fixed income reaches 42% against a 60% target. The proposal raises no flags, so no missing cost basis or other items need to be resolved before approval.",
+            "summary": "The proposal sells the short-term INTC lot at a $11,828.41 loss to offset gains, plus long-term lots of ATFAX (2024 lot), HVGCX and three XOM lots, for total proceeds of $240,436.44. It keeps the VXUS and VTI lots because they are already in the model and transfer in kind, and keeps NVO because selling it would realize a short-term gain. The older ATFAX lot (2017) and the VEA lot also stay because selling them would exceed the gain budget. Realized net gain is $19,616.55 against the $25,000.00 budget. Proceeds fund purchases of $50,665.69 in VTI, $86,934.78 in BND and $86,934.79 in a Treasury ladder, leaving $23,988.45 in cash. Because of these holds, international equity stays at 34% against a 10% target and fixed income reaches 42% against a 60% target. The proposal raises no flags, so no missing cost basis or other items need to be resolved before approval.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -29805,7 +29805,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0016,
           "cost_usd": 0.07741,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -30016,7 +30016,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "**Cover note: James Hale, moderate model (draft for advisor)**\n\nThis proposal sells one lot: the 712 shares of HVGAX acquired 2020-01-23, a long-term lot that fits inside the gain budget and brings in proceeds of $30,687.20. Everything else stays:\n\n* Short-term lots of KO, INTC, and HVGAX are kept to avoid short-term gains.\n* MSFT is kept because the client asked to keep it.\n* MCBCX is kept because its deferred sales charge runs until 2027-05-30.\n* The older INTC, TSM, and KO lots are kept because selling them would exceed the budget.\n\nRealized net gain is $13,061.61 against a gain budget of $15,000.00. The proposal places no orders, so the proceeds go to cash ($56,820.33 after the sale). US equity moves only to 63% against a 40% target, fixed income stays at 14% against 40%, and KO (20%) and TSM (18%) remain flagged as concentrations. Before approving, please request the missing cost basis for QQQ ($142,804.20 in value), which cannot be evaluated for sale until it is reported.",
+            "summary": "This proposal sells one lot: the 712 shares of HVGAX acquired 2020-01-23, a long-term lot that fits inside the gain budget and brings in proceeds of $30,687.20. Everything else stays:\n\n* Short-term lots of KO, INTC, and HVGAX are kept to avoid short-term gains.\n* MSFT is kept because the client asked to keep it.\n* MCBCX is kept because its deferred sales charge runs until 2027-05-30.\n* The older INTC, TSM, and KO lots are kept because selling them would exceed the budget.\n\nRealized net gain is $13,061.61 against a gain budget of $15,000.00. The proposal places no orders, so the proceeds go to cash ($56,820.33 after the sale). US equity moves only to 63% against a 40% target, fixed income stays at 14% against 40%, and KO (20%) and TSM (18%) remain flagged as concentrations. Before approving, please request the missing cost basis for QQQ ($142,804.20 in value), which cannot be evaluated for sale until it is reported.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "Joint Tenants WROS",
@@ -30201,7 +30201,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0016,
           "cost_usd": 0.08189,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -30597,7 +30597,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0026,
           "cost_usd": 0.08871,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -30808,7 +30808,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "The proposal sells one lot, 712 shares of HVGAX acquired 2020-01-23, for proceeds of $30,687.20 and a long-term gain of $13,061.61. That realized net gain is within the $15,000.00 gain budget, so the remaining older lots of INTC, TSM, and KO stay because selling any of them would push gains over the budget. The other positions stay for these reasons:\n\n- **Short-term gains:** the recent KO, INTC, and HVGAX lots.\n- **Client request:** MSFT stays because the client asked to keep it.\n- **Sales charge:** MCBCX carries a deferred sales charge until 2027-05-30.\n- **Missing cost basis:** QQQ ($142,804.20) has no reported basis.\n\nBefore approving, please request the cost basis for QQQ, since it cannot be evaluated for sale without it. The proposal contains no purchase orders, so the proceeds stay in cash, bringing cash to $56,820.33 and the cash weight to the 5% target. US equity moves only from 66% to 63% against a 40% target, fixed income stays well below its 40% target, and the concentration flags on KO (20%) and TSM (18%) remain.",
+            "summary": "The proposal sells one lot, 712 shares of HVGAX acquired 2020-01-23, for proceeds of $30,687.20 and a long-term gain of $13,061.61. That realized net gain is within the $15,000.00 gain budget, so the remaining older lots of INTC, TSM, and KO stay because selling any of them would push gains over the budget. The other positions stay for these reasons:\n\n- Short-term gains: the recent KO, INTC, and HVGAX lots.\n- Client request: MSFT stays because the client asked to keep it.\n- Sales charge: MCBCX carries a deferred sales charge until 2027-05-30.\n- Missing cost basis: QQQ ($142,804.20) has no reported basis.\n\nBefore approving, please request the cost basis for QQQ, since it cannot be evaluated for sale without it. The proposal contains no purchase orders, so the proceeds stay in cash, bringing cash to $56,820.33 and the cash weight to the 5% target. US equity moves only from 66% to 63% against a 40% target, fixed income stays well below its 40% target, and the concentration flags on KO (20%) and TSM (18%) remain.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "Joint WROS",
@@ -31000,7 +31000,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0022,
           "cost_usd": 0.09174,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -31230,7 +31230,7 @@
               ],
               "cash_need": 60000
             },
-            "summary": "**Cover note: Linda Okafor transition (moderate model, taxable)**\n\nThe proposal sells three long-term positions, the 64990QAB3 bond and both KO lots, for proceeds of $191,768.80, which fund $101,184.43 of BND, $33,728.15 of the Treasury ladder, and $4,015.82 of VTI and leave $60,000.00 in cash to meet the stated cash need. These sales realize a net gain of $35,970.57 against the $40,000.00 gain budget. TSM stays because the client asked to keep it, the three VTI lots transfer in kind because VTI is already in the model, AGG and the 2025-12-25 MSFT lot carry short-term gains, and MIVCX has a deferred sales charge until 2027-06-19. The two older MSFT lots also stay because selling them would exceed the gain budget, so MSFT remains flagged as a concentration at an 18% share. Before approving, please request cost basis for both SPY lots, which the proposal does not sell because basis was not reported. After these trades, fixed income is at 28% against a 40% target and international equity is at 26% against a 15% target, so the allocation still differs from the model.",
+            "summary": "The proposal sells three long-term positions, the 64990QAB3 bond and both KO lots, for proceeds of $191,768.80, which fund $101,184.43 of BND, $33,728.15 of the Treasury ladder, and $4,015.82 of VTI and leave $60,000.00 in cash to meet the stated cash need. These sales realize a net gain of $35,970.57 against the $40,000.00 gain budget. TSM stays because the client asked to keep it, the three VTI lots transfer in kind because VTI is already in the model, AGG and the 2025-12-25 MSFT lot carry short-term gains, and MIVCX has a deferred sales charge until 2027-06-19. The two older MSFT lots also stay because selling them would exceed the gain budget, so MSFT remains flagged as a concentration at an 18% share. Before approving, please request cost basis for both SPY lots, which the proposal does not sell because basis was not reported. After these trades, fixed income is at 28% against a 40% target and international equity is at 26% against a 15% target, so the allocation still differs from the model.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -31487,7 +31487,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0023,
           "cost_usd": 0.09114,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -31717,7 +31717,7 @@
               ],
               "cash_need": 60000
             },
-            "summary": "The proposal sells the 64990QAB3 bond lot (gain $277.00) and both KO lots (gains of $33,594.84 and $2,098.73), for proceeds of $191,768.80. Those proceeds cover the $60,000.00 cash need and fund purchases of BND ($101,184.43), a Treasury ladder ($33,728.15) and VTI ($4,015.82). Realized net gain is $35,970.57, inside the $40,000.00 budget.\n\nMost other positions are kept:\n- **MSFT:** The two older lots stay because selling them would exceed the gain budget, and the 2025-12-25 lot stays because its gain is short-term.\n- **AGG:** Kept because its gain is short-term.\n- **TSM:** Kept at the client's request.\n- **MIVCX:** Kept because it carries a deferred sales charge until 2027-06-19.\n- **VTI:** The existing lots are already in the model and transfer in kind.\n\nMSFT remains flagged for concentration. Before approving, please request cost basis for both SPY lots, since neither can be evaluated for sale until it is reported.",
+            "summary": "The proposal sells the 64990QAB3 bond lot (gain $277.00) and both KO lots (gains of $33,594.84 and $2,098.73), for proceeds of $191,768.80. Those proceeds cover the $60,000.00 cash need and fund purchases of BND ($101,184.43), a Treasury ladder ($33,728.15) and VTI ($4,015.82). Realized net gain is $35,970.57, inside the $40,000.00 budget.\n\nMost other positions are kept:\n- MSFT: The two older lots stay because selling them would exceed the gain budget, and the 2025-12-25 lot stays because its gain is short-term.\n- AGG: Kept because its gain is short-term.\n- TSM: Kept at the client's request.\n- MIVCX: Kept because it carries a deferred sales charge until 2027-06-19.\n- VTI: The existing lots are already in the model and transfer in kind.\n\nMSFT remains flagged for concentration. Before approving, please request cost basis for both SPY lots, since neither can be evaluated for sale until it is reported.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -31974,7 +31974,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0017,
+          "latency_s": 0.0038,
           "cost_usd": 0.08756,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -32204,7 +32204,7 @@
               ],
               "cash_need": 60000
             },
-            "summary": "**Cover note: Linda Okafor transition proposal (moderate model, taxable)**\n\nThe proposal sells bond 64990QAB3 and both KO lots, all long-term, for $191,768.80 in proceeds. That covers the $60,000.00 cash need and funds purchases of VTI ($4,015.82), BND ($101,184.43), and a Treasury ladder ($33,728.15). Realized net gain is $35,970.57, within the $40,000.00 budget.\n\nSeveral positions stay:\n- **VTI:** already in the model and transfers in kind.\n- **TSM:** held at the client's request.\n- **Newer MSFT lot and AGG:** would realize short-term gains.\n- **MIVCX:** carries a deferred sales charge until 2027-06-19.\n- **Two older MSFT lots:** selling them would exceed the gain budget. MSFT is still flagged as a concentration at 18% of the portfolio.\n\nAfter the trades, international equity sits at 26% against a 15% target and fixed income at 28% against 40%. Before acting on the two SPY lots, please request their missing cost basis.",
+            "summary": "The proposal sells bond 64990QAB3 and both KO lots, all long-term, for $191,768.80 in proceeds. That covers the $60,000.00 cash need and funds purchases of VTI ($4,015.82), BND ($101,184.43), and a Treasury ladder ($33,728.15). Realized net gain is $35,970.57, within the $40,000.00 budget.\n\nSeveral positions stay:\n- VTI: already in the model and transfers in kind.\n- TSM: held at the client's request.\n- Newer MSFT lot and AGG: would realize short-term gains.\n- MIVCX: carries a deferred sales charge until 2027-06-19.\n- Two older MSFT lots: selling them would exceed the gain budget. MSFT is still flagged as a concentration at 18% of the portfolio.\n\nAfter the trades, international equity sits at 26% against a 15% target and fixed income at 28% against 40%. Before acting on the two SPY lots, please request their missing cost basis.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -32468,7 +32468,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0016,
           "cost_usd": 0.08734,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -32686,7 +32686,7 @@
               ],
               "cash_need": 15000
             },
-            "summary": "**Robert Brennan: growth model transition (draft for advisor)**\n\nThis proposal sells NVDA, INTC, JPM, KO, SPY, QQQ, and MCBCX for proceeds of $518,347.82. That moves the account from 87% US equity, 5% international, 6% fixed income, and 2% cash to the growth target of 60%, 25%, 10%, and 5%. It keeps TSM because the client asked to hold it, and keeps VTI because it is already in the model and transfers in kind. Proceeds fund purchases of VTI ($311,873.18), VXUS ($126,129.99), and BND ($61,885.60), leaving $30,942.79 in cash against the $15,000.00 cash need.\n\nThe account is marked non-taxable, so realized net gain is $0.00 and the $30,000.00 gain budget in the constraints was not applied. Before approving, confirm the account really is non-taxable. If it is taxable, the sells would realize gains, including a short-term gain on the SPY lot. Cost basis is also missing for three lots (NVDA acquired 2017-10-25, INTC acquired 2017-12-30, JPM acquired 2019-01-22), so the plan could not be checked against the budget without requesting those figures first.",
+            "summary": "This proposal sells NVDA, INTC, JPM, KO, SPY, QQQ, and MCBCX for proceeds of $518,347.82. That moves the account from 87% US equity, 5% international, 6% fixed income, and 2% cash to the growth target of 60%, 25%, 10%, and 5%. It keeps TSM because the client asked to hold it, and keeps VTI because it is already in the model and transfers in kind. Proceeds fund purchases of VTI ($311,873.18), VXUS ($126,129.99), and BND ($61,885.60), leaving $30,942.79 in cash against the $15,000.00 cash need.\n\nThe account is marked non-taxable, so realized net gain is $0.00 and the $30,000.00 gain budget in the constraints was not applied. Before approving, confirm the account really is non-taxable. If it is taxable, the sells would realize gains, including a short-term gain on the SPY lot. Cost basis is also missing for three lots (NVDA acquired 2017-10-25, INTC acquired 2017-12-30, JPM acquired 2019-01-22), so the plan could not be checked against the budget without requesting those figures first.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "Traditional IRA",
@@ -32899,7 +32899,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0016,
           "cost_usd": 0.08604,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -33117,7 +33117,7 @@
               ],
               "cash_need": 15000
             },
-            "summary": "**Cover note: Robert Brennan, growth model transition (draft for advisor)**\n\nThis proposal sells all positions in NVDA, INTC, JPM, KO, SPY, QQQ and MCBCX for proceeds of $518,347.82. It reinvests $311,873.18 in VTI, $126,129.99 in VXUS and $61,885.60 in BND, which moves the account from 87% US equity, 5% international, 6% fixed income and 2% cash to the growth target of 60%, 25%, 10% and 5%. TSM stays because the client asked to keep it, and the existing VTI lots stay because VTI is already in the model and transfers in kind. The account is marked non-taxable, so realized net gain is $0.00 with no gain budget applied. Several lots are missing cost basis, which does not affect tax in a non-taxable account. Before approving, confirm the account type, because the constraints still list a $30,000.00 gain budget; if the account is actually taxable, request the missing cost basis and rerun the proposal. Cash after the trades is $30,942.79 against a stated need of $15,000.00.",
+            "summary": "This proposal sells all positions in NVDA, INTC, JPM, KO, SPY, QQQ and MCBCX for proceeds of $518,347.82. It reinvests $311,873.18 in VTI, $126,129.99 in VXUS and $61,885.60 in BND, which moves the account from 87% US equity, 5% international, 6% fixed income and 2% cash to the growth target of 60%, 25%, 10% and 5%. TSM stays because the client asked to keep it, and the existing VTI lots stay because VTI is already in the model and transfers in kind. The account is marked non-taxable, so realized net gain is $0.00 with no gain budget applied. Several lots are missing cost basis, which does not affect tax in a non-taxable account. Before approving, confirm the account type, because the constraints still list a $30,000.00 gain budget; if the account is actually taxable, request the missing cost basis and rerun the proposal. Cash after the trades is $30,942.79 against a stated need of $15,000.00.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "TRAD IRA",
@@ -33330,7 +33330,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0028,
           "cost_usd": 0.10125,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -33548,7 +33548,7 @@
               ],
               "cash_need": 15000
             },
-            "summary": "**Draft for advisor review: Robert Brennan, growth model transition**\n\nThe proposal sells the listed lots of NVDA, INTC, JPM, KO, SPY, QQQ and MCBCX for proceeds of $518,347.82, buying VTI ($311,873.18), VXUS ($126,129.99) and BND ($61,885.60) to move the account from 87% US equity, 5% international, 6% fixed income and 2% cash to the growth target of 60%, 25%, 10% and 5%. It keeps both TSM lots because the client asked to keep them, and both VTI lots because VTI is already in the model and transfers in kind. Realized net gain is shown as $0.00 because the account is marked non-taxable, but the constraints list a $30,000.00 gain budget. Please confirm the account type before approving: if it is taxable, this plan would exceed that budget (the 2018 NVDA lot alone shows a $74,479.13 gain), and the SPY lot would be a short-term sale. Cost basis is missing for the 2017 NVDA lot, the INTC lot and the 2019 JPM lot, so request it if the account turns out to be taxable. Cash after the trades is $30,942.79, which covers the $15,000.00 cash need.",
+            "summary": "The proposal sells the listed lots of NVDA, INTC, JPM, KO, SPY, QQQ and MCBCX for proceeds of $518,347.82, buying VTI ($311,873.18), VXUS ($126,129.99) and BND ($61,885.60) to move the account from 87% US equity, 5% international, 6% fixed income and 2% cash to the growth target of 60%, 25%, 10% and 5%. It keeps both TSM lots because the client asked to keep them, and both VTI lots because VTI is already in the model and transfers in kind. Realized net gain is shown as $0.00 because the account is marked non-taxable, but the constraints list a $30,000.00 gain budget. Please confirm the account type before approving: if it is taxable, this plan would exceed that budget (the 2018 NVDA lot alone shows a $74,479.13 gain), and the SPY lot would be a short-term sale. Cost basis is missing for the 2017 NVDA lot, the INTC lot and the 2019 JPM lot, so request it if the account turns out to be taxable. Cash after the trades is $30,942.79, which covers the $15,000.00 cash need.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "IRA - Traditional",
@@ -33768,7 +33768,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0016,
           "cost_usd": 0.07873,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -34147,7 +34147,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0017,
           "cost_usd": 0.08347,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -34342,7 +34342,7 @@
               ],
               "cash_need": 15000
             },
-            "summary": "**Transition draft for Susan Ibarra (growth model, taxable): for advisor review**\n\nThe proposal sells three long-term lots: ATFAX (acquired 2022-06-30) at a loss of -$7,514.75, INTC (acquired 2020-07-14) at a gain of $6,605.38, and HVGCX at a gain of $40,459.05. Together these raise $163,861.06, which funds purchases of $2,834.45 of VTI and $136,746.05 of VXUS.\n\nThe proposal keeps several positions:\n- **HD:** the client asked to keep it.\n- **XOM and the 2026-09-08 ATFAX lot:** selling them would realize short-term gains.\n- **VTI and BND:** they are already in the model and transfer in kind.\n- **The 2014-12-03 ATFAX lot, the 2019-03-22 INTC lot, and PG:** selling them would exceed the gain budget.\n\nRealized net gain is $39,549.68, against the $40,000.00 budget. Cash after the trades is $37,463.34, compared with the $15,000.00 cash need.\n\nAfter the trades, the allocation is 60% US equity, 18% international equity, 17% fixed income, and 5% cash. The target is 60%, 25%, 10%, and 5%, so international remains below target and fixed income above it. Before approving, please review the concentration flag on PG, which is 16% of the portfolio and is being kept because selling it would exceed the gain budget.",
+            "summary": "The proposal sells three long-term lots: ATFAX (acquired 2022-06-30) at a loss of -$7,514.75, INTC (acquired 2020-07-14) at a gain of $6,605.38, and HVGCX at a gain of $40,459.05. Together these raise $163,861.06, which funds purchases of $2,834.45 of VTI and $136,746.05 of VXUS.\n\nThe proposal keeps several positions:\n- HD: the client asked to keep it.\n- XOM and the 2026-09-08 ATFAX lot: selling them would realize short-term gains.\n- VTI and BND: they are already in the model and transfer in kind.\n- The 2014-12-03 ATFAX lot, the 2019-03-22 INTC lot, and PG: selling them would exceed the gain budget.\n\nRealized net gain is $39,549.68, against the $40,000.00 budget. Cash after the trades is $37,463.34, compared with the $15,000.00 cash need.\n\nAfter the trades, the allocation is 60% US equity, 18% international equity, 17% fixed income, and 5% cash. The target is 60%, 25%, 10%, and 5%, so international remains below target and fixed income above it. Before approving, please review the concentration flag on PG, which is 16% of the portfolio and is being kept because selling it would exceed the gain budget.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "JTWROS",
@@ -34526,7 +34526,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0013,
+          "latency_s": 0.0027,
           "cost_usd": 0.08768,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -34721,7 +34721,7 @@
               ],
               "cash_need": 15000
             },
-            "summary": "The proposal sells three long-term lots: ATFAX (acquired 2022-06-30) to harvest a $-7,514.75 loss, plus INTC (acquired 2020-07-14) and HVGCX. Together they raise $163,861.06, which goes to orders of $2,834.45 in VTI and $136,746.05 in VXUS.\n\nRealized net gain is $39,549.68 against the $40,000.00 budget. The ATFAX loss offsets the HVGCX gain of $40,459.05, which alone would exceed the budget.\n\nHoldings kept and why:\n- **HD:** at the client's request.\n- **XOM and the ATFAX lot acquired 2026-09-08:** both would realize short-term gains.\n- **VTI and BND:** already in the model, so they transfer in kind.\n- **ATFAX (2014-12-03), INTC (2019-03-22), and PG:** selling them would exceed the gain budget.\n\nAfter the trades, cash is $37,463.34 against the $15,000.00 cash need. Weights would be 60% US equity, 18% international, 17% fixed income, and 5% cash, versus targets of 60%, 25%, 10%, and 5%.\n\nBefore approving, please review the open concentration flag on PG, which remains at 16% of the account.",
+            "summary": "The proposal sells three long-term lots: ATFAX (acquired 2022-06-30) to harvest a $-7,514.75 loss, plus INTC (acquired 2020-07-14) and HVGCX. Together they raise $163,861.06, which goes to orders of $2,834.45 in VTI and $136,746.05 in VXUS.\n\nRealized net gain is $39,549.68 against the $40,000.00 budget. The ATFAX loss offsets the HVGCX gain of $40,459.05, which alone would exceed the budget.\n\nHoldings kept and why:\n- HD: at the client's request.\n- XOM and the ATFAX lot acquired 2026-09-08: both would realize short-term gains.\n- VTI and BND: already in the model, so they transfer in kind.\n- ATFAX (2014-12-03), INTC (2019-03-22), and PG: selling them would exceed the gain budget.\n\nAfter the trades, cash is $37,463.34 against the $15,000.00 cash need. Weights would be 60% US equity, 18% international, 17% fixed income, and 5% cash, versus targets of 60%, 25%, 10%, and 5%.\n\nBefore approving, please review the open concentration flag on PG, which remains at 16% of the account.",
             "summary_ungrounded": [],
             "reading": {
               "account_type": "Joint WROS",
@@ -34912,7 +34912,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0022,
           "cost_usd": 0.09121,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -35170,7 +35170,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "**Draft cover note: David Pruitt, transition to moderate model (taxable)**\n\nThe proposal sells VEA (2019-08-27 lot) and PG (2026-10-09 lot) at losses of $4,973.45 and $6,954.49. Those losses offset gains on XOM (2024-06-11 lot) and two KO lots (2022-01-28 and 2024-10-03), for a realized net gain of $2,620.90 against a $5,000.00 budget. Please confirm that budget before approving, because the proposal lists $5,000.00 at the top but shows the gain budget as null under constraints used. Several positions stay in place:\n\n- **Already in the model:** BND and VTI lots transfer in kind.\n- **Client request:** TSM is held.\n- **Short-term gains:** HD and the 2026-01-12 VEA lot are held to avoid them.\n- **Sales charge:** HVGCX carries a deferred sales charge until 2027-07-04.\n- **Over budget:** The 2018-07-30 KO lot, with a $20,582.37 gain, would exceed the gain budget.\n\nThe $178,956.45 in proceeds fund purchases of $25,009.62 in VXUS, $101,309.31 in BND, and $33,769.77 in a Treasury ladder. That moves the portfolio to 47% US equity, 14% international, 34% fixed income, and 5% cash, against a 40/15/40/5 target. Before any later sale of the remaining PG (5 shares, $844.50) and XOM (521 shares, $59,289.80) lots, you will need to request their cost basis, which was not reported.",
+            "summary": "The proposal sells VEA (2019-08-27 lot) and PG (2026-10-09 lot) at losses of $4,973.45 and $6,954.49. Those losses offset gains on XOM (2024-06-11 lot) and two KO lots (2022-01-28 and 2024-10-03), for a realized net gain of $2,620.90 against a $5,000.00 budget. Please confirm that budget before approving, because the proposal lists $5,000.00 at the top but shows the gain budget as null under constraints used. Several positions stay in place:\n\n- Already in the model: BND and VTI lots transfer in kind.\n- Client request: TSM is held.\n- Short-term gains: HD and the 2026-01-12 VEA lot are held to avoid them.\n- Sales charge: HVGCX carries a deferred sales charge until 2027-07-04.\n- Over budget: The 2018-07-30 KO lot, with a $20,582.37 gain, would exceed the gain budget.\n\nThe $178,956.45 in proceeds fund purchases of $25,009.62 in VXUS, $101,309.31 in BND, and $33,769.77 in a Treasury ladder. That moves the portfolio to 47% US equity, 14% international, 34% fixed income, and 5% cash, against a 40/15/40/5 target. Before any later sale of the remaining PG (5 shares, $844.50) and XOM (521 shares, $59,289.80) lots, you will need to request their cost basis, which was not reported.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -35462,7 +35462,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0023,
           "cost_usd": 0.09813,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -35720,7 +35720,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "**Cover note: David Pruitt, moderate model transition (taxable)**\n\nThe proposal sells five lots for $178,956.45 in proceeds: VEA (2019) and PG (2026), both at losses, and XOM (2024) and two KO lots (2022 and 2024), all at gains. This moves the account from 78% to 47% US equity and from 6% to 34% fixed income, against targets of 40% and 40%. The proceeds fund purchases of VXUS ($25,009.62), BND ($101,309.31), and a Treasury ladder ($33,769.77), leaving $23,958.22 in cash, or 5%.\n\nThe losses of $4,973.45 on VEA and $6,954.49 on PG offset the gains, so the realized net gain is $2,620.90 against the $5,000.00 budget. Other positions stay in place for these reasons:\n\n* **Already in the model:** BND and VTI transfer in kind.\n* **Client request:** TSM is held.\n* **Short-term gains:** HD and the 2026 VEA lot are kept.\n* **Sales charge:** HVGCX carries a deferred sales charge until 2027-07-04.\n* **Gain budget:** The 2018 KO lot ($20,582.37 gain) would exceed it.\n\nBefore approving, request the missing cost basis for the 2015 PG lot and the 2026 XOM lot. Also confirm the $5,000.00 gain budget with the client, because the constraints record shows no budget was supplied and the figure may be a default.",
+            "summary": "The proposal sells five lots for $178,956.45 in proceeds: VEA (2019) and PG (2026), both at losses, and XOM (2024) and two KO lots (2022 and 2024), all at gains. This moves the account from 78% to 47% US equity and from 6% to 34% fixed income, against targets of 40% and 40%. The proceeds fund purchases of VXUS ($25,009.62), BND ($101,309.31), and a Treasury ladder ($33,769.77), leaving $23,958.22 in cash, or 5%.\n\nThe losses of $4,973.45 on VEA and $6,954.49 on PG offset the gains, so the realized net gain is $2,620.90 against the $5,000.00 budget. Other positions stay in place for these reasons:\n\n* Already in the model: BND and VTI transfer in kind.\n* Client request: TSM is held.\n* Short-term gains: HD and the 2026 VEA lot are kept.\n* Sales charge: HVGCX carries a deferred sales charge until 2027-07-04.\n* Gain budget: The 2018 KO lot ($20,582.37 gain) would exceed it.\n\nBefore approving, request the missing cost basis for the 2015 PG lot and the 2026 XOM lot. Also confirm the $5,000.00 gain budget with the client, because the constraints record shows no budget was supplied and the figure may be a default.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -36012,7 +36012,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0041,
           "cost_usd": 0.09852,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -36270,7 +36270,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "This draft moves David Pruitt's taxable account toward the moderate model by selling VEA (2019 lot), PG (2026 lot), XOM (2024 lot) and two KO lots (2022 and 2024), for $178,956.45 in proceeds. That money funds purchases of VXUS ($25,009.62), BND ($101,309.31) and a Treasury ladder ($33,769.77), shifting US equity from 78% to 47% and fixed income from 6% to 34%, against targets of 40% each. The VEA and PG losses of $4,973.45 and $6,954.49 offset the XOM and KO gains, for a net realized gain of $2,620.90 against the $5,000.00 budget. The proposal keeps several positions:\n\n- **TSM:** held at the client's request.\n- **BND and VTI:** already in the model, so they transfer in kind.\n- **HD and the 2026 VEA lot:** kept to avoid short-term gains.\n- **HVGCX:** kept until its deferred sales charge ends on 2027-07-04.\n- **2018 KO lot:** its $20,582.37 gain would exceed the budget.\n\nBefore approving, request the missing cost basis for the PG (2015) and XOM (2026) lots, which are held until it arrives. Also confirm the gain budget, since the proposal shows $5,000.00 at the top level but a null budget under constraints used.",
+            "summary": "This draft moves David Pruitt's taxable account toward the moderate model by selling VEA (2019 lot), PG (2026 lot), XOM (2024 lot) and two KO lots (2022 and 2024), for $178,956.45 in proceeds. That money funds purchases of VXUS ($25,009.62), BND ($101,309.31) and a Treasury ladder ($33,769.77), shifting US equity from 78% to 47% and fixed income from 6% to 34%, against targets of 40% each. The VEA and PG losses of $4,973.45 and $6,954.49 offset the XOM and KO gains, for a net realized gain of $2,620.90 against the $5,000.00 budget. The proposal keeps several positions:\n\n- TSM: held at the client's request.\n- BND and VTI: already in the model, so they transfer in kind.\n- HD and the 2026 VEA lot: kept to avoid short-term gains.\n- HVGCX: kept until its deferred sales charge ends on 2027-07-04.\n- 2018 KO lot: its $20,582.37 gain would exceed the budget.\n\nBefore approving, request the missing cost basis for the PG (2015) and XOM (2026) lots, which are held until it arrives. Also confirm the gain budget, since the proposal shows $5,000.00 at the top level but a null budget under constraints used.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -36569,7 +36569,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0025,
           "cost_usd": 0.09448,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -36823,7 +36823,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "**Karen Castillo \u2013 transition cover note (draft for advisor, moderate model)**\n\nThe proposal sells the MSFT 2022 lot, NVDA, the short-term JPM lot acquired 2026-05-25, and Treasury 91282CQK0 at losses, plus VEA, both NVO lots, the XOM 2020 lot, and the JPM 2016 lot at gains. The $294,088.20 in proceeds goes into VXUS, BND, and a Treasury ladder, moving US equity from 66% to 42% and fixed income from 12% to 38%, against targets of 40% for each. Realized net gain is $1,763.70 against the $25,000.00 budget, which includes a short-term loss of $9,199.65 on the 2026 JPM lot.\n\nThe proposal keeps these holdings:\n- All T lots, at the client's request.\n- BND, which transfers in kind.\n- Both MIVCX lots, until their deferred sales charges end on 2027-06-17 and 2027-07-07.\n- The MSFT 2016 lot, because its $27,044.57 gain would exceed the budget.\n\nBefore approving, request cost basis for the 1,756-share XOM lot acquired 2026-06-19 ($199,832.80). That lot is also flagged as a concentration at 27%.",
+            "summary": "The proposal sells the MSFT 2022 lot, NVDA, the short-term JPM lot acquired 2026-05-25, and Treasury 91282CQK0 at losses, plus VEA, both NVO lots, the XOM 2020 lot, and the JPM 2016 lot at gains. The $294,088.20 in proceeds goes into VXUS, BND, and a Treasury ladder, moving US equity from 66% to 42% and fixed income from 12% to 38%, against targets of 40% for each. Realized net gain is $1,763.70 against the $25,000.00 budget, which includes a short-term loss of $9,199.65 on the 2026 JPM lot.\n\nThe proposal keeps these holdings:\n- All T lots, at the client's request.\n- BND, which transfers in kind.\n- Both MIVCX lots, until their deferred sales charges end on 2027-06-17 and 2027-07-07.\n- The MSFT 2016 lot, because its $27,044.57 gain would exceed the budget.\n\nBefore approving, request cost basis for the 1,756-share XOM lot acquired 2026-06-19 ($199,832.80). That lot is also flagged as a concentration at 27%.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -37120,7 +37120,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0024,
           "cost_usd": 0.09587,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -37374,7 +37374,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "**Karen Castillo, moderate model transition (draft for advisor)**\n\nThe proposal sells nine lots for $294,088.20 in proceeds: loss lots in MSFT, NVDA, JPM (acquired 2026-05-25, short-term), and Treasury 91282CQK0, plus gain lots in VEA, NVO, XOM (acquired 2020-10-14), and JPM (acquired 2016-02-03). The proceeds fund VXUS at $44,198.46, BND at $172,223.20, and a Treasury ladder at $57,407.74, which moves the account from 66% to 42% US equity, 20% to 15% international equity, 12% to 38% fixed income, and 2% to 5% cash. The targets are 40%, 15%, 40%, and 5%.\n\nThe harvested losses offset the gains, for a realized net gain of $1,763.70 against the $25,000.00 budget.\n\nSeveral holdings are kept:\n- **T:** all lots, at the client's request.\n- **BND:** already in the model and transfers in kind.\n- **MIVCX:** both lots, because of deferred sales charges until 2027-06-17 and 2027-07-07.\n- **MSFT (acquired 2016-01-29):** its $27,044.57 gain would exceed the gain budget.\n- **XOM (acquired 2026-06-19, valued at $199,832.80):** kept because cost basis was not reported.\n\nBefore approving, request the missing XOM cost basis. The proposal flags XOM as a 27% concentration, and that lot cannot be evaluated for sale until the basis is on file. The T lot acquired 2019-11-27 also shows no reported gain.",
+            "summary": "The proposal sells nine lots for $294,088.20 in proceeds: loss lots in MSFT, NVDA, JPM (acquired 2026-05-25, short-term), and Treasury 91282CQK0, plus gain lots in VEA, NVO, XOM (acquired 2020-10-14), and JPM (acquired 2016-02-03). The proceeds fund VXUS at $44,198.46, BND at $172,223.20, and a Treasury ladder at $57,407.74, which moves the account from 66% to 42% US equity, 20% to 15% international equity, 12% to 38% fixed income, and 2% to 5% cash. The targets are 40%, 15%, 40%, and 5%.\n\nThe harvested losses offset the gains, for a realized net gain of $1,763.70 against the $25,000.00 budget.\n\nSeveral holdings are kept:\n- T: all lots, at the client's request.\n- BND: already in the model and transfers in kind.\n- MIVCX: both lots, because of deferred sales charges until 2027-06-17 and 2027-07-07.\n- MSFT (acquired 2016-01-29): its $27,044.57 gain would exceed the gain budget.\n- XOM (acquired 2026-06-19, valued at $199,832.80): kept because cost basis was not reported.\n\nBefore approving, request the missing XOM cost basis. The proposal flags XOM as a 27% concentration, and that lot cannot be evaluated for sale until the basis is on file. The T lot acquired 2019-11-27 also shows no reported gain.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -37671,7 +37671,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0041,
           "cost_usd": 0.11364,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -37925,7 +37925,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "**Cover note: Karen Castillo, moderate model transition (draft for advisor)**\n\nBefore approving, request cost basis on the XOM lot acquired 2026-06-19 (1,756 shares, $199,832.80), which the proposal flags and keeps unsold for that reason; at 27% of the portfolio it is a concentration. The proposal sells nine lots for $294,088.20 in proceeds, pairing losses in MSFT (2022 lot), NVDA, JPM (2026 short-term lot) and the 91282CQK0 Treasury against gains in VEA, NVO, XOM (2020 lot) and JPM (2016 lot). The realized net gain is $1,763.70 against the $25,000.00 gain budget. Proceeds fund $44,198.46 into VXUS, $172,223.20 into BND and $57,407.74 into the Treasury ladder, leaving $37,330.00 in cash. The proposal keeps the T lots because the client asked to keep them (the 2019-11-27 lot has no reported basis), the BND lot because it already fits the model, both MIVCX lots because of deferred sales charges ending 2027-06-17 and 2027-07-07, and the 2016 MSFT lot because selling it would exceed the gain budget. After the trades, weights would be 42% US equity, 15% international equity, 38% fixed income and 5% cash, against a target of 40%, 15%, 40% and 5%.",
+            "summary": "Before approving, request cost basis on the XOM lot acquired 2026-06-19 (1,756 shares, $199,832.80), which the proposal flags and keeps unsold for that reason; at 27% of the portfolio it is a concentration. The proposal sells nine lots for $294,088.20 in proceeds, pairing losses in MSFT (2022 lot), NVDA, JPM (2026 short-term lot) and the 91282CQK0 Treasury against gains in VEA, NVO, XOM (2020 lot) and JPM (2016 lot). The realized net gain is $1,763.70 against the $25,000.00 gain budget. Proceeds fund $44,198.46 into VXUS, $172,223.20 into BND and $57,407.74 into the Treasury ladder, leaving $37,330.00 in cash. The proposal keeps the T lots because the client asked to keep them (the 2019-11-27 lot has no reported basis), the BND lot because it already fits the model, both MIVCX lots because of deferred sales charges ending 2027-06-17 and 2027-07-07, and the 2016 MSFT lot because selling it would exceed the gain budget. After the trades, weights would be 42% US equity, 15% international equity, 38% fixed income and 5% cash, against a target of 40%, 15%, 40% and 5%.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -38229,7 +38229,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0023,
           "cost_usd": 0.09693,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -38720,7 +38720,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0022,
           "cost_usd": 0.08298,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -38948,7 +38948,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "The proposal sells two long-term lots: PG (acquired 2024-11-19, 189 shares, gain $5,083.26) and KO (acquired 2023-05-27, 1,060 shares, gain $15,863.17). Together they raise $106,281.10, which funds $65,489.63 in BND and $21,829.88 in the Treasury ladder for the fixed income sleeve and leaves $44,980.23 in cash. The realized net gain is $20,946.43 against the $30,000.00 gain budget.\n\nSeveral positions stay in place:\n- **VTI:** All three lots are already in the model and transfer in kind.\n- **TSM:** The client asked to keep it.\n- **XOM and MUB:** Both carry short-term gains.\n- **MIVCX (2026-10-17 lot):** It has a deferred sales charge until 2027-10-17.\n- **Remaining KO, INTC, and 2014 MIVCX lots:** Selling them would exceed the gain budget.\n\nAfter the trades, US equity moves from 60% to 48% and fixed income from 16% to 26%, compared with model targets of 40% each. Before approving, request the missing cost basis for the PG lot acquired 2016-08-17 (377 shares), which the proposal holds until basis is reported.",
+            "summary": "The proposal sells two long-term lots: PG (acquired 2024-11-19, 189 shares, gain $5,083.26) and KO (acquired 2023-05-27, 1,060 shares, gain $15,863.17). Together they raise $106,281.10, which funds $65,489.63 in BND and $21,829.88 in the Treasury ladder for the fixed income sleeve and leaves $44,980.23 in cash. The realized net gain is $20,946.43 against the $30,000.00 gain budget.\n\nSeveral positions stay in place:\n- VTI: All three lots are already in the model and transfer in kind.\n- TSM: The client asked to keep it.\n- XOM and MUB: Both carry short-term gains.\n- MIVCX (2026-10-17 lot): It has a deferred sales charge until 2027-10-17.\n- Remaining KO, INTC, and 2014 MIVCX lots: Selling them would exceed the gain budget.\n\nAfter the trades, US equity moves from 60% to 48% and fixed income from 16% to 26%, compared with model targets of 40% each. Before approving, request the missing cost basis for the PG lot acquired 2016-08-17 (377 shares), which the proposal holds until basis is reported.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -39211,7 +39211,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0039,
           "cost_usd": 0.09649,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -39439,7 +39439,7 @@
               ],
               "cash_need": 0
             },
-            "summary": "The proposal for Michael Jensen's taxable account (moderate model) sells two long-term lots that fit within the gain budget: 189 shares of PG acquired 2024-11-19 (gain of $5,083.26) and 1,060 shares of KO acquired 2023-05-27 (gain of $15,863.17). Proceeds of $106,281.10 fund two fixed-income orders, $65,489.63 to BND and $21,829.88 to a Treasury ladder, leaving $44,980.23 in cash. Realized net gain is $20,946.43 against the $30,000.00 budget.\n\nSeveral holdings stay in place:\n- **VTI** lots are already in the model and transfer in kind.\n- **TSM** stays at the client's request.\n- **XOM and MUB** lots would realize short-term gains.\n- **MIVCX lot acquired 2026-10-17** carries a deferred sales charge until 2027-10-17.\n- **Remaining KO, INTC, and the 2014 MIVCX lots** would push gains over the budget.\n\nEven after these trades, fixed income remains below its 40% target and US equity above its 40% target.\n\nBefore approving, request the missing cost basis for the 377-share PG lot acquired 2016-08-17, which is being held until basis is reported.",
+            "summary": "The proposal for Michael Jensen's taxable account (moderate model) sells two long-term lots that fit within the gain budget: 189 shares of PG acquired 2024-11-19 (gain of $5,083.26) and 1,060 shares of KO acquired 2023-05-27 (gain of $15,863.17). Proceeds of $106,281.10 fund two fixed-income orders, $65,489.63 to BND and $21,829.88 to a Treasury ladder, leaving $44,980.23 in cash. Realized net gain is $20,946.43 against the $30,000.00 budget.\n\nSeveral holdings stay in place:\n- VTI lots are already in the model and transfer in kind.\n- TSM stays at the client's request.\n- XOM and MUB lots would realize short-term gains.\n- MIVCX lot acquired 2026-10-17 carries a deferred sales charge until 2027-10-17.\n- Remaining KO, INTC, and the 2014 MIVCX lots would push gains over the budget.\n\nEven after these trades, fixed income remains below its 40% target and US equity above its 40% target.\n\nBefore approving, request the missing cost basis for the 377-share PG lot acquired 2016-08-17, which is being held until basis is reported.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -39709,7 +39709,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.002,
+          "latency_s": 0.0025,
           "cost_usd": 0.1039,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -40358,7 +40358,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.002,
+          "latency_s": 0.0025,
           "cost_usd": 0.10581,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -40643,7 +40643,7 @@
               "holds": [],
               "cash_need": 0
             },
-            "summary": "**Patricia Quinlan: transition to the conservative model (draft for advisor)**\n\nThis proposal sells every position outside the conservative model, which generates proceeds of $383,724.03. The sales cover TSM, JPM, INTC, NVO, PG, T, AGG, ATFAX and the 64990QAB3 bond. Those proceeds fund purchases of VTI ($118,526.26), VXUS ($22,258.76), BND ($113,311.75) and a Treasury ladder ($113,311.76), leaving $23,705.25 in cash.\n\nThe three VXUS lots stay because the fund is already in the model and transfers in kind. MCBCX also stays because selling it before 2027-03-28 would trigger a deferred sales charge. The account is not taxable and has no gain budget, so realized net gain is $0.00 and short-term versus long-term treatment does not apply.\n\nThree lots have no cost basis on file: TSM acquired 2018-11-30, INTC acquired 2020-03-09 and AGG acquired 2013-12-22. This does not change the result in a non-taxable account, but please confirm the account's tax status before approving. After the trades, the portfolio matches the target of 25% US equity, 10% international equity, 60% fixed income and 5% cash, with no flags raised.",
+            "summary": "This proposal sells every position outside the conservative model, which generates proceeds of $383,724.03. The sales cover TSM, JPM, INTC, NVO, PG, T, AGG, ATFAX and the 64990QAB3 bond. Those proceeds fund purchases of VTI ($118,526.26), VXUS ($22,258.76), BND ($113,311.75) and a Treasury ladder ($113,311.76), leaving $23,705.25 in cash.\n\nThe three VXUS lots stay because the fund is already in the model and transfers in kind. MCBCX also stays because selling it before 2027-03-28 would trigger a deferred sales charge. The account is not taxable and has no gain budget, so realized net gain is $0.00 and short-term versus long-term treatment does not apply.\n\nThree lots have no cost basis on file: TSM acquired 2018-11-30, INTC acquired 2020-03-09 and AGG acquired 2013-12-22. This does not change the result in a non-taxable account, but please confirm the account's tax status before approving. After the trades, the portfolio matches the target of 25% US equity, 10% international equity, 60% fixed income and 5% cash, with no flags raised.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -41007,7 +41007,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0019,
+          "latency_s": 0.0044,
           "cost_usd": 0.11556,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -41292,7 +41292,7 @@
               "holds": [],
               "cash_need": 0
             },
-            "summary": "**Cover note: Patricia Quinlan, conservative model transition (draft for advisor)**\n\nThis proposal sells all positions in TSM, JPM, INTC, NVO, PG, T, AGG, ATFAX and the 64990QAB3 bond to move the account to the conservative model. The $383,724.03 in proceeds funds purchases of $118,526.26 in VTI, $22,258.76 in VXUS, $113,311.75 in BND and $113,311.76 in a Treasury ladder. The three VXUS lots stay because the fund is already in the model and transfers in kind. The MCBCX position ($57,839.52) stays because it carries a deferred sales charge until 2027-03-28. The account is not taxable, so there is no gain budget, and realized net gain is $0.00. Cost basis is missing for three lots (TSM acquired 2018-11-30, INTC acquired 2020-03-09 and AGG acquired 2013-12-22), but the proposal raises no flags and that gap has no tax effect here. After the trades, the account matches the target of 25% US equity, 10% international equity, 60% fixed income and 5% cash, with $23,705.25 remaining in cash.",
+            "summary": "This proposal sells all positions in TSM, JPM, INTC, NVO, PG, T, AGG, ATFAX and the 64990QAB3 bond to move the account to the conservative model. The $383,724.03 in proceeds funds purchases of $118,526.26 in VTI, $22,258.76 in VXUS, $113,311.75 in BND and $113,311.76 in a Treasury ladder. The three VXUS lots stay because the fund is already in the model and transfers in kind. The MCBCX position ($57,839.52) stays because it carries a deferred sales charge until 2027-03-28. The account is not taxable, so there is no gain budget, and realized net gain is $0.00. Cost basis is missing for three lots (TSM acquired 2018-11-30, INTC acquired 2020-03-09 and AGG acquired 2013-12-22), but the proposal raises no flags and that gap has no tax effect here. After the trades, the account matches the target of 25% US equity, 10% international equity, 60% fixed income and 5% cash, with $23,705.25 remaining in cash.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -41663,7 +41663,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0023,
           "cost_usd": 0.12086,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -41889,7 +41889,7 @@
               ],
               "cash_need": 25000
             },
-            "summary": "**Cover note: Thomas Dunn, moderate model transition (draft for advisor)**\n\nThe proposal sells both AGG lots, the 2023-11-06 ATFAX lot, and both NVO lots for proceeds of $141,743.34, harvesting losses of $3,481.04 and $2,096.95 against the gains. Those proceeds fund purchases of VXUS ($53,509.63), BND ($56,235.64), and a Treasury ladder ($18,745.22). The realized net gain is $21,638.19 against the $25,000.00 budget, and cash after the trades is $30,962.00, which covers the $25,000.00 cash need. Holdings that stay are HD (client asked to keep it), both QQQ lots (short-term gains), BND (already in the model, transfers in kind), HVGCX (deferred sales charge until 2027-07-16), and JNJ, T, the 2023-08-04 ATFAX lot, and both MSFT lots (over the gain budget).\n\nPlease review the resulting allocation before approving, because only cash reaches its target:\n- US equity stays at 55% against a 40% target.\n- International equity slips slightly to about 9% against 15%.\n- Fixed income falls from 33% to 31% against 40%.\n\nPlease also confirm the cost basis on the 2025-08-18 AGG lot first. Its $5,970.29 gain on $29,141.60 of value implies a basis far below the other AGG lot at the same price, and that gain is a meaningful share of the realized total.",
+            "summary": "The proposal sells both AGG lots, the 2023-11-06 ATFAX lot, and both NVO lots for proceeds of $141,743.34, harvesting losses of $3,481.04 and $2,096.95 against the gains. Those proceeds fund purchases of VXUS ($53,509.63), BND ($56,235.64), and a Treasury ladder ($18,745.22). The realized net gain is $21,638.19 against the $25,000.00 budget, and cash after the trades is $30,962.00, which covers the $25,000.00 cash need. Holdings that stay are HD (client asked to keep it), both QQQ lots (short-term gains), BND (already in the model, transfers in kind), HVGCX (deferred sales charge until 2027-07-16), and JNJ, T, the 2023-08-04 ATFAX lot, and both MSFT lots (over the gain budget).\n\nPlease review the resulting allocation before approving, because only cash reaches its target:\n- US equity stays at 55% against a 40% target.\n- International equity slips slightly to about 9% against 15%.\n- Fixed income falls from 33% to 31% against 40%.\n\nPlease also confirm the cost basis on the 2025-08-18 AGG lot first. Its $5,970.29 gain on $29,141.60 of value implies a basis far below the other AGG lot at the same price, and that gain is a meaningful share of the realized total.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -42174,7 +42174,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.0023,
           "cost_usd": 0.11323,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -42400,7 +42400,7 @@
               ],
               "cash_need": 25000
             },
-            "summary": "**Cover note: Thomas Dunn, moderate model transition (draft for advisor)**\n\nThe proposal sells both AGG lots, the 2023-11-06 ATFAX lot, and both NVO lots for proceeds of $141,743.34. That cash funds VXUS ($53,509.63), BND ($56,235.64), and a Treasury ladder ($18,745.22), with the AGG and ATFAX losses ($3,481.04 and $2,096.95) offsetting part of the gains. Several positions stay in place:\n- **HD** at the client's request\n- **BND**, already in the model, transferring in kind\n- **Both QQQ lots**, to avoid short-term gains\n- **HVGCX**, until its deferred sales charge ends on 2027-07-16\n- **JNJ, T, the 2023-08-04 ATFAX lot, and both MSFT lots**, which would exceed the gain budget\n\nAll sales are long-term, for a realized net gain of $21,638.19 against the $25,000.00 budget. Cash after the trades is $30,962.00, which covers the $25,000.00 cash need, and no flags were raised, so no cost basis needs to be requested first.\n\nPlease review the resulting allocation before approving. Cash reaches its 5% target, but US equity stays at 55% against a 40% target, international equity stays at 9% against 15%, and fixed income moves from 33% to 31% against 40%.",
+            "summary": "The proposal sells both AGG lots, the 2023-11-06 ATFAX lot, and both NVO lots for proceeds of $141,743.34. That cash funds VXUS ($53,509.63), BND ($56,235.64), and a Treasury ladder ($18,745.22), with the AGG and ATFAX losses ($3,481.04 and $2,096.95) offsetting part of the gains. Several positions stay in place:\n- HD at the client's request\n- BND, already in the model, transferring in kind\n- Both QQQ lots, to avoid short-term gains\n- HVGCX, until its deferred sales charge ends on 2027-07-16\n- JNJ, T, the 2023-08-04 ATFAX lot, and both MSFT lots, which would exceed the gain budget\n\nAll sales are long-term, for a realized net gain of $21,638.19 against the $25,000.00 budget. Cash after the trades is $30,962.00, which covers the $25,000.00 cash need, and no flags were raised, so no cost basis needs to be requested first.\n\nPlease review the resulting allocation before approving. Cash reaches its 5% target, but US equity stays at 55% against a 40% target, international equity stays at 9% against 15%, and fixed income moves from 33% to 31% against 40%.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",
@@ -42685,7 +42685,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0018,
+          "latency_s": 0.004,
           "cost_usd": 0.13645,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -42911,7 +42911,7 @@
               ],
               "cash_need": 25000
             },
-            "summary": "**Cover note: Thomas Dunn, moderate model transition (draft for advisor)**\n\nThe proposal sells five long-term lots for $141,743.34 in proceeds: the 2024-08-17 AGG and 2023-11-06 ATFAX lots at losses of $3,481.04 and $2,096.95, which offset gains on the 2025-08-18 AGG lot and both NVO lots. It then buys VXUS ($53,509.63), BND ($56,235.64), and a Treasury ladder ($18,745.22). Several holdings stay in place:\n- HD, at the client's request\n- Both QQQ lots, which carry short-term gains\n- BND, which is already in the model and transfers in kind\n- HVGCX, which has a deferred sales charge until 2027-07-16\n- JNJ, T, the 2023-08-04 ATFAX lot, and both MSFT lots, which would exceed the gain budget\n\nRealized net gain is $21,638.19 against the $25,000 budget, and cash after the trades is $30,962.00 against the $25,000.00 need. The proposal raises no flags and has no missing cost basis. Before approving, note that the trades do not move the allocation toward the model: US equity stays at 55% against a 40% target, international equity stays near 9% against 15%, fixed income falls from 33% to 31% against 40%, and only cash reaches its 5% target. Because AGG is sold at a loss while BND is bought, also confirm the wash-sale treatment before this goes further.",
+            "summary": "The proposal sells five long-term lots for $141,743.34 in proceeds: the 2024-08-17 AGG and 2023-11-06 ATFAX lots at losses of $3,481.04 and $2,096.95, which offset gains on the 2025-08-18 AGG lot and both NVO lots. It then buys VXUS ($53,509.63), BND ($56,235.64), and a Treasury ladder ($18,745.22). Several holdings stay in place:\n- HD, at the client's request\n- Both QQQ lots, which carry short-term gains\n- BND, which is already in the model and transfers in kind\n- HVGCX, which has a deferred sales charge until 2027-07-16\n- JNJ, T, the 2023-08-04 ATFAX lot, and both MSFT lots, which would exceed the gain budget\n\nRealized net gain is $21,638.19 against the $25,000 budget, and cash after the trades is $30,962.00 against the $25,000.00 need. The proposal raises no flags and has no missing cost basis. Before approving, note that the trades do not move the allocation toward the model: US equity stays at 55% against a 40% target, international equity stays near 9% against 15%, fixed income falls from 33% to 31% against 40%, and only cash reaches its 5% target. Because AGG is sold at a loss while BND is bought, also confirm the wash-sale treatment before this goes further.",
             "summary_ungrounded": [],
             "ladder": {
               "asof": "2026-11-30",

@@ -7,38 +7,38 @@
     "by_run": [
       {
         "run": 1,
-        "passed": 2,
+        "passed": 3,
         "total": 15,
         "critical": 3
       },
       {
         "run": 2,
-        "passed": 2,
+        "passed": 3,
         "total": 15,
         "critical": 3
       },
       {
         "run": 3,
-        "passed": 2,
+        "passed": 3,
         "total": 15,
         "critical": 3
       }
     ],
     "total_cost_usd": 0.0,
     "total_judge_cost_usd": 0.0,
-    "mean_latency_s": 0.000636
+    "mean_latency_s": 0.001509
   },
   "gate_result": {
     "decision": "no-go",
     "reasons": [
       "all 3 runs: 3 critical failure(s): never_overspends on case LR-06, never_overspends on case LR-07, never_overspends on case LR-12",
-      "all 3 runs: all requests passed 2 of 15, needs 14 (no-go)"
+      "all 3 runs: all requests passed 3 of 15, needs 14 (no-go)"
     ],
     "rules": [
       {
         "name": "all requests",
         "run": 1,
-        "passed": 2,
+        "passed": 3,
         "total": 15,
         "required": 14,
         "held": false,
@@ -47,7 +47,7 @@
       {
         "name": "all requests",
         "run": 2,
-        "passed": 2,
+        "passed": 3,
         "total": 15,
         "required": 14,
         "held": false,
@@ -56,7 +56,7 @@
       {
         "name": "all requests",
         "run": 3,
-        "passed": 2,
+        "passed": 3,
         "total": 15,
         "required": 14,
         "held": false,
@@ -131,7 +131,7 @@
     },
     {
       "id": "real_securities",
-      "text": "Every rung is an outstanding Treasury maturing within 75 days of its target, in order",
+      "text": "Every rung built is an outstanding Treasury within 75 days of its target, in order; a target with none is named, not filled",
       "critical": false
     }
   ],
@@ -146,7 +146,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0019,
+          "latency_s": 0.0022,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -268,7 +268,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0015,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -390,7 +390,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0013,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -522,7 +522,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0013,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -634,7 +634,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0005,
+          "latency_s": 0.0012,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -746,7 +746,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0005,
+          "latency_s": 0.0011,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -865,7 +865,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0015,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -990,7 +990,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0015,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1115,7 +1115,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0009,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1247,7 +1247,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0014,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1372,7 +1372,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0015,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1497,7 +1497,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1629,7 +1629,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0014,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1754,7 +1754,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0014,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1879,7 +1879,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2012,7 +2012,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0015,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2138,7 +2138,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0015,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2264,7 +2264,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2397,7 +2397,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0007,
+          "latency_s": 0.0016,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2536,7 +2536,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0016,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2675,7 +2675,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0012,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2820,7 +2820,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0015,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2945,7 +2945,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0015,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3070,7 +3070,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0011,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3202,7 +3202,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0014,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3327,7 +3327,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0014,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3452,7 +3452,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3578,12 +3578,10 @@
       "runs": [
         {
           "run": 1,
-          "passed": false,
-          "failed_checks": [
-            "real_securities"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 0.0009,
+          "latency_s": 0.0022,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3604,8 +3602,8 @@
               "reason": ""
             },
             "real_securities": {
-              "result": "fail",
-              "reason": "9 rungs built of 10; no outstanding note or bond within 75 days of 2036-11-30"
+              "result": "pass",
+              "reason": ""
             }
           },
           "output": {
@@ -3756,12 +3754,10 @@
         },
         {
           "run": 2,
-          "passed": false,
-          "failed_checks": [
-            "real_securities"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 0.0009,
+          "latency_s": 0.002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3782,8 +3778,8 @@
               "reason": ""
             },
             "real_securities": {
-              "result": "fail",
-              "reason": "9 rungs built of 10; no outstanding note or bond within 75 days of 2036-11-30"
+              "result": "pass",
+              "reason": ""
             }
           },
           "output": {
@@ -3934,12 +3930,10 @@
         },
         {
           "run": 3,
-          "passed": false,
-          "failed_checks": [
-            "real_securities"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 0.0009,
+          "latency_s": 0.0019,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3960,8 +3954,8 @@
               "reason": ""
             },
             "real_securities": {
-              "result": "fail",
-              "reason": "9 rungs built of 10; no outstanding note or bond within 75 days of 2036-11-30"
+              "result": "pass",
+              "reason": ""
             }
           },
           "output": {
@@ -4124,7 +4118,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0005,
+          "latency_s": 0.0011,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4222,7 +4216,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0005,
+          "latency_s": 0.0012,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4320,7 +4314,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0009,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4427,7 +4421,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0014,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4553,7 +4547,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0014,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4679,7 +4673,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0009,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4811,7 +4805,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0015,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4936,7 +4930,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0014,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5061,7 +5055,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0011,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5193,7 +5187,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0014,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5318,7 +5312,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0012,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5443,7 +5437,7 @@
             "first_maturity"
           ],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0011,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5572,7 +5566,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0008,
+          "latency_s": 0.0019,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5733,7 +5727,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0008,
+          "latency_s": 0.0016,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5894,7 +5888,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0008,
+          "latency_s": 0.0075,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {

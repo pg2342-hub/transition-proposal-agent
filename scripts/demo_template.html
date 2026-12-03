@@ -144,6 +144,7 @@
     <div class="vhead"><h2>Same 15 requests</h2><p>Gate: <b>14 of 15 pass on every run; never spend more than the request sets aside</b></p></div>
     {{ladder_verdict}}
   </section>
+  <p class="point">One miss, the same on every run, and it is a reading call: on November 30, Claude took "first one next December" to mean the coming month, where the answer key says December of next year. In a pilot that becomes a test case and a question back to the advisor. Two other requests ask for a last rung where no outstanding Treasury matures within 75 days of the target; the builder names the gap instead of buying something further out. The answer key hits the same gap, so naming it counts as correct.</p>
   <div class="scroll"><table class="t" id="lcases"><thead><tr><th>#</th><th>Request</th><th>Claude</th><th>Keyword rules</th></tr></thead><tbody>
   {{lrows}}
   </tbody></table></div>
@@ -152,7 +153,7 @@
 <aside class="side" aria-label="About this build">
   <nav aria-label="On this page"><a href="#why">Why it matters</a><a href="#proposal">One proposal</a><a href="#detail">Every household</a><a href="#ladder">Treasury ladders</a></nav>
   <div><h3>Cost and speed</h3><p>{{per_hh}} per household at list price, median {{med}} seconds, across {{n_rec}} recorded runs ({{total}} in all). {{rereads}} readings needed one retry after the tie-out check. Ladder parsing cost {{ladder_cost}} for 45 requests.</p></div>
-  <div><h3>Data</h3><p>Invented: all 30 households, their statements in three layouts, the advisor notes, the firm's models and policy, and every stock, fund and bond price on the statements (public tickers, illustrative prices; the mutual funds and two bonds are made up). Public: the Treasury notes and bonds come from the Treasury's auction records (FiscalData), and ladder prices from the Treasury daily par yield curve for {{curve_date}}, fetched {{fetched}}. Prices are indicative, not quotes.</p></div>
+  <div><h3>Data</h3><p>Invented: all 30 households, their statements in three layouts, the advisor notes, the firm's models and policy, and every stock, fund and bond price on the statements (public tickers, illustrative prices; the mutual funds and two bonds are made up). Public: the Treasury notes and bonds come from the Treasury's auction records (FiscalData, fetched {{fetched}}), and ladder prices from the Treasury daily par yield curve published for {{curve_date}}. Prices are indicative, not quotes.</p></div>
   <div><h3>Run it yourself</h3><p>Python 3.12. No key needed to grade the recorded runs.</p><pre>pip install -r requirements.txt
 pytest -q tests
 golive run golive.yml --agent agent:claude_replay
@@ -195,7 +196,7 @@ function show(id){
    `<p class="notebox"><b>Advisor note.</b> ${esc(d.note)}</p>`+
    `<div class="kpis"><div class="kpi">${gain}</div><div class="kpi"><b>${d.sells.length}</b><span>lots sold, ${d.keeps.length} kept with a reason</span></div><div class="kpi"><b>${fmt(d.cash_after)}</b><span>cash after${d.cash_need?", need "+fmt(d.cash_need):""}</span></div></div>`+
    (flags?`<div class="chips">${flags}</div>`:"")+
-   `<p class="cover">${esc(d.summary)}</p><div class="sleeves">${sleeves(d)}</div>`+
+   d.summary.split(/\n\s*\n/).map(x=>`<p class="cover">${esc(x)}</p>`).join("")+`<div class="sleeves">${sleeves(d)}</div>`+
    `<p class="ch" style="margin:14px 0 4px">Sell</p><table><thead><tr><th>Symbol</th><th>Acquired</th><th class="r">Value</th><th class="r">Gain</th><th>Term</th></tr></thead><tbody>${sells}</tbody></table>`+
    `<p class="ch" style="margin:0 0 4px">Keep</p><table><thead><tr><th>Symbol</th><th>Acquired</th><th class="r">Value</th><th>Why</th></tr></thead><tbody>${keeps}</tbody></table>`+
    `<p class="ch" style="margin:0 0 4px">Buy</p><table><thead><tr><th>Fund</th><th>Sleeve</th><th class="r">Amount</th></tr></thead><tbody>${orders}</tbody></table>`+lad;

@@ -8,6 +8,7 @@ an API key and a check change re-grades old runs.
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 from transition import guard, plan, reader
@@ -79,6 +80,12 @@ def template_summary(p: dict) -> str:
             f"Keep {', '.join(keeps) if keeps else 'nothing'} for the reasons listed. Review the flags before approving.")
 
 
+def plain(text: str) -> str:
+    """Display cleanup only: drop a bold title line and markdown bold; numbers are untouched."""
+    text = re.sub(r"^\s*\*\*[^*\n]+\*\*\s*\n+", "", text or "")
+    return text.replace("**", "").strip()
+
+
 def finalize(rec: dict) -> dict:
     hh = household(rec["id"])
     proposal = build(rec["attempts"][-1], rec["constraints"], hh["note"])
@@ -88,7 +95,7 @@ def finalize(rec: dict) -> dict:
             proposal["summary"] = template_summary(proposal)
             proposal["flags"].append({"type": "summary_replaced", "detail": f"ungrounded numbers {bad}"})
         else:
-            proposal["summary"] = rec["summary"]
+            proposal["summary"] = plain(rec["summary"])
         proposal["summary_ungrounded"] = bad
     attach_ladder(proposal)
     proposal["reading"] = rec["attempts"][-1]

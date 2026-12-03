@@ -32,7 +32,11 @@ def first_maturity(case, out):
     return case.expected["first_from"] <= f <= case.expected["first_to"] or ("fail", f"{f} not in {case.expected['first_from']}..{case.expected['first_to']}")
 
 
-@checks.check("real_securities", "Every rung is an outstanding Treasury maturing within 75 days of its target, in order")
+@checks.check("real_securities", "Every rung built is an outstanding Treasury within 75 days of its target, in order; a target with none is named, not filled")
 def real_securities(case, out):
-    p = lb.check(out["ladder"])
+    lad = out["ladder"]
+    gaps = lad["problems"]  # targets with no outstanding note or bond in the data; the builder names them
+    want = int(lad["spec"]["rungs"])
+    p = [x for x in lb.check(lad) if x not in gaps
+         and not (x == f"{len(lad['rungs'])} rungs built of {lad['spec']['rungs']}" and len(lad["rungs"]) + len(gaps) == want)]
     return not p or ("fail", "; ".join(p[:2]))

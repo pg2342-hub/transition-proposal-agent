@@ -18,7 +18,20 @@ Nothing places orders. Every proposal is a draft for the advisor.
 
 ## Results
 
-RESULTS_PLACEHOLDER
+Live runs on `claude-opus-5-5`, recorded in GitHub Actions and graded with golive-gate. Each statement layout is a separate run over the same 30 households.
+
+| | Layout A | Layout B | Layout C | Critical errors |
+|---|---|---|---|---|
+| Claude reads the statement and the note | 30 of 30 | 30 of 30 | 30 of 30 | 0 |
+| Template parser plus keyword rules | 23 of 30 | 0 of 30 | 0 of 30 | 0 |
+
+Gate: 28 of 30 on every layout with zero critical failures. Claude passes; the template parser cannot tie out layouts B and C, so it proposes nothing there, and on its own layout it misses cash needs and basis requests written in words it does not look for.
+
+Cost: $8.25 for 90 households ($0.09 each at list price), median 24 seconds. No reading needed the retry after the tie-out check.
+
+Treasury ladders, 15 requests, three runs: Claude 14 of 15 on every run with zero critical errors (gate 14); keyword rules 3 of 15 with three overspends. The one miss is "first one next December", read on November 30 as the coming month. Two requests ask for a last rung where no outstanding Treasury matures within 75 days; the builder names the gap rather than filling it, and the check counts that as correct because the answer key builds the same gap.
+
+Cover notes: the model sometimes adds a bold title; the pipeline strips markdown for display and changes no words or numbers.
 
 ## Run it
 

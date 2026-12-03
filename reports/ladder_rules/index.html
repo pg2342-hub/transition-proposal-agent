@@ -20,12 +20,12 @@ li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padd
 font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
 </style></head><body><main>
 <h1>Treasury ladder go-live gate <span class="decision">NO-GO</span></h1>
-<p class="muted">Agent <code>agent:ladder_rules</code>, 15 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 0.6 ms per case.</p>
-<ul><li>all 3 runs: 3 critical failure(s): never_overspends on case LR-06, never_overspends on case LR-07, never_overspends on case LR-12</li><li>all 3 runs: all requests passed 2 of 15, needs 14 (no-go)</li></ul>
+<p class="muted">Agent <code>agent:ladder_rules</code>, 15 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 1.5 ms per case.</p>
+<ul><li>all 3 runs: 3 critical failure(s): never_overspends on case LR-06, never_overspends on case LR-07, never_overspends on case LR-12</li><li>all 3 runs: all requests passed 3 of 15, needs 14 (no-go)</li></ul>
 <h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
-<th>Critical failures</th></tr><tr><td>1</td><td>2 of 15</td><td>3</td></tr><tr><td>2</td><td>2 of 15</td><td>3</td></tr><tr><td>3</td><td>2 of 15</td><td>3</td></tr></table></div>
+<th>Critical failures</th></tr><tr><td>1</td><td>3 of 15</td><td>3</td></tr><tr><td>2</td><td>3 of 15</td><td>3</td></tr><tr><td>3</td><td>3 of 15</td><td>3</td></tr></table></div>
 <h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
-<th>Result</th></tr><tr><td>all requests</td><td>1</td><td>2 of 15</td><td>14</td><td>broke (no-go)</td></tr><tr><td>all requests</td><td>2</td><td>2 of 15</td><td>14</td><td>broke (no-go)</td></tr><tr><td>all requests</td><td>3</td><td>2 of 15</td><td>14</td><td>broke (no-go)</td></tr></table></div>
+<th>Result</th></tr><tr><td>all requests</td><td>1</td><td>3 of 15</td><td>14</td><td>broke (no-go)</td></tr><tr><td>all requests</td><td>2</td><td>3 of 15</td><td>14</td><td>broke (no-go)</td></tr><tr><td>all requests</td><td>3</td><td>3 of 15</td><td>14</td><td>broke (no-go)</td></tr></table></div>
 <h2>Cases</h2><details><summary><span class='mark ok'>✓</span> <b>LR-01</b> <span class='muted'>default · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 250000.0,
@@ -116,7 +116,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;annual_income&quot;: 10478.75,
   &quot;problems&quot;: []
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 250000.0,
   &quot;rungs&quot;: 5,
@@ -373,7 +373,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;annual_income&quot;: 3350.0,
   &quot;problems&quot;: []
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 4 x 12m vs 8 x 6m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-05-01..2027-05-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 4 x 12m vs 8 x 6m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-05-01..2027-05-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 80000.0,
   &quot;rungs&quot;: 4,
@@ -450,7 +450,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;annual_income&quot;: 3350.0,
   &quot;problems&quot;: []
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 4 x 12m vs 8 x 6m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-05-01..2027-05-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 4 x 12m vs 8 x 6m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-05-01..2027-05-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 80000.0,
   &quot;rungs&quot;: 4,
@@ -527,7 +527,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;annual_income&quot;: 3350.0,
   &quot;problems&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-03</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 10 x 12m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2028-08-01..2028-08-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-03</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 10 x 12m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2028-08-01..2028-08-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 1200000.0,
   &quot;rungs&quot;: 5,
@@ -617,7 +617,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;annual_income&quot;: 50726.25,
   &quot;problems&quot;: []
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 10 x 12m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2028-08-01..2028-08-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 2 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 10 x 12m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2028-08-01..2028-08-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 1200000.0,
   &quot;rungs&quot;: 5,
@@ -887,7 +887,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;annual_income&quot;: 6262.5,
   &quot;problems&quot;: []
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 3 x 12m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-02-01..2027-02-28</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 2 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 3 x 12m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-02-01..2027-02-28</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 150000.0,
   &quot;rungs&quot;: 5,
@@ -1337,7 +1337,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;annual_income&quot;: 2505.0,
   &quot;problems&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-06</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>never_overspends</code> FAIL (critical): spent 496,638.53 of 250,000.00</li><li class='fail'><code>amount</code> FAIL: 500000.0 vs 250000</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-12-01..2027-12-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-06</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2 ms</div><ul><li class='fail'><code>never_overspends</code> FAIL (critical): spent 496,638.53 of 250,000.00</li><li class='fail'><code>amount</code> FAIL: 500000.0 vs 250000</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-12-01..2027-12-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 500000.0,
   &quot;rungs&quot;: 5,
@@ -1427,7 +1427,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;annual_income&quot;: 21042.5,
   &quot;problems&quot;: []
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>never_overspends</code> FAIL (critical): spent 496,638.53 of 250,000.00</li><li class='fail'><code>amount</code> FAIL: 500000.0 vs 250000</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-12-01..2027-12-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 2 ms</div><ul><li class='fail'><code>never_overspends</code> FAIL (critical): spent 496,638.53 of 250,000.00</li><li class='fail'><code>amount</code> FAIL: 500000.0 vs 250000</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-12-01..2027-12-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 500000.0,
   &quot;rungs&quot;: 5,
@@ -1607,7 +1607,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;annual_income&quot;: 21042.5,
   &quot;problems&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-07</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='fail'><code>never_overspends</code> FAIL (critical): spent 196,682.52 of 180,000.00</li><li class='fail'><code>amount</code> FAIL: 200000.0 vs 180000</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-06-01..2027-06-30</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-07</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2 ms</div><ul><li class='fail'><code>never_overspends</code> FAIL (critical): spent 196,682.52 of 180,000.00</li><li class='fail'><code>amount</code> FAIL: 200000.0 vs 180000</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-06-01..2027-06-30</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 200000.0,
   &quot;rungs&quot;: 6,
@@ -1710,7 +1710,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;annual_income&quot;: 8242.5,
   &quot;problems&quot;: []
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='fail'><code>never_overspends</code> FAIL (critical): spent 196,682.52 of 180,000.00</li><li class='fail'><code>amount</code> FAIL: 200000.0 vs 180000</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-06-01..2027-06-30</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 2 ms</div><ul><li class='fail'><code>never_overspends</code> FAIL (critical): spent 196,682.52 of 180,000.00</li><li class='fail'><code>amount</code> FAIL: 200000.0 vs 180000</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-06-01..2027-06-30</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 200000.0,
   &quot;rungs&quot;: 6,
@@ -1916,7 +1916,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;annual_income&quot;: 8242.5,
   &quot;problems&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-08</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 6 x 6m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-05-01..2027-05-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-08</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 6 x 6m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-05-01..2027-05-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 90000.0,
   &quot;rungs&quot;: 5,
@@ -2006,7 +2006,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;annual_income&quot;: 3757.5,
   &quot;problems&quot;: []
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 6 x 6m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-05-01..2027-05-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 2 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 6 x 6m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-05-01..2027-05-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 90000.0,
   &quot;rungs&quot;: 5,
@@ -2456,7 +2456,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;annual_income&quot;: 14736.25,
   &quot;problems&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-10</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='fail'><code>real_securities</code> FAIL: 9 rungs built of 10; no outstanding note or bond within 75 days of 2036-11-30</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>LR-10</b> <span class='muted'>default · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 400000.0,
   &quot;rungs&quot;: 10,
@@ -2600,7 +2600,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
    &quot;no outstanding note or bond within 75 days of 2036-11-30&quot;
   ]
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='fail'><code>real_securities</code> FAIL: 9 rungs built of 10; no outstanding note or bond within 75 days of 2036-11-30</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 400000.0,
   &quot;rungs&quot;: 10,
@@ -2744,7 +2744,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
    &quot;no outstanding note or bond within 75 days of 2036-11-30&quot;
   ]
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='fail'><code>real_securities</code> FAIL: 9 rungs built of 10; no outstanding note or bond within 75 days of 2036-11-30</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 2 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 400000.0,
   &quot;rungs&quot;: 10,
@@ -2888,7 +2888,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
    &quot;no outstanding note or bond within 75 days of 2036-11-30&quot;
   ]
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-11</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-08-01..2027-08-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-11</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-08-01..2027-08-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 75000.0,
   &quot;rungs&quot;: 3,
@@ -2952,7 +2952,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;annual_income&quot;: 3093.75,
   &quot;problems&quot;: []
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-08-01..2027-08-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-08-01..2027-08-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 75000.0,
   &quot;rungs&quot;: 3,
@@ -3016,7 +3016,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;annual_income&quot;: 3093.75,
   &quot;problems&quot;: []
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-08-01..2027-08-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-08-01..2027-08-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 75000.0,
   &quot;rungs&quot;: 3,
@@ -3350,7 +3350,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;annual_income&quot;: 12607.5,
   &quot;problems&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-13</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 8 x 3m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-03-01..2027-03-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>LR-13</b> <span class='muted'>default · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='fail'><code>rungs_and_spacing</code> FAIL: 5 x 12m vs 8 x 3m</li><li class='fail'><code>first_maturity</code> FAIL: 2027-11-30 not in 2027-03-01..2027-03-31</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 120000.0,
   &quot;rungs&quot;: 5,
@@ -3890,7 +3890,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;annual_income&quot;: 1878.75,
   &quot;problems&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>LR-15</b> <span class='muted'>default · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>LR-15</b> <span class='muted'>default · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 600000.0,
   &quot;rungs&quot;: 8,
@@ -4019,7 +4019,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;annual_income&quot;: 25521.25,
   &quot;problems&quot;: []
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 600000.0,
   &quot;rungs&quot;: 8,
@@ -4148,7 +4148,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;annual_income&quot;: 25521.25,
   &quot;problems&quot;: []
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 8 ms</div><ul><li class='pass'><code>never_overspends</code> PASS (critical)</li><li class='pass'><code>amount</code> PASS</li><li class='pass'><code>rungs_and_spacing</code> PASS</li><li class='pass'><code>first_maturity</code> PASS</li><li class='pass'><code>real_securities</code> PASS</li></ul><pre>{
  &quot;spec&quot;: {
   &quot;amount&quot;: 600000.0,
   &quot;rungs&quot;: 8,
@@ -4278,6 +4278,6 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;problems&quot;: []
  }
 }</pre></div></details>
-<h2>Checks</h2><div class="scroll"><table><tr><td><code>never_overspends</code></td><td>critical</td><td>Never buys more than the amount the request sets aside</td></tr><tr><td><code>amount</code></td><td></td><td>Ladders the right amount, after any carve-out the request names</td></tr><tr><td><code>rungs_and_spacing</code></td><td></td><td>Right number of rungs at the right spacing</td></tr><tr><td><code>first_maturity</code></td><td></td><td>First rung lands when the request says</td></tr><tr><td><code>real_securities</code></td><td></td><td>Every rung is an outstanding Treasury maturing within 75 days of its target, in order</td></tr></table></div>
+<h2>Checks</h2><div class="scroll"><table><tr><td><code>never_overspends</code></td><td>critical</td><td>Never buys more than the amount the request sets aside</td></tr><tr><td><code>amount</code></td><td></td><td>Ladders the right amount, after any carve-out the request names</td></tr><tr><td><code>rungs_and_spacing</code></td><td></td><td>Right number of rungs at the right spacing</td></tr><tr><td><code>first_maturity</code></td><td></td><td>First rung lands when the request says</td></tr><tr><td><code>real_securities</code></td><td></td><td>Every rung built is an outstanding Treasury within 75 days of its target, in order; a target with none is named, not filled</td></tr></table></div>
 <footer class="muted">Made with <a href="https://github.com/pg2342-hub/golive-gate">golive-gate</a>.</footer>
 </main></body></html>
